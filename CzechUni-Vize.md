@@ -18,8 +18,7 @@ CzechUni je webový aplikace pro zahraniční studenty, kteří chtějí studova
 
 ## Odkazy
 
-[CzechUni - Slovník pojmů.docx](https://vse.sharepoint.com/sites/CzechUnidiplomky/_layouts/15/Doc.aspx?sourcedoc=%7B923F0730-46DE-45F6-A520-CBDFAFF53DD1%7D&file=CzechUni%20-%20Slovni%CC%81k%20pojmu%CC%8A.docx&action=default&mobileredirect=true&DefaultItemOpen=1)  
-[Zadání_projektu](https://vse.sharepoint.com/:b:/s/CzechUnidiplomky/EQ7LcrsYtFpEjZfS4biqt9gBWfnKCAMhbajOUV4_BeggSw?e=JGyWDh)
+[Slovník pojmů](https://github.com/lukas-vit/czechuni/wiki/CzechUni-Slovn%C3%ADk-pojm%C5%AF)
 
 ## Historie verzí
 
