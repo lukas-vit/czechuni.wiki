@@ -65,36 +65,38 @@ Pro verzování kódu a kolaboraci na vývoji softwaru bude využíván GitLab. 
 
 ## Základní výstupy projektu
 
-| Číslo | Název výstupu | Deadline výstupu | Osoba odpovědná za výstup | Spolupracující |     | Odkaz |     |     |     |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1   | Vize | 2.11.2023 | Šimon Sajner | Lukáš Vít |     |     |     |     |     |
-| 2   | Požadavky | 16.11.2023 | Šimon Sajner | Lukáš Vít, Radim Patočka |     |     |     |     |     |
-| 3   | Seznam pracovních položek | 16.11.2023 | Lukáš Vít | Šimon Sajner |     |     |     |     |     |
-| 4   | Slovník pojmů | 16.11.2023 | Šimon Sajner | Lukáš Vít, Radim Patočka |     |     |     |     |     |
-| 5   | Plán projektu | 16.11.2023 | Lukáš Vít |     |     |     |     |     |     |
-| 6   | Plány iterace | 11.4.2024 | Lukáš Vít |     |     |     |     |     |     |
-| 7   | Plán testů | 23.11.2023 | Lukáš Hustoles |     |     |     |     |     |     |
-| 8   | Případy užití | 23.11.2023 | Šimon Sajner |     |     |     |     |     |     |
-| 9   | Návrh UI hlavní stránka | 31.1.2023 | Lukáš Vít |     |     |     |     |     |     |
-| 10  | Návrh UI profil univerzity | 11.1.2024 | Jan Novák |     |     |     |     |     |     |
-| 11  | Návrh UI administrace | 31.1.2024 | Jan Lampa |     |     |     |     |     |     |
-| 12  | Seznam testovacích případů | 28.3.2024 | Lukáš Hustoles |     |     |     |     |     |     |
-| 13  | Seznam defektů | 28.3.2024 | Lukáš Hustoles |     |     |     |     |     |     |
-| 15  | Správa studijních programů | 28.3.2024 | Jan Lampa |     |     |     |     |     |     |
-| 16  | Správa profilu univerzity | 22.2.2024 | Jan Novák |     |     |     |     |     |     |
-| 17  | Kategorizace studijních programů | 11.1.2024 | Lukáš Vít |     |     |     |     |     |     |
-| 18  | Stránka „About us“ | 29.2.2024 | Jan Novák |     |     |     |     |     |     |
-| 19  | Stránka „How to Apply“ | 29.2.2024 | Lukáš Vít |     |     |     |     |     |     |
-| 20  | Stránka „Study in Czechia“ | 29.2.2024 | Lukáš Vít |     |     |     |     |     |     |
-| 21  | Správa vysokých škol | 29.2.2024 | Jan Lampa |     |     |     |     |     |     |
-| 22  | Správa přihlášek | 11.4.2024 | Lukáš Vít |     |     |     |     |     |     |
-| 23  | Správa číselníků | 11.4.2024 | Jan Lampa |     |     |     |     |     |     |
-| 24  | Správa uživatelů | 29.2.2024 | Jan Lampa |     |     |     |     |     |     |
-| 25  | Přihláškový formulář | 30.11.2024 | Lukáš Vít |     |     |     |     |     |     |
-| 26  | Detail vysoké školy | 30.11.2024 | Jan Novák |     |     |     |     |     |     |
-| 27  | Detail studijního programu | 30.11.2024 | Lukáš Vít |     |     |     |     |     |     |
-| 28  | Katalog vysokých škol | 4.1.2024 | Lukáš Vít |     |     |     |     |     |     |
-| 29  | Správa profilu vysoké školy | 1.2.2024 | Jan Novák |     |     |     |     |     |     |
+Here is the rewritten table without the last column:
+
+| Číslo | Název výstupu | Deadline výstupu | Osoba odpovědná za výstup | Spolupracující |
+| --- | --- | --- | --- | --- |
+| 1   | Vize | 2.11.2023 | Šimon Sajner | Lukáš Vít |
+| 2   | Požadavky | 16.11.2023 | Šimon Sajner | Lukáš Vít, Radim Patočka |
+| 3   | Seznam pracovních položek | 16.11.2023 | Lukáš Vít | Šimon Sajner |
+| 4   | Slovník pojmů | 16.11.2023 | Šimon Sajner | Lukáš Vít, Radim Patočka |
+| 5   | Plán projektu | 16.11.2023 | Lukáš Vít | |
+| 6   | Plány iterace | 11.4.2024 | Lukáš Vít | |
+| 7   | Plán testů | 23.11.2023 | Lukáš Hustoles | |
+| 8   | Případy užití | 23.11.2023 | Šimon Sajner | |
+| 9   | Návrh UI hlavní stránka | 31.1.2023 | Lukáš Vít | |
+| 10  | Návrh UI profil univerzity | 11.1.2024 | Jan Novák | |
+| 11  | Návrh UI administrace | 31.1.2024 | Jan Lampa | |
+| 12  | Seznam testovacích případů | 28.3.2024 | Lukáš Hustoles | |
+| 13  | Seznam defektů | 28.3.2024 | Lukáš Hustoles | |
+| 15  | Správa studijních programů | 28.3.2024 | Jan Lampa | |
+| 16  | Správa profilu univerzity | 22.2.2024 | Jan Novák | |
+| 17  | Kategorizace studijních programů | 11.1.2024 | Lukáš Vít | |
+| 18  | Stránka „About us“ | 29.2.2024 | Jan Novák | |
+| 19  | Stránka „How to Apply“ | 29.2.2024 | Lukáš Vít | |
+| 20  | Stránka „Study in Czechia“ | 29.2.2024 | Lukáš Vít | |
+| 21  | Správa vysokých škol | 29.2.2024 | Jan Lampa | |
+| 22  | Správa přihlášek | 11.4.2024 | Lukáš Vít | |
+| 23  | Správa číselníků | 11.4.2024 | Jan Lampa | |
+| 24  | Správa uživatelů | 29.2.2024 | Jan Lampa | |
+| 25  | Přihláškový formulář | 30.11.2024 | Lukáš Vít | |
+| 26  | Detail vysoké školy | 30.11.2024 | Jan Novák | |
+| 27  | Detail studijního programu | 30.11.2024 | Lukáš Vít | |
+| 28  | Katalog vysokých škol | 4.1.2024 | Lukáš Vít | |
+| 29  | Správa profilu vysoké školy | 1.2.2024 | Jan Novák | |
 
 # Organizace projektu
 
