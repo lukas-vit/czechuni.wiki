@@ -1,6 +1,4 @@
-CzechUni
-
-Plán iterace
+# CzechUni Plán 1. iterace
 
 # Úvod
 
