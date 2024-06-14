@@ -1,1 +1,1 @@
-[CzechUni_-_defekty.docx](uploads/f85ca5af21b45ff05d4d62e5754c9c07/CzechUni_-_defekty.docx)
+Bude doplněno Lukášem Hustolesem
