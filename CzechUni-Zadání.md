@@ -2,9 +2,7 @@
 
 # CZECH UNI
 
-# WEBOVÁ APLIKACE PRO ZAHRANIČNÍ
-
-# STUDENTY
+# WEBOVÁ APLIKACE PRO ZAHRANIČNÍ STUDENTY
 
 **Byznys požadavky na funkcionalitu aplikace**
 
