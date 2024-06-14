@@ -1,1 +1,1 @@
-[CzechUni_-_Detailní_specifikace_případů_užití.docx](uploads/57550e41a1b01856f754fbb479383b0b/CzechUni_-_Detailní_specifikace_případů_užití.docx)
+Bude doplněno Šimonem Sajnerem
