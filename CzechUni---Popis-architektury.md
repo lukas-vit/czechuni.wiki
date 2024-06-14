@@ -1,6 +1,4 @@
-CZECH UNI
-
-Popis architektury
+# Popis architektury CzechUni
 
 # Úvod
 
