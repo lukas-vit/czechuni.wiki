@@ -1,12 +1,9 @@
-# Prototyp
+# Požadavky CzechUni
+
+# Požadavky Prototyp (0. iterace)
 [CzechUni_-_Požadavky.docx](uploads/dd0a5d5541e1a68ef6bcdc9d704024d2/CzechUni_-_Požadavky.docx)
 
-# CzechUni
-
-WEBOVÁ APLIKACE PRO ZAHRANIČNÍ STUDENTY
-
-Požadavky
-
+# Požadavky CzechUni (1-7. iterace)
 # Úvod
 
 ## Účel
