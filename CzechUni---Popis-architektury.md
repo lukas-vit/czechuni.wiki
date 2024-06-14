@@ -1,0 +1,1 @@
+[Popis_architektury.docx](uploads/85a314bff2ad28840408b5b9827ad8a9/Popis_architektury.docx)
