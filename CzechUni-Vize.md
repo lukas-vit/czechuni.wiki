@@ -102,8 +102,3 @@ Uživatelské rozhraní budou užívat desítky až stovky uživatelů, kterými
 | Stránka o životě v česku | 3   | Zobrazení informací o životě v česku a na českých univerzitách. |     |
 | Stránka „O nás“ | 3   | Zobrazení informací o firmě Czech Education. |     |
 | Detail vysoké školy | 1   | Actor - uživatel musí mít možnost zobrazit si detail vysoké školy, který bude obsahovat fotku vysoké školy, popis školy, kontaktní údaje, mapu a první 4 studijní programy s možností zobrazit více. |     |
-
-**Diskuze:**
-
-| Import dat o studijních programech | 1   | Přidání nových anglických studijních programů českých univerzit |
-| --- | --- | --- |
