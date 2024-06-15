@@ -120,4 +120,7 @@ Důvody:
 - Potřeba učit se novým třídám: Použití TailwindCSS znamená učení se nových tříd a konceptů, což může být pro některé vývojáře obtížné a může vést k pomalejšímu vývoji.
 - Omezená flexibilita: Použití TailwindCSS znamená, že jsme omezeni na použití jeho předdefinovaných tříd a stylů. Pokud potřebujeme implementovat vlastní styl nebo funkce, může to být složitější.
 
-## Diagram
+## Diagram komponent
+![image](https://github.com/lukas-vit/czechuni/assets/71551100/85560b26-3ebd-4298-9a2f-efe3212efc10)
+
+
