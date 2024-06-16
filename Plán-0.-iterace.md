@@ -42,7 +42,7 @@ Cílem této iterace je vytvořit MVP aplikace pro CzechUni dle stanovených po�
 # Funkční požadavky
 
 | ID požadavku | Název požadavku | Podrobný popis | Priorita<br><br>(1… nejvyšší priorita, 5…nejnižší priorita) | Odkaz na případ užití |
-| --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | F001 | Přihlášení do aplikace | Actor - registrovaný nepřihlášený uživatel se přihlašuje do svého uživatelského účtu přes tlačítko Login pomocí uživatelského jména (e-mailové adresy) a hesla, poté je oprávněn provádět operace, které mu byly přiřazeny na základě jeho uživatelské role. | 1   | UC5 |
 | F002 | Správa registrovaných uživatelů administrátorem | Actor - administrátor editovat a mazat uživatelské profily ostatních uživatelů (může upravit osobní informace a upravit přihlášky – jméno, příjmení, email, telefon, pas, národnost, pohlaví, místo a datum narození, nejvyšší dosažené vzdělání. | 1   | UC21 |
 | F003 | Registrace uživatele z hlavní stránky | Actor - neregistrovaný uživatel může na hlavní stránce aplikace kliknutím na tlačítko “REGISTER” se zaregistrovat, v registračním formuláři vyplní všechna povinná pole: uživatelské jméno (e-mailová adresa), heslo, křestní jméno, příjmení, národnost, nejvyšší dosažené vzdělání. Po kliknutí na tlačítko zaregistrovat (“REGISTER”) je uživateli na jím uvedený e-mail zaslán odkaz, po kliknutí na tento odkaz uživatelem dojde k jeho autentizaci. | 1   | UC1 |
