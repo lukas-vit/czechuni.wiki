@@ -95,7 +95,7 @@ Obsah dokumentu:
 - soupis nástrojů, které jsou využity při implementaci aplikace
 - dokumentace projektu (role, praktiky a nástroje) včetně dokumentace průběhu.
 
-**[Plány iterací](CzechUni Plan iterace)**
+**[Plány iterací](https://github.com/lukas-vit/czechuni/wiki/CzechUni-Plan-iterace)**
 - [Plán 0. iterace](https://github.com/lukas-vit/czechuni/wiki/Pl%C3%A1n-0.-iterace)
 - [Plán 1. iterace](https://github.com/lukas-vit/czechuni/wiki/Pl%C3%A1n-1.-iterace)
 - [Plán 2. iterace](https://github.com/lukas-vit/czechuni/wiki/Pl%C3%A1n-2.-iterace)
