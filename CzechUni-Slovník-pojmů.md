@@ -16,7 +16,7 @@ Rozsah dokumentu je pouze v rámci tohoto projektu
 
 ## Odkazy
 
-[Zadání_projektu](https://vse.sharepoint.com/:b:/s/CzechUnidiplomky/EQ7LcrsYtFpEjZfS4biqt9gBWfnKCAMhbajOUV4_BeggSw?e=JGyWDh)[CzechUni - Vize.docx](https://vse.sharepoint.com/sites/CzechUnidiplomky/_layouts/15/Doc.aspx?sourcedoc=%7B6249BEF9-797F-4846-9518-C596A6D8BE4B%7D&file=CzechUni%20-%20Vize.docx&action=default&mobileredirect=true)
+[Zadání projektu](https://github.com/lukas-vit/czechuni/wiki/CzechUni-Zad%C3%A1n%C3%AD)
 
 ## Historie verzí
 
