@@ -10,12 +10,13 @@
 Rozsah tohoto dokumentu je v pouze v rámci projektu vývoje webové aplikace CzechUni..
 
 ## Definice a zkratky
+[Slovník pojmů](https://github.com/lukas-vit/czechuni/wiki/CzechUni-Slovn%C3%ADk-pojm%C5%AF#%C3%BAvod)
 
-[CzechUni - Slovník pojmů.docx](https://vse.sharepoint.com/sites/CzechUnidiplomky/_layouts/15/Doc.aspx?sourcedoc=%7B923F0730-46DE-45F6-A520-CBDFAFF53DD1%7D&file=CzechUni%20-%20Slovni%CC%81k%20pojmu%CC%8A.docx&action=default&mobileredirect=true)
 
 ## Odkazy
+[Zadání projektu](https://github.com/lukas-vit/czechuni/wiki/CzechUni-Zad%C3%A1n%C3%AD)
+[Vize](https://github.com/lukas-vit/czechuni/wiki/CzechUni-Vize)
 
-[Zadání projektu](https://vse.sharepoint.com/:b:/s/teams-22742/EdOfmvfK6kBBtgd_fUihUZsBLvY4XavYHgTzKVHWEn97iw?e=NviR60)[CzechUni - Vize.docx](https://vse.sharepoint.com/:w:/r/sites/CzechUnidiplomky/_layouts/15/Doc.aspx?sourcedoc=%7B6249BEF9-797F-4846-9518-C596A6D8BE4B%7D&file=CzechUni%20-%20Vize.docx&action=default&mobileredirect=true)
 
 ## Historie verzí
 
