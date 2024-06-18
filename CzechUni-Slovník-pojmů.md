@@ -29,6 +29,7 @@ Rozsah dokumentu je pouze v rámci tohoto projektu
 | **26.10.** | 5   | Přidání a aktualizace pojmů | Š. Sajner, L. Vít |
 | **2.11.** | 6   | Přidání a aktualizace pojmů | Š. Sajner |
 | **26.11.** | 7   | Aktualizace slovníku na základě komunikace se zadavatelem | Š. Sajner |
+| **10.5.11.** | 8   | Aktualizace slovníku| Š. Sajner |
 
 | **Pojem** |     | **Definice** |
 | --- | --- | --- |
@@ -37,7 +38,7 @@ Rozsah dokumentu je pouze v rámci tohoto projektu
 | **Completed Application** | Dokončená přihláška | Vyplněný a odeslaný formulář, který registrovaný uživatel vyplní, když se chce přihlásit na nějaký konkrétní studijní program.<br><br>**Synonyma:**<br><br>**Homonyma:** |
 | **Admission Requirements** | Požadavky pro přijetí | Požadavky, které je nutné splnit, aby mohl být zájemce přijat do studijního programu.<br><br>**Synonyma:** Požadavky pro přijetí, podmínky přijetí, požadavky, requirements<br><br>**Homonyma:** |
 | **Application** | Přihláška | Formulář, který registrovaný uživatel vyplní, když se chce přihlásit na nějaký konkrétní studijní program.<br><br>**Synonyma:** Formulář pro přihlášení na VŠ<br><br>**Homonyma:** |
-| **Web Administrator** | Administrátor aplikace | Hlavní osoba (osoby), která má na starost správu celé aplikace a může přidávat, spravovat a mazat studijní programy, profily vysokých škol a uživatelské profily.<br><br>**Synonyma:** Admin, Administrátor, administrator<br><br>**Homonyma:** |
+| **Administrator** | Administrátor | Hlavní osoba (osoby), která má na starost správu celé aplikace a může přidávat, spravovat a mazat studijní programy, profily vysokých škol a uživatelské profily.<br><br>**Synonyma:** Admin, Administrátor aplikace, Administrator, Web Administrator<br><br>**Homonyma:** |
 | **Application Status** | Stav přihlášky | Stav, ve kterém se přihláška právě nachází – založena – rozpracovaná přihláška, která je již založena v systému, uzavřena – plně vyplněná přihláška, kterou uživatel podal.<br><br>**Synonyma:** Status přihlášky<br><br>**Homonyma:** |
 | **Attachment** | Příloha | Dokument přiložený k přihlášce, který doplňuje obsah celé přihlášky.<br><br>**Synonyma:**<br><br>**Homonyma:** |
 | **Extended Program Information** | Rozšířené informace o programu | Detailní dodatečné informace o programu, které může vidět pouze registrovaný a přihlášený uživatel.<br><br>**Synonyma:** Podrobný popis programu, detailní informace o programu<br><br>**Homonyma:** |
