@@ -31,7 +31,7 @@ Rozsah dokumentu je pouze v rámci tohoto projektu
 | **26.11.** | 7   | Aktualizace slovníku na základě komunikace se zadavatelem | Š. Sajner |
 | **10.5.11.** | 8   | Aktualizace slovníku| Š. Sajner |
 
-| **Additional Information about Programme** | Dodatečné informace o programu | Dodatečné informace, o které si může přihlášený uživatel zažádat prostřednictvím kontaktního formuláře.<br><br>**Synonyma:** Požadavky pro přijetí, podmínky přijetí, požadavky, requirements<br><br>**Homonyma:** |
+| **Additional Information about Programme** | Dodatečné informace o programu | Dodatečné informace, o které si může přihlášený uživatel zažádat prostřednictvím kontaktního formuláře.<br><br>**Synonyma:** Požadavky pro přijetí, podmínky přijetí, požadavky, requirements<br> |
 | --- | --- | --- |
 | **Additional Services** | Dodatečné služby | Dodatečné služby, o které uživatel může zažádat v rámci vyplňování přihlášky (Application Form 4).<br><br>**Synonyma:**<br><br>**Homonyma:** |
 | **Administrator** | Administrátor | Hlavní osoba (osoby), která má na starost správu celé aplikace a může přidávat, spravovat a mazat studijní programy, profily vysokých škol a uživatelské profily.<br><br>**Synonyma:** Admin, Administrátor aplikace, Web administrator<br><br>**Homonyma:** |
