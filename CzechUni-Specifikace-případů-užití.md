@@ -41,10 +41,10 @@ Rozsah tohoto dokumentu je v pouze v rámci projektu vývoje webové aplikace Cz
 | UC7 | Založení, vyplnění, editace a dokončení přihlášky a doplňkových služeb |
 | UC8 | Vyplnění kontaktního formuláře "Contact us" |
 | UC9 | Zobrazení stránky "About Us" |
-| UC10 | Zobrazení stránky "Study in Czechia" |
-| UC11 | Zobrazení stránky "Terms and conditions" |
-| UC12 | Zobrazení stránky "Privacy policy" |
-| UC13 | Správa doplňkových služeb |
+| UC10 | [Zobrazení stránky "Study in Czechia"](https://github.com/lukas-vit/czechuni/wiki/UC10-%E2%80%90-Zobrazen%C3%AD-str%C3%A1nky-%22Study-in-Czechia%22) |
+| UC11 | [Zobrazení stránky "Terms and Conditions"](https://github.com/lukas-vit/czechuni/wiki/UC11-%E2%80%90-Zobrazen%C3%AD-str%C3%A1nky-%22Terms-and-Conditions%22) |
+| UC12 | [Zobrazení stránky "Privacy Policy"](https://github.com/lukas-vit/czechuni/wiki/UC12-%E2%80%90-Zobrazen%C3%AD-str%C3%A1nky-%22Privacy-Policy%22) |
+| UC13 | [Správa doplňkových služeb](https://github.com/lukas-vit/czechuni/wiki/UC13-%E2%80%90-Spr%C3%A1va-dopl%C5%88kov%C3%BDch-slu%C5%BEeb) |
 | UC14 | Založení profilu vysoké školy |
 | UC15 | Správa profilu vysoké školy |
 | UC16 | Zneaktivnění profilu vysoké školy |
