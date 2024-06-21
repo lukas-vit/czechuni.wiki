@@ -18,7 +18,7 @@
 | S14 | Profile – Your Applications |     |
 | S15 | Application Information – Personal information |     |
 | S16 | Application Information – Addresses |     |
-| S17 | Application Information – Last Study |     |
+| S17 | Application Information – Previous Studies |     |
 | S18 | Profile - Settings |     |
 | S19 | Registration |     |
 | S20 | Clients |     |
