@@ -1,1 +1,2 @@
-![image](https://github.com/lukas-vit/czechuni/assets/71551100/e419a374-6687-43bf-a281-2e4b71e60012)
+![image](https://github.com/lukas-vit/czechuni/assets/118734106/6e53527f-05db-49f9-a843-ecaf41f35067)
+
