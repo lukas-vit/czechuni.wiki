@@ -11,7 +11,7 @@
 | S07 | Terms and Conditions |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S07:-Terms-and-Conditions)   |
 | S08 | Privacy Policy |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S08:-Privacy-Policy)   |
 | S09 | Programme |   [odkaz](https://github.com/lukas-vit/czechuni/wiki/S09:-Programme)  |
-| S10 | University Profile (_Profil vysoké školy_) |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S10:-University-Profile)   |
+| S10 | University Profile (_Profil vysoké školy_) |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S10:-University-Profile-(Profil-vysok%C3%A9-%C5%A1koly))   |
 | S11 | Login |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S11:-Login)   |
 | S12 | Profile - Account Information |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S12:-Profile-%E2%80%90-Account-Information)   |
 | S13 | Profile – Password Update |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S13:-Profile-%E2%80%93-Password-Update)   |
