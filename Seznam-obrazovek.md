@@ -23,7 +23,7 @@
 | S19 | Registration |     |
 | S20 | Administration – Clients |     |
 | S21 | Administration – Client Information – Personal Information |     |
-| S22 | Administration – Client Information – Last Study |     |
+| S22 | Administration – Client Information – Previous Study |     |
 | S23 | Administration – Client Information – Questions |     |
 | S24 | Administration – Client Information – Applications |     |
 | S25 | Administration – Users |     |
@@ -32,7 +32,7 @@
 | S28 | Administration – Application - Application Info |     |
 | S29 | Administration – Application – Person Information |     |
 | S30 | Administration – Application – Adresses |     |
-| S31 | Administration – Application – Last Study |     |
+| S31 | Administration – Application – Previous Study|     |
 | S32 | Administration – Application – Services |     |
 | S33 | Administration – Application – Attachments |     |
 | S34 | Administration – Universities |     |
