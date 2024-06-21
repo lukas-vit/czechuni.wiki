@@ -59,7 +59,7 @@
 | S55 | Application Form – Services |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S55:-Application-Form-%E2%80%93-Services)   |
 | S56 | Application Form – Attachments |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S56:-Application-Form-%E2%80%93-Attachments)   |
 | S57 | Application Form - Summary |   [odkaz](https://github.com/lukas-vit/czechuni/wiki/S57:-Application-Form-%E2%80%90-Summary)  |
-| S58 | University Profile - Detail |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S58:-University-Profile-%E2%80%90-Detail)   |
+| S58 | University Profile - Detail (_Informace o profilu vysoké školy_) |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S58:-University-Profile-%E2%80%90-Detail-(Informace-o-profilu-vysok%C3%A9-%C5%A1koly))   |
 | S59 | University Profile - Programmes |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S59:-University-Profile-%E2%80%90-Programmes)   |
 | S60 | Profile - University Admin |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S60:-Profile-%E2%80%90-University-Admin)   |
 | S61 | Profile - Administrator | [odkaz](https://github.com/lukas-vit/czechuni/wiki/S61:-Profile-%E2%80%90-Administrator)    |
