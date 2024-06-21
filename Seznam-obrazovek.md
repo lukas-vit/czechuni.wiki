@@ -59,3 +59,7 @@
 | S55 | Application Form – Services |     |
 | S56 | Application Form – Attachments |     |
 | S57 | Application Form - Summary |     |
+| S58 | University Profile - Detail |     |
+| S59 | University Profile - Programmes |     |
+| S60 | Profile - University Admin |     |
+| S61 | Profile - Administrator |     |
