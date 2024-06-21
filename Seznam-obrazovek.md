@@ -52,9 +52,10 @@
 | S48 | Administration – Service Information |     |
 | S49 | Administration – Fields of Study |     |
 | S50 | Administration – Field of Study Information |     |
-| S51 | Application Form – Personal Information |     |
-| S52 | Application Form – Address |     |
-| S53 | Application Form – Previous Study |     |
-| S54 | Application Form – Services |     |
-| S55 | Application Form – Attachments |     |
-| S56 | Application Form - Summary |     |
+| S51 | Administration – Field of Study Programmes |     |
+| S52 | Application Form – Personal Information |     |
+| S53 | Application Form – Address |     |
+| S54 | Application Form – Previous Study |     |
+| S55 | Application Form – Services |     |
+| S56 | Application Form – Attachments |     |
+| S57 | Application Form - Summary |     |
