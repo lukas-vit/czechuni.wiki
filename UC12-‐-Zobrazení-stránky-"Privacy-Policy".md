@@ -28,7 +28,7 @@ Aktér se nachází na obrazovce “Find your Education” nebo “Study in Czec
 
 Zobrazená obrazovka “Privacy Policy”.
 
-**Základní scénář – vstup přes spodní lištu**
+**Základní scénář – Vstup přes spodní lištu**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
