@@ -40,7 +40,7 @@ Zobrazená obrazovka “Privacy Policy”.
 
 | Krok | Role | Akce |
 | --- | --- | --- |
-| 1   | Aktér | Klikne na odkaz “Privacy Policy” ve spodní části registračního formuláře |
+| 1   | Aktér | Klikne na odkaz “Privacy Policy” ve spodní části registračního formuláře. |
 | 2   | Systém | Zobrazí obrazovku “Privacy Policy” s příslušným textem, který informuje o zadavateli. |
 | 3   | Aktér | Může si přečíst textaci na stránce “Privacy Policy”. |
 
