@@ -65,3 +65,5 @@
 | S61 | Profile - Administrator | [odkaz](https://github.com/lukas-vit/czechuni/wiki/S61:-Profile-%E2%80%90-Administrator)    |
 | S62 | Profile - Application Detail (_Detail přihlášky_)| [odkaz](https://github.com/lukas-vit/czechuni/wiki/S62:-Profile-%E2%80%90-Application-Detail-(Detail-p%C5%99ihl%C3%A1%C5%A1ky))    |
 | S63 | University Profile ‐ Programme Detail (_Informace o studijním programu_)| [odkaz](https://github.com/lukas-vit/czechuni/wiki/S63:-University-Profile-%E2%80%90-Programme-Detail-(Informace-o-studijn%C3%ADm-programu))    |
+| S64 | Profile ‐ University Admin Password Update (_Aktualizace hesla_) | [odkaz](https://github.com/lukas-vit/czechuni/wiki/S64:-Profile-%E2%80%90-University-Admin-Password-Update-(Aktualizace-hesla))    |
+| S65 | Profile ‐ University Admin Addresses (_Adresa_) | [odkaz](https://github.com/lukas-vit/czechuni/wiki/S65:-Profile-%E2%80%90-University-Admin-Addresses-(Adresy))    |
