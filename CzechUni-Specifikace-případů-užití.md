@@ -19,11 +19,11 @@ Rozsah tohoto dokumentu je v pouze v rámci projektu vývoje webové aplikace Cz
 ## Definice a zkratky
 
 [Slovník pojmů](https://github.com/lukas-vit/czechuni/wiki/CzechUni-Slovn%C3%ADk-pojm%C5%AF)
-[Seznam obrazovek](https://github.com/lukas-vit/czechuni/wiki/Seznam-obrazovek)
 
 ## Odkazy
 
 [Zadání projektu](https://github.com/lukas-vit/czechuni/wiki/CzechUni-Zad%C3%A1n%C3%AD)
+[Seznam obrazovek](https://github.com/lukas-vit/czechuni/wiki/Seznam-obrazovek)
 
 ## Globální Use Case
 ![General_Use_case-Stránka-1 drawio](https://github.com/lukas-vit/czechuni/assets/126244526/0736a0d6-b67b-4ffa-87a3-832627343b1b)
