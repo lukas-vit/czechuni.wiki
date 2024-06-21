@@ -32,21 +32,21 @@ Upravený seznam doplňkových služeb.
 
 | Krok | Role | Akce |
 | --- | --- | --- |
-| 1   | Aktér | Klikne na tlačítko "Additional services” v levém menu |
+| 1   | Aktér | Klikne na tlačítko "Additional services” v levém menu. |
 | 2   | Systém | Zobrazí obrazovku “Additional services”, kde je seznam všech doplňkových služeb s možnostmi “EDIT”, “CLONE”, “DISABLE”/”ENABLE”, “DELETE”. |
-| 3   | Aktér | Klikne na tlačítko “NEW” |
-| 4   | Systém | Zobrazí obrazovku “Create New Service”  <br><br/>Povinné atributy k vyplnění:  <br>Name, Code, Price, Description, Is active (checkbox) |
-| 5   | Aktér | Vyplní všechny povinné údaje a stiskne tlačítko “SAVE” |
+| 3   | Aktér | Klikne na tlačítko “NEW”. |
+| 4   | Systém | Zobrazí obrazovku “Create New Service”.  <br><br/>Povinné atributy k vyplnění:  <br>Name, Code, Price, Description, Is active (checkbox) |
+| 5   | Aktér | Vyplní všechny povinné údaje a stiskne tlačítko “SAVE”. |
 | 6   | Systém | Ověří, že jsou povinné atributy vyplněné.<br><br>Uloží a založí novou službu.  <br>Zobrazí obrazovku “Additional services”, kde je přidaná nová služba.<br><br>Systém zobrazí hlášku o úspěšném provedení operace: Service updated successfully |
 
 **Alternativní scénář AS1 - Klonování služby**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
-| 2a1 | Aktér | Klikne na tlačítko "CLONE” u služby, kterou by chtěl naklonovat. |
-| 2a2 | Systém | Zobrazí obrazovku “Clone Service”  <br>Zobrazí:  <br>Name, Price, Description, Is active (checkbox) |
-| 5   | Aktér | Scénář pokračuje krokem 5 základního scénáře |
-| AS-8 | Systém | Ověří, že jsou povinné atributy vyplněné.<br><br>Založí novou službu a zobrazí obrazovku “Additional Services”.<br><br>Systém zobrazí hlášku o úspěšném provedení operace: Service updated successfully |
+| 3a1 | Aktér | Klikne na tlačítko "CLONE” u služby, kterou by chtěl naklonovat. |
+| 3a2 | Systém | Zobrazí obrazovku “Clone Service”  <br>Zobrazí:  <br>Name, Price, Description, Is active (checkbox) |
+| 3a3 | Aktér | Vyplní všechny povinné údaje a stiskne tlačítko “SAVE”. |
+| 3a4 | Systém | Ověří, že jsou povinné atributy vyplněné.<br><br>Založí novou službu a zobrazí obrazovku “Additional Services”.<br><br>Systém zobrazí hlášku o úspěšném provedení operace: Service updated successfully |
 
 **Alternativní scénář AS2 - Zneaktivnění/zneaktivnění doplňkové služby**
 
