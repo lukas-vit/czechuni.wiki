@@ -21,13 +21,13 @@
 | S17 | Application Information – Previous Studies |     |
 | S18 | Profile - Settings |     |
 | S19 | Registration |     |
-| S20 | Clients |     |
-| S21 | Client Information – Personal Information |     |
-| S22 | Client Information – Last Study |     |
-| S23 | Client Information – Questions |     |
-| S24 | Client Information – Applications |     |
-| S25 | Users |     |
-| S26 | User Information |     |
+| S20 | Administration – Clients |     |
+| S21 | Administration – Client Information – Personal Information |     |
+| S22 | Administration – Client Information – Last Study |     |
+| S23 | Administration – Client Information – Questions |     |
+| S24 | Administration – Client Information – Applications |     |
+| S25 | Administration – Users |     |
+| S26 | Administration – User Information |     |
 | S27 | Administration – Applications |     |
 | S28 | Administration – Application - Application Info |     |
 | S29 | Administration – Application – Person Information |     |
@@ -35,23 +35,23 @@
 | S31 | Administration – Application – Last Study |     |
 | S32 | Administration – Application – Services |     |
 | S33 | Administration – Application – Attachments |     |
-| S34 | Universities |     |
-| S35 | About University |     |
-| S36 | About University - Study Programmes |     |
-| S37 | Study Programmes |     |
-| S38 | Programme Information |     |
-| S39 | Nationalities |     |
-| S40 | Nationality Information |     |
-| S41 | Languages |     |
-| S42 | Language Information |     |
-| S43 | Required Attachments |     |
-| S44 | Required Attachments Information |     |
-| S45 | Create New Attachment |     |
-| S46 | Additional Services |     |
-| S47 | Create New Service |     |
-| S48 | Service Information |     |
-| S49 | Fields of Study |     |
-| S50 | Field of Study Information |     |
+| S34 | Administration – Universities |     |
+| S35 | Administration – About University |     |
+| S36 | Administration – About University - Study Programmes |     |
+| S37 | Administration – Study Programmes |     |
+| S38 | Administration – Programme Information |     |
+| S39 | Administration – Nationalities |     |
+| S40 | Administration – Nationality Information |     |
+| S41 | Administration – Languages |     |
+| S42 | Administration – Language Information |     |
+| S43 | Administration – Required Attachments |     |
+| S44 | Administration – Required Attachments Information |     |
+| S45 | Administration – Create New Attachment |     |
+| S46 | Administration – Additional Services |     |
+| S47 | Administration – Create New Service |     |
+| S48 | Administration – Service Information |     |
+| S49 | Administration – Fields of Study |     |
+| S50 | Administration – Field of Study Information |     |
 | S51 | Application Form – Personal Information |     |
 | S52 | Application Form – Address |     |
 | S53 | Application Form – Previous Study |     |
