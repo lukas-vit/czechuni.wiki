@@ -1,4 +1,4 @@
-# **Tato stránka slouží jako rozcestník dokumentací Aplikace CzechUni.**
+# **Tato stránka slouží jako rozcestník dokumentací projektu a webové aplikace CzechUni**
 
 ## Tým
 
