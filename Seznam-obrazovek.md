@@ -2,7 +2,7 @@
 
 | **ID** | **Název obrazovky** | **Odkaz na screenshot** |
 | --- | --- | --- |
-| S01 | Find your Education |     |
+| S01 | Find your Education |[odkaz](https://github.com/lukas-vit/czechuni/wiki/S01:-Find-your-Education)|
 | S02 | Programmes |     |
 | S03 | Study in Czechia |     |
 | S04 | How to Apply |     |
