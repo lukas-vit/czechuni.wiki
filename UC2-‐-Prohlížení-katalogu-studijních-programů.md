@@ -22,7 +22,7 @@ Neregistrovaný uživatel, registrovaný uživatel
 
 **Vstupní podmínky**
 
-Uživatel se nachází na webových stránkách CzechUni na obrazovce “Find your Education”
+Uživatel se nachází na webových stránkách CzechUni na obrazovce “Find your Education”.
 
 **Výstupní podmínky**
 
