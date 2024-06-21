@@ -26,7 +26,7 @@ Rozsah tohoto dokumentu je v pouze v rámci projektu vývoje webové aplikace Cz
 [Seznam obrazovek](https://github.com/lukas-vit/czechuni/wiki/Seznam-obrazovek)
 
 ## Globální Use Case
-![General_Use_case-Stránka-1 drawio](https://github.com/lukas-vit/czechuni/assets/126244526/0736a0d6-b67b-4ffa-87a3-832627343b1b)
+![final drawio](https://github.com/lukas-vit/czechuni/assets/126244526/3d312733-b41e-4f47-bb13-df7ecc902896)
 
 # Seznam případů užití
 
@@ -61,5 +61,4 @@ Rozsah tohoto dokumentu je v pouze v rámci projektu vývoje webové aplikace Cz
 | UC27 | Odstranění studijního programu |
 | UC28 | Správa povinných příloh |
 | UC29 | Správa zaměření studijních programů |
-| UC30 | Prohlížení profilů vysokých škol |
-| UC31 | Odstranění uživatelského profilu |
+| UC30 | Odstranění uživatelského profilu |
