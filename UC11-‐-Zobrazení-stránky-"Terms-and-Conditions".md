@@ -28,7 +28,7 @@ Aktér se nachází na obrazovce “Find your Education” nebo “Study in Czec
 
 Zobrazená obrazovka “Terms and Conditions”.
 
-**Základní scénář 1 – vstup přes spodní lištu**
+**Základní scénář 1 – Vstup přes spodní lištu**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
