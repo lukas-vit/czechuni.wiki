@@ -55,7 +55,7 @@ Upravený seznam doplňkových služeb.
 | 3b1 | Aktér | Klikne na tlačítko “DISABLE”/”ENABLE” u konkrétní služby, kterou chce zneaktivnit nebo zaktivnit. |
 | 3b2 | Systém | Zneaktivní vybranou službu. Zůstane na obrazovce “Additional services”, kde je zašktrnutý nebo nezaškrtnutý checkbox ve sloupci “IS ACTIVE”.  <br>Zneaktivněná služba se již nebude nabízet zájemcům o studium.<br><br>Systém zobrazí hlášku o úspěšném provedení operace: Service updated successfully |
 
-**Alternativní scénář AS3 - Úprava stávající služby -**
+**Alternativní scénář AS3 - Úprava stávající služby**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
@@ -64,7 +64,7 @@ Upravený seznam doplňkových služeb.
 | 3c3 | Aktér | Upraví atributy podle potřeby a klikne na tlačítko “SAVE”. |
 | 3c4 | Systém | Ověří, že jsou povinné atributy vyplněné.<br><br>Upraví zvolenou službu a zůstane na stejné obrazovce.<br><br>Systém zobrazí hlášku o úspěšném provedení operace: Service updated successfully |
 
-**Alternativní scénář AS4 - Odstranění služby -**
+**Alternativní scénář AS4 - Odstranění služby**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
