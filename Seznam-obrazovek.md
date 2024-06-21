@@ -25,7 +25,7 @@
 | S21 | Administration – Client Information – Personal Information |   [odkaz](https://github.com/lukas-vit/czechuni/wiki/S21:-Administration-%E2%80%93-Client-Information-%E2%80%93-Personal-Information)  |
 | S22 | Administration – Client Information – Previous Study |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S22:-Administration-%E2%80%93-Client-Information-%E2%80%93-Previous-Study)   |
 | S23 | Administration – Client Information – Questions |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S23:-Administration-%E2%80%93-Client-Information-%E2%80%93-Questions)   |
-| S24 | Administration – Client Information – Applications | (https://github.com/lukas-vit/czechuni/wiki/S24:-Administration-%E2%80%93-Client-Information-%E2%80%93-Applications)    |
+| S24 | Administration – Client Information – Applications | [odkaz](https://github.com/lukas-vit/czechuni/wiki/S24:-Administration-%E2%80%93-Client-Information-%E2%80%93-Applications)    |
 | S25 | Administration – Users |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S25:-Administration-%E2%80%93-Users)   |
 | S26 | Administration – User Information |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S26:-Administration-%E2%80%93-User-Information)   |
 | S27 | Administration – Applications |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S27:-Administration-%E2%80%93-Applications)   |
