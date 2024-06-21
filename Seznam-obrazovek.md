@@ -13,13 +13,13 @@
 | S09 | Programme |   [odkaz](https://github.com/lukas-vit/czechuni/wiki/S09:-Programme)  |
 | S10 | University Profile (_Profil vysoké školy_) |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S10:-University-Profile-(Profil-vysok%C3%A9-%C5%A1koly))   |
 | S11 | Login |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S11:-Login)   |
-| S12 | Profile - Account Information |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S12:-Profile-%E2%80%90-Account-Information)   |
-| S13 | Profile – Password Update |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S13:-Profile-%E2%80%93-Password-Update)   |
-| S14 | Profile – Your Applications |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S14:-Profile-%E2%80%93-Your-Applications)   |
-| S15 | Application Information – Personal information |   [odkaz](https://github.com/lukas-vit/czechuni/wiki/S15:-Application-Information-%E2%80%93-Personal-information)  |
-| S16 | Application Information – Addresses |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S16:-Application-Information-%E2%80%93-Addresses)   |
-| S17 | Application Information – Previous Studies |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S17:-Application-Information-%E2%80%93-Previous-Studies)   |
-| S18 | Profile - Settings | [odkaz](https://github.com/lukas-vit/czechuni/wiki/S18:-Profile-%E2%80%90-Settings)    |
+| S12 | Profile - Account Information (_Informace o účtu_) |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S12:-Profile-%E2%80%90-Account-Information-(Informace-o-%C3%BA%C4%8Dtu))   |
+| S13 | Profile – Password Update (_Aktualizace hesla_) |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S13:-Profile-%E2%80%93-Password-Update-(Aktualizace-hesla))   |
+| S14 | Profile – Your Applications (_Přihlášky_) |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S14:-Profile-%E2%80%93-Your-Applications-(P%C5%99ihl%C3%A1%C5%A1ky))   |
+| S15 | Application Information – Personal information (_Osobní informace_) |   [odkaz](https://github.com/lukas-vit/czechuni/wiki/S15:-Application-Information-%E2%80%93-Personal-information-(Osobn%C3%AD-informace))  |
+| S16 | Application Information – Addresses (_Adresa_) |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S16:-Application-Information-%E2%80%93-Addresses-(Adresa))   |
+| S17 | Application Information – Previous Studies (_Předešlá studia_) |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S17:-Application-Information-%E2%80%93-Previous-Studies-(P%C5%99ede%C5%A1l%C3%A1-studia))   |
+| S18 | Profile - Settings (_Nastavení_) | [odkaz](https://github.com/lukas-vit/czechuni/wiki/S18:-Profile-%E2%80%90-Settings-(Nastaven%C3%AD))    |
 | S19 | Registration |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S19:-Registration)   |
 | S20 | Administration – Clients |  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S20:-Administration-%E2%80%93-Clients)   |
 | S21 | Administration – Client Information – Personal Information |   [odkaz](https://github.com/lukas-vit/czechuni/wiki/S21:-Administration-%E2%80%93-Client-Information-%E2%80%93-Personal-Information)  |
