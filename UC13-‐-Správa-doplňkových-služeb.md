@@ -22,7 +22,7 @@ Administrátor
 
 **Vstupní podmínky**
 
-Aktér se nachází na obrazovce v administrátorské sekci Administration.
+Aktér se nachází na jakékoliv obrazovce v administrátorské sekci Administration.
 
 **Výstupní podmínky**
 
