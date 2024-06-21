@@ -34,7 +34,7 @@ Rozsah tohoto dokumentu je v pouze v rámci projektu vývoje webové aplikace Cz
 | --- | --- |
 | UC1 | [Registrace uživatele](https://github.com/lukas-vit/czechuni/wiki/UC1-%E2%80%90-Registrace-u%C5%BEivatele) |
 | UC2 | [Prohlížení katalogu studijních programů](https://github.com/lukas-vit/czechuni/wiki/UC2-%E2%80%90-Prohl%C3%AD%C5%BEen%C3%AD-katalogu-studijn%C3%ADch-program%C5%AF) |
-| UC3 | Zobrazení detailu studijního programu |
+| UC3 | [Zobrazení detailu studijního programu](https://github.com/lukas-vit/czechuni/wiki/UC3-%E2%80%90-Zobrazen%C3%AD-detailu-studijn%C3%ADho-programu) |
 | UC4 | [Zobrazení profilu vysoké školy ](https://github.com/lukas-vit/czechuni/wiki/UC4-%E2%80%90-Zobrazen%C3%AD-profilu-vysok%C3%A9-%C5%A1koly) |
 | UC5 | Přihlášení do aplikace |
 | UC6 | Správa uživatelského profilu |
