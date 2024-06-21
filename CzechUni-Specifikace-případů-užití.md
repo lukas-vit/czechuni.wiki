@@ -6,8 +6,6 @@ CZECH UNI
 
 WEBOVÁ APLIKACE PRO ZAHRANIČNÍ STUDENTY
 
-Seznam případů užití
-
 # Úvod
 
 ## Účel
@@ -27,9 +25,7 @@ Rozsah tohoto dokumentu je v pouze v rámci projektu vývoje webové aplikace Cz
 
 [Zadání projektu](https://github.com/lukas-vit/czechuni/wiki/CzechUni-Zad%C3%A1n%C3%AD)
 
-
-# Specifikace případů užití
-
 ## Globální Use Case
 ![General_Use_case-Stránka-1 drawio](https://github.com/lukas-vit/czechuni/assets/126244526/0736a0d6-b67b-4ffa-87a3-832627343b1b)
 
+# Seznam případů užití
