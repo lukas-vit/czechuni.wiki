@@ -1,1 +1,0 @@
-Bude doplněno Šimonem Sajnerem
