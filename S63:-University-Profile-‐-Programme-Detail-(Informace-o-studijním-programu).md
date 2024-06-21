@@ -1,0 +1,1 @@
+![image](https://github.com/lukas-vit/czechuni/assets/118734106/dc20e735-eafe-4841-9355-810627a62ce7)
