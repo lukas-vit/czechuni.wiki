@@ -28,7 +28,7 @@ Aktér se nachází na jakékoliv obrazovce v administrátorské sekci Administr
 
 Upravený číselník národností.
 
-**Alternativní scénář - Zaktivnění/zneaktivnění národnosti**
+**Základní scénář - Zaktivnění/zneaktivnění národnosti**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
@@ -37,7 +37,7 @@ Upravený číselník národností.
 | 3   | Aktér | Klikne na tlačítko “DISABLE”/”ENABLE” u konkrétní národnosti, kterou chce zaktvnit/zneaktivnit. |
 | 4   | Systém | Zaktivní/zneaktivní vybranou národnost. Zůstane na obrazovce “Nationalities”, kde se změní zaškrtnutí chckboxu ve sloupci “IS ACTIVE”.  <br>Jednalo-li se o zneaktivnění, tak se daná národnost již nebude v aplikaci nabízet.<br><br>Zobrazí hlášku o úspěšném provedení operace: Nationality updated successfully |
 
-**Alternativní scénář – Úprava stávající národnosti**
+**Alternativní scénář AS1 – Úprava stávající národnosti**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
@@ -46,7 +46,7 @@ Upravený číselník národností.
 | 3a3 | Aktér | Upraví atributy podle potřeby a klikne na tlačítko “SAVE”. |
 | 3a4 | Systém | Ověří, že jsou povinné atributy vyplněné. Upraví národnost a zůstane na stejné obrazovce.<br><br>Zobrazí hlášku o úspěšném provedení operace: Nationality updated successfully |
 
-**Alternativní scénář AS2– Úprava stávající národnosti – nevyplnění povinných údajů**
+**Alternativní scénář AS2 – Úprava stávající národnosti – nevyplnění povinných údajů**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
