@@ -39,8 +39,8 @@ Rozsah tohoto dokumentu je v pouze v rámci projektu vývoje webové aplikace Cz
 | UC5 | [Přihlášení do aplikace](https://github.com/lukas-vit/czechuni/wiki/UC5-%E2%80%90-P%C5%99ihl%C3%A1%C5%A1en%C3%AD-do-aplikace) |
 | UC6 | Správa uživatelského profilu |
 | UC7 | Založení, vyplnění, editace a dokončení přihlášky a doplňkových služeb |
-| UC8 | Vyplnění kontaktního formuláře "Contact us" |
-| UC9 | Zobrazení stránky "About Us" |
+| UC8 | [Vyplnění kontaktního formuláře "Contact Us"](https://github.com/lukas-vit/czechuni/wiki/UC8-%E2%80%90-Vypln%C4%9Bn%C3%AD-kontaktn%C3%ADho-formul%C3%A1%C5%99e-%22Contact-Us%22) |
+| UC9 | [Zobrazení stránky "About Us"](https://github.com/lukas-vit/czechuni/wiki/UC9-%E2%80%90-Zobrazen%C3%AD-str%C3%A1nky-%E2%80%9CAbout-Us%E2%80%9D) |
 | UC10 | [Zobrazení stránky "Study in Czechia"](https://github.com/lukas-vit/czechuni/wiki/UC10-%E2%80%90-Zobrazen%C3%AD-str%C3%A1nky-%22Study-in-Czechia%22) |
 | UC11 | [Zobrazení stránky "Terms and Conditions"](https://github.com/lukas-vit/czechuni/wiki/UC11-%E2%80%90-Zobrazen%C3%AD-str%C3%A1nky-%22Terms-and-Conditions%22) |
 | UC12 | [Zobrazení stránky "Privacy Policy"](https://github.com/lukas-vit/czechuni/wiki/UC12-%E2%80%90-Zobrazen%C3%AD-str%C3%A1nky-%22Privacy-Policy%22) |
@@ -55,10 +55,10 @@ Rozsah tohoto dokumentu je v pouze v rámci projektu vývoje webové aplikace Cz
 | UC21 | Správa uživatelského profilu administrátorem |
 | UC22 | Správa přihlášek |
 | UC23 | Zobrazení aplikace v jazyce čínština |
-| UC24 | Správa číselníku národností |
-| UC25 | Správa číselníku jazyků |
-| UC26 | Zobrazení stránky "How to Apply" |
-| UC27 | Odstranění studijního programu |
-| UC28 | Správa povinných příloh |
+| UC24 | [Správa číselníku národností](https://github.com/lukas-vit/czechuni/wiki/UC24-%E2%80%90-Spr%C3%A1va-%C4%8D%C3%ADseln%C3%ADku-n%C3%A1rodnost%C3%AD) |
+| UC25 | [Správa číselníku jazyků](https://github.com/lukas-vit/czechuni/wiki/UC25-%E2%80%90-Spr%C3%A1va-%C4%8D%C3%ADseln%C3%ADku-jazyk%C5%AF) |
+| UC26 | [Zobrazení stránky "How to Apply"](https://github.com/lukas-vit/czechuni/wiki/UC26-%E2%80%90-Zobrazen%C3%AD-str%C3%A1nky-%E2%80%9CHow-to-Apply%E2%80%9D) |
+| UC27 | [Odstranění studijního programu](https://github.com/lukas-vit/czechuni/wiki/UC27-%E2%80%90-Odstran%C4%9Bn%C3%AD-studijn%C3%ADho-programu) |
+| UC28 | [Správa povinných příloh](https://github.com/lukas-vit/czechuni/wiki/UC28-%E2%80%90-Spr%C3%A1va-povinn%C3%BDch-p%C5%99%C3%ADloh) |
 | UC29 | Správa zaměření studijních programů |
-| UC30 | Odstranění uživatelského profilu |
+| UC30 | [Odstranění uživatelského profilu](https://github.com/lukas-vit/czechuni/wiki/UC30-%E2%80%90-Odstran%C4%9Bn%C3%AD-u%C5%BEivatelsk%C3%A9ho-profilu) |
