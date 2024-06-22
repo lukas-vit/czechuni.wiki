@@ -22,7 +22,7 @@ Administrátor, Správce studijních programů, Správce vysoké školy
 
 **Vstupní podmínky**
 
-Aktér se nachází na jakékoliv obrazovce v administrátorské sekci Administration.  
+Aktér se nachází kdekoliv v administrátorské sekci Administration.
 
 **Výstupní podmínky**
 
@@ -74,7 +74,7 @@ Založený nový studijní program.
 | 5e1 | Aktér | Vyplní všechny pole validními údaji, ale do pole Programme Length zadá chybný formát. Stiskne tlačítko “SAVE”. |
 | 5c2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.  <br>Zobrazí chybovou hlášku:  <br>Zadal-li příliš dlouhé číslo zobrazí: The length field must not be greater than 100.<br><br>Zadal-li chybný formát zobrazí: The length field must be a number.<br><br>Neprovede žádné změny a zůstane na obrazovce “Study Programme Edit”.  <br>U délky studia kontroluje to, že pole nesmí být prázdné a může obsahovat pouze čísla menší než 100 a pro desetinnou čárku je použita tečka. |
 
-**Alternativní scénář AS6 – Chybný formát délky programu**
+**Alternativní scénář AS6 – Chybný formát ceny programu**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
@@ -88,7 +88,7 @@ Založený nový studijní program.
 | 5g1 | Aktér | Vyplní všechny pole validními údaji, ale v poli Short Description zadá příliš mnoho znaků. |
 | 5g2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.  <br>Zobrazí chybovou hlášku:  <br>Neprovede žádné změny a zůstane na obrazovce “Study Programme Edit”.  <br>U krátkého popisu studijního programu kontroluje, že počet znaků není větší než 255. |
 
-**Alternativní scénář AS8 – Klonování studijního programu**
+**Alternativní scénář AS8 – Klonováví studijního programu**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
