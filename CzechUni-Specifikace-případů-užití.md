@@ -54,7 +54,7 @@ Rozsah tohoto dokumentu je v pouze v rámci projektu vývoje webové aplikace Cz
 | UC20 | Přiřazení role a správa profilu správce vysoké školy a správce studijních programů |
 | UC21 | Správa uživatelského profilu administrátorem |
 | UC22 | Správa přihlášek |
-| UC23 | Zobrazení aplikace v jazyce čínština |
+| UC23 | [Zobrazení aplikace v jazyce čínština](https://github.com/lukas-vit/czechuni/wiki/UC23-%E2%80%90-Zobrazen%C3%AD-aplikace-v-jazyce-%C4%8D%C3%ADn%C5%A1tina) |
 | UC24 | [Správa číselníku národností](https://github.com/lukas-vit/czechuni/wiki/UC24-%E2%80%90-Spr%C3%A1va-%C4%8D%C3%ADseln%C3%ADku-n%C3%A1rodnost%C3%AD) |
 | UC25 | [Správa číselníku jazyků](https://github.com/lukas-vit/czechuni/wiki/UC25-%E2%80%90-Spr%C3%A1va-%C4%8D%C3%ADseln%C3%ADku-jazyk%C5%AF) |
 | UC26 | [Zobrazení stránky "How to Apply"](https://github.com/lukas-vit/czechuni/wiki/UC26-%E2%80%90-Zobrazen%C3%AD-str%C3%A1nky-%E2%80%9CHow-to-Apply%E2%80%9D) |
