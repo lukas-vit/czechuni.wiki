@@ -36,7 +36,7 @@ Odstraněný profil uživatele.
 | 2   | Systém | Zobrazí obrazovku “Clients”, kde je seznam všech uživatelů typu “registrovaný uživatel”. |
 | 3   | Aktér | Klikne na tlačítko “DELETE” u profilu, který chce odstranit. |
 | 4   | Systém | Zobrazí modální okno s potvrzením o odstranění.  <br>Zobrazí:  <br>Nadpis - Delete confirmation<br><br>Text - Are you sure you want to delete this item?<br><br>Tlačítka - CLOSE WINDOW, DELETE, X |
-| 5   | Aktér | Stiskne tlačítko “DELETE” |
+| 5   | Aktér | Stiskne tlačítko “DELETE”. |
 | 6   | Systém | Odstraní uživatelský profil z aplikace a databáze.  <br>Zobrazí obrazovku “Clients”, kde již není odstranění profil.<br><br>Zobrazí hlášku o úspěšném provedení operace: Client deleted successfully |
 
 **Aleternativní scénář AS1 – Neodstranění uživatelského profilu**
@@ -54,7 +54,7 @@ Odstraněný profil uživatele.
 | 1b2 | Systém | Zobrazí obrazovku “Users”, kde je seznam všech uživatelů typu “správce vysoké školy”, “správce studijních programů” a “administrátor”. |
 | 1b3 | Aktér | Klikne na tlačítko “DELETE” u profilu, který chce odstranit. |
 | 1b4 | Systém | Zobrazí modální okno s potvrzením o odstranění.  <br>Zobrazí:  <br>Nadpis - Delete confirmation<br><br>Text - Are you sure you want to delete this item?<br><br>Tlačítka - CLOSE WINDOW, DELETE, X |
-| 1b5 | Aktér | Stiskne tlačítko “DELETE” |
+| 1b5 | Aktér | Stiskne tlačítko “DELETE”. |
 | 1b6 | Systém | Odstraní profil z aplikace a databáze.  <br>Zobrazí obrazovku “Users”, kde již není odstranění profil.<br><br>Zobrazí hlášku o úspěšném provedení operace: User deleted successfully |
 
 **Alternativní scénář AS3 – Neodstranění profilu správce vysoké školy nebo správce studijních programů nebo administrátor**
