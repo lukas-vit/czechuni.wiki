@@ -31,11 +31,11 @@ Založený nový studijní program.
 **Základní scénář**
 | Krok | Role | Akce |
 | --- | --- | --- |
-| 1   | Aktér | Klikne na tlačítko “Programmes” |
+| 1   | Aktér | Klikne na tlačítko “Programmes”. |
 | 2   | Systém | Zobrazí obrazovku “Study Programmes”, kde je seznam studijních programů, které má daný uživatel na starost. |
-| 3   | Aktér | Klikne na tlačítko “NEW” |
+| 3   | Aktér | Klikne na tlačítko “NEW”. |
 | 4   | Systém | Zobrazí obrazovku “Programme Information”, kde jsou všechny atributy studijního programu, které se musí nastavit.<br><br>Povinné tributy:  <br>Programme name, Programme Length, Application Deadline, Start Date, End Date, Price, Location, Specialization, Form of Study, University, Degree type, Languages, Required Attachments, Short Description, Long Description, Subjects, Requirements, Header Image, Logo Image |
-| 5   | Aktér | Vyplní správně potřebné atributy a stiskne tlačítko “SAVE” |
+| 5   | Aktér | Vyplní správně potřebné atributy a stiskne tlačítko “SAVE”. |
 | 6   | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Uloží a založí profil vysoké školy.  <br>Zobrazí obrazovku “Study Programmes”.<br><br>Zobrazí informační hlášku o úspěšném provedení operace: Programme stored successfully. |
 
 **Alternativní scénář AS1 – Zobrazení náhledu před uložením**
@@ -53,7 +53,7 @@ Založený nový studijní program.
 
 | Krok | Role | Akce |
 | --- | --- | --- |
-| 5c1 | Aktér | Stiskne tlačítko “CANCEL” |
+| 5c1 | Aktér | Stiskne tlačítko “CANCEL”. |
 | 5c2 | Systém | Zobrazí modální okno s potvrzením o opuštění zakladání studijního programu.  <br>Zobrazí:  <br>Nadpis - Cancel creating programme<br><br>Text - Are you sure you want to cancel creating programme? All your progress will be lost!<br><br>Tlačítka - CLOSE WINDOW, CONFIRL CANCEL, X |
 | 5c3 | Aktér | Stiskne tlačítko “CONFIRM CANCEL”. |
 | 5c4 | Systém | Neuloží provedené změny a zobrazí stránku “Study programmes”. |
@@ -62,7 +62,7 @@ Založený nový studijní program.
 
 | Krok | Role | Akce |
 | --- | --- | --- |
-| 5d1 | Aktér | Stiskne tlačítko “CANCEL” |
+| 5d1 | Aktér | Stiskne tlačítko “CANCEL”. |
 | 5d2 | Systém | Zobrazí modální okno s potvrzením o opuštění zakladání studijního programu.  <br>Zobrazí:  <br>Nadpis - Cancel creating programme<br><br>Text - Are you sure you want to cancel creating programme? All your progress will be lost!<br><br>Tlačítka - CLOSE WINDOW, CONFIRL CANCEL, X |
 | 5d3 | Aktér | Stiskne tlačítko “CLOSE WINDOW” nebo “X”. |
 | 5d4 | Systém | Neprovede žádné změny a zůstane na obrazovce “Study Programme Edit”. |
