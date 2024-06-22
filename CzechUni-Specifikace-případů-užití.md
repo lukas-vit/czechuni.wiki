@@ -60,5 +60,5 @@ Rozsah tohoto dokumentu je v pouze v rámci projektu vývoje webové aplikace Cz
 | UC26 | [Zobrazení stránky "How to Apply"](https://github.com/lukas-vit/czechuni/wiki/UC26-%E2%80%90-Zobrazen%C3%AD-str%C3%A1nky-%E2%80%9CHow-to-Apply%E2%80%9D) |
 | UC27 | [Odstranění studijního programu](https://github.com/lukas-vit/czechuni/wiki/UC27-%E2%80%90-Odstran%C4%9Bn%C3%AD-studijn%C3%ADho-programu) |
 | UC28 | [Správa povinných příloh](https://github.com/lukas-vit/czechuni/wiki/UC28-%E2%80%90-Spr%C3%A1va-povinn%C3%BDch-p%C5%99%C3%ADloh) |
-| UC29 | Správa zaměření studijních programů |
+| UC29 | [Správa studijních programů](https://github.com/lukas-vit/czechuni/wiki/UC29-%E2%80%90-Spr%C3%A1va-zam%C4%9B%C5%99en%C3%AD-studijn%C3%ADho-programu) |
 | UC30 | [Odstranění uživatelského profilu](https://github.com/lukas-vit/czechuni/wiki/UC30-%E2%80%90-Odstran%C4%9Bn%C3%AD-u%C5%BEivatelsk%C3%A9ho-profilu) |
