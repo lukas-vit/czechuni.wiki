@@ -47,7 +47,7 @@ Rozsah tohoto dokumentu je v pouze v rámci projektu vývoje webové aplikace Cz
 | UC13 | [Správa doplňkových služeb](https://github.com/lukas-vit/czechuni/wiki/UC13-%E2%80%90-Spr%C3%A1va-dopl%C5%88kov%C3%BDch-slu%C5%BEeb) |
 | UC14 | [Založení profilu vysoké školy](https://github.com/lukas-vit/czechuni/wiki/UC14-%E2%80%90-Zalo%C5%BEen%C3%AD-profilu-vysok%C3%A9-%C5%A1koly) |
 | UC15 | [Správa profilu vysoké školy](https://github.com/lukas-vit/czechuni/wiki/UC15-%E2%80%90-Spr%C3%A1va-profilu-vysok%C3%A9-%C5%A1koly) |
-| UC16 | Zneaktivnění profilu vysoké školy |
+| UC16 | [Zaktivnění/zneaktivnění profilu vysoké školy](https://github.com/lukas-vit/czechuni/wiki/UC16-%E2%80%90-Zaktivn%C4%9Bn%C3%AD-zneaktivn%C4%9Bn%C3%AD-profilu-vysok%C3%A9-%C5%A1koly) |
 | UC17 | Založení studijního programu |
 | UC18 | Správa studijního programu |
 | UC19 | Zneaktivnění studijního programu |
