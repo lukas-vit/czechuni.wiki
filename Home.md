@@ -138,4 +138,4 @@ Obsah dokumentu:
 - Výsledky testů
 - Chyby 
 
-**[Seznam obrazovek](https://github.com/lukas-vit/czechuni/wiki/Seznam-obrazovek)**
+**[Seznam obrazovek](https://github.com/lukas-vit/czechuni/wiki/CzechUni-Seznam-obrazovek)**
