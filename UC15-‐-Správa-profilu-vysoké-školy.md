@@ -28,14 +28,16 @@ Aktér se nachází na jakékoliv obrazovce v administrátorské sekci Administr
 
 Upravený profil vysoké školy.
 
+**Základní scénář - Administrátor a správce studijních programů**
+
 | <sub>Krok</sub> | <sub>Role</sub> | <sub>Akce</sub> |
 | --- | --- | --- |
-| <sub>1</sub> | <sub>Aktér</sub> | <sub>Klikne na tlačítko “Universities” v levém menu.</sub> |
-| <sub>2</sub> | <sub>Systém</sub> | <sub>Zobrazí obrazovku “Universities”, kde je seznam vysokých škol.</sub> |
-| <sub>3</sub> | <sub>Aktér</sub> | <sub>Klikne na tlačítko “EDIT” u vysoké školu, jejíž profil chce upravit.</sub> |
-| <sub>4</sub> | <sub>Systém</sub> | <sub>Zobrazí stránku “About University”, kde jsou v první záložce všechny atributy vysoké školy, které může uživatel upravit a v druhé záložce jsou přiřazené studijní programy.  <br><br/>Atributy Povinné:</sub><br><br><sub>About University, University Name, University Type, University Email, University Phone, University Website, University City, University Street and Number, University Zip Code,  <br>Atributy nepovinné:  <br>University Location Map, Number of University Programmes, Number of Students each Year, Date of University Foundation, Facebook link, Instagram link, X (Twitter) link, Youtube link, LinkedIn link, Header Image, Logo image Instagram link, X (Twitter) link, Youtube link, LinkedIn link, Logo image.</sub> |
-| <sub>5</sub> | <sub>Aktér</sub> | <sub>Upraví potřebné atributy a stiskne tlačítko “SAVE”.</sub> |
-| <sub>6</sub> | <sub>Systém</sub> | <sub>Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.</sub><br><br><sub>Uloží a upraví profil vysoké školy.  <br>Zobrazí obrazovku “Universities”</sub><br><br><sub>Zobrazí informační hlášku o úspěšném provedení operace: University updated successfully.</sub> |
+| 1 | Aktér | Klikne na tlačítko “Universities” v levém menu. |
+| 2 | Systém | Zobrazí obrazovku “Universities”, kde je seznam vysokých škol. |
+| 3 | Aktér | Klikne na tlačítko “EDIT” u vysoké školu, jejíž profil chce upravit. |
+| 4 | Systém | Zobrazí stránku “About University”, kde jsou v první záložce všechny atributy vysoké školy, které může uživatel upravit a v druhé záložce jsou přiřazené studijní programy.  <br><br/>Atributy Povinné:<br><br><sub>About University, University Name, University Type, University Email, University Phone, University Website, University City, University Street and Number, University Zip Code,  <br>Atributy nepovinné:  <br>University Location Map, Number of University Programmes, Number of Students each Year, Date of University Foundation, Facebook link, Instagram link, X (Twitter) link, Youtube link, LinkedIn link, Header Image, Logo image Instagram link, X (Twitter) link, Youtube link, LinkedIn link, Logo image. |
+| 5 | Aktér | Upraví potřebné atributy a stiskne tlačítko “SAVE”. |
+| 6 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.</sub><br><br><sub>Uloží a upraví profil vysoké školy.  <br>Zobrazí obrazovku “Universities”</sub><br><br><sub>Zobrazí informační hlášku o úspěšném provedení operace: University updated successfully. |
 
 **Základní scénář - Správce vysoké školy**
 
