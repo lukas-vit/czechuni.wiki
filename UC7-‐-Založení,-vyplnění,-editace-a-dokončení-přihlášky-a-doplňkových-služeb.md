@@ -156,3 +156,10 @@ Stav přihlášky je dokončená a odeslána, registrovanému uživateli systém
 | --- | --- | --- |
 | 10n1 | Aktér | Vyplní pole Start Date nebo End Date nevalidním formátem. |
 | 10n2 | Systém | Validuje vyplnění polí. <br><br>Neuloží zadané datum. Zůstane na obrazovce “Application form – Previous Study”. <br><br>Zobrazí chybovou hlášku: End date must be in DD-MM-YYYY format. <br><br>Kontroluje, že datum má formát DD-MM-YYYY. |
+
+**Alternativní scénář AS15 - Nevyplnění volného pole u Services**
+
+| Krok | Role | Akce |
+| --- | --- | --- |
+| 15o1 | Aktér | Nevyplní volné pole na dodatečnou službu a klikne na tlačítko "CONTINUE". |
+| 15o2 | Systém | Validuje vyplnění polí. Zobrazí chybovou hlášku: The Other Services to Support your Convenient Daily Life in Czechia is required. |
