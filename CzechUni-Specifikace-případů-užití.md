@@ -38,7 +38,7 @@ Rozsah tohoto dokumentu je v pouze v rámci projektu vývoje webové aplikace Cz
 | UC4 | [Zobrazení profilu vysoké školy ](https://github.com/lukas-vit/czechuni/wiki/UC4-%E2%80%90-Zobrazen%C3%AD-profilu-vysok%C3%A9-%C5%A1koly) |
 | UC5 | [Přihlášení do aplikace](https://github.com/lukas-vit/czechuni/wiki/UC5-%E2%80%90-P%C5%99ihl%C3%A1%C5%A1en%C3%AD-do-aplikace) |
 | UC6 | [Správa uživatelského profilu](https://github.com/lukas-vit/czechuni/wiki/UC6-%E2%80%90-Spr%C3%A1va-u%C5%BEivatelsk%C3%A9ho-profilu) |
-| UC7 | Založení, vyplnění, editace a dokončení přihlášky a doplňkových služeb |
+| UC7 | [Založení, vyplnění, editace a dokončení přihlášky a doplňkových služeb](https://github.com/lukas-vit/czechuni/wiki/UC7-%E2%80%90-Zalo%C5%BEen%C3%AD,-vypln%C4%9Bn%C3%AD,-editace-a-dokon%C4%8Den%C3%AD-p%C5%99ihl%C3%A1%C5%A1ky-a-dopl%C5%88kov%C3%BDch-slu%C5%BEeb) |
 | UC8 | [Vyplnění kontaktního formuláře "Contact Us"](https://github.com/lukas-vit/czechuni/wiki/UC8-%E2%80%90-Vypln%C4%9Bn%C3%AD-kontaktn%C3%ADho-formul%C3%A1%C5%99e-%22Contact-Us%22) |
 | UC9 | [Zobrazení stránky "About Us"](https://github.com/lukas-vit/czechuni/wiki/UC9-%E2%80%90-Zobrazen%C3%AD-str%C3%A1nky-%E2%80%9CAbout-Us%E2%80%9D) |
 | UC10 | [Zobrazení stránky "Study in Czechia"](https://github.com/lukas-vit/czechuni/wiki/UC10-%E2%80%90-Zobrazen%C3%AD-str%C3%A1nky-%22Study-in-Czechia%22) |
