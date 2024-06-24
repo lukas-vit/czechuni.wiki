@@ -59,7 +59,7 @@ Stav přihlášky je dokončená a odeslána, registrovanému uživateli systém
 | 25  | Systém | Zasílá registrovanému uživateli potvrzení o dokončení přihlášky na e-mailovou adresu, která je registračním údajem. Emailová zpráva obsahuje detail přihlášky a odkaz do sekce Applications registrovaného uživatele. |
 | 26  | Systém | Zasílá na emailovou adresu [info@czecheducation.com](mailto:info@czecheducation.com) notifikaci o podané přihlášce ke studijnímu programu. Email obsahuje detail přihlášky, přílohy přihlášky a odkaz na podanou přihlášku. |
 
-**Alternativní scénář AS1 – zrušení založené a rozpracované přihlášky**
+**Alternativní scénář AS1 – Zrušení založené a rozpracované přihlášky**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
@@ -68,7 +68,7 @@ Stav přihlášky je dokončená a odeslána, registrovanému uživateli systém
 | Xa3 | Aktér | Klikne na tlačítko “Delete application form”. |
 | Xa4 | Systém | Smaže založenou přihlášku a její přílohy z Applications v uživatelském profilu.   <br><br>Zobrazí stránku “Find my Education”. |
 
-**Alternativní scénář AS2 – částečné zrušení rozpracované přihlášky**
+**Alternativní scénář AS2 – Částečné zrušení rozpracované přihlášky**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
@@ -77,7 +77,7 @@ Stav přihlášky je dokončená a odeslána, registrovanému uživateli systém
 | Xb3 | Aktér | Klikne na tlačítko “Close window” nebo “X” |
 | Xb4 | Systém | Zavře modální okno, zůstane na stejné obrazovce. |
 
-**Alternativní scénář AS3 – uložení přihlášky a opuštění vyplňování přihlášky**
+**Alternativní scénář AS3 – Uložení přihlášky a opuštění vyplňování přihlášky**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
@@ -85,40 +85,40 @@ Stav přihlášky je dokončená a odeslána, registrovanému uživateli systém
 | Xc2 | Systém | Zobrazí hlášku: “Application was saved successfully”, uloží do Applications v uživatelském profilu rozpracovanou přihlášku a její přílohy. |
 | Xc3 | Systém | Přesměruje registrovaného uživatele na obrazovku “Profile – Your Applications”. |
 
-**Alternativní scénář AS4 – vrácení zpět na předchozí obrazovku**
+**Alternativní scénář AS4 – Vrácení zpět na předchozí obrazovku**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 3d1, 9d1, 12d1, 15d1, 16d1, 17d1, 20d1, 23d1 | Aktér | V každém (vyjma první kroku) uživatelském kroku hlavního scénáře může kliknout na tlačítko “BACK”, kterým se vrátí na předchozí obrazovku. |
 | Xd2 | Systém | Nevaliduje vyplněné údaje z obrazovky, ze které se registrovaný uživatel vrátil na předchozí ani vyplněné údaje neuloží a zobrazí registrovanému uživateli předchozí obrazovku UC7. |
 
-**Alternativní scénář AS5 – nezaškrtnutí check-box GDPR**
+**Alternativní scénář AS5 – Nezaškrtnutí check-box GDPR**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 3e1 | Aktér | Nezaškrtne check-box  “ <br><br>I agree to the Terms and Conditions and Privacy Policy <br><br>” a klikne na tlačítko “CONTINUE”. |
 | 3e2 | Systém | Neuloží data z přihlášky a nezobrazí obrazovku “Application form - Addresses”. <br><br>Zobrazí chybovou hlášku: “You must accept GDPR to continue.” |
 
-**Alternativní scénář AS6 – nevyplnění některých povinných údajů v přihlášce u Personal Information**
+**Alternativní scénář AS6 – Nevyplnění některých povinných údajů v přihlášce u Personal Information**
 
 <table><tbody><tr><th><p>Krok&nbsp;</p></th><th><p>Role&nbsp;</p></th><th><p>Akce&nbsp;</p></th></tr><tr><td><p>3f1&nbsp;</p><p>&nbsp;</p></td><td><p>Aktér&nbsp;</p></td><td><p>Nechá některý atribut nevyplněný a stiskne tlačítko “CONTINUE”.&nbsp;</p></td></tr><tr><td><p>3f2&nbsp;</p></td><td><p>Systém&nbsp;</p></td><td><p>Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.&nbsp;<br>Neprovede žádné změny a zůstane na stejné obrazovce.&nbsp;</p><p>&nbsp;</p><p>Zobrazí chybovou hlášku:&nbsp;</p><ul><li>Není-li vyplněno pole First Name zobrazí: First Name is required.&nbsp;</li><li>Není-li vyplněno pole Last Name zobrazí: Last Name is required.&nbsp;</li><li>Není-li vyplněno pole Gender zobrazí: Gender is required.&nbsp;</li><li>Není-li vyplněno pole Birth Date&nbsp;zobrazí: Birth date must be in DD-MM-YYYY format.&nbsp;</li><li>Není-li vyplněno pole Birth Place zobrazí: Birth place is required.&nbsp;</li><li>Není-li vyplněno pole Phone zobrazí: Phone number is invalid.&nbsp;</li><li>Není-li vyplněno pole Passport Number zobrazí: Passport number is required.&nbsp;</li></ul></td></tr></tbody></table>
 
-**Alternativní scénář AS7 – nevyplnění některých povinných údajů v přihlášce u Address**
+**Alternativní scénář AS7 – Nevyplnění některých povinných údajů v přihlášce u Address**
 
 <table><tbody><tr><th><p>Krok&nbsp;</p></th><th><p>Role&nbsp;</p></th><th><p>Akce&nbsp;</p></th></tr><tr><td><p>8g1&nbsp;</p><p>&nbsp;</p></td><td><p>Aktér&nbsp;</p></td><td><p>Nechá některý atribut nevyplněný a stiskne tlačítko “CONTINUE”.&nbsp;</p></td></tr><tr><td><p>8g2&nbsp;</p></td><td><p>Systém&nbsp;</p></td><td><p>Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.&nbsp;<br>Neprovede žádné změny a zůstane na stejné obrazovce.&nbsp;</p><p>&nbsp;</p><p>Zobrazí chybovou hlášku:&nbsp;</p><ul><li>Není-li vyplněno pole Street (u Permanent Address) zobrazí: Street is required.&nbsp;</li><li>Není-li vyplněno pole City (u Permanent Address) zobrazí: City is required.&nbsp;</li><li>Není-li vyplněno pole ZIP Code (u Permanent Address)&nbsp;zobrazí: Zip is required.&nbsp;</li><li>Není-li vyplněno pole Street (u Contact Address) zobrazí: Street is required.&nbsp;</li><li>Není-li vyplněno pole City (u Contact Address) zobrazí: City is required.&nbsp;</li><li>Není-li vyplněno pole ZIP Code (u Contact Address)&nbsp;zobrazí: Zip is required.&nbsp;</li></ul></td></tr></tbody></table>
 
-**Alternativní scénář AS8 – nevyplnění některých povinných údajů v přihlášce u Previous Study**
+**Alternativní scénář AS8 – Nevyplnění některých povinných údajů v přihlášce u Previous Study**
 
 <table><tbody><tr><th><p>Krok&nbsp;</p></th><th><p>Role&nbsp;</p></th><th><p>Akce&nbsp;</p></th></tr><tr><td><p>8h1&nbsp;</p></td><td><p>Aktér&nbsp;</p></td><td><p>Nechá některý atribut nevyplněný a stiskne tlačítko “CONTINUE”.&nbsp;</p></td></tr><tr><td><p>8h2&nbsp;</p></td><td><p>Systém&nbsp;</p></td><td><p>Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.&nbsp;<br>Neprovede žádné změny a zůstane na stejné obrazovce.&nbsp;</p><p>&nbsp;</p><p>Zobrazí chybovou hlášku:&nbsp;</p><p>Pro Previous Study: University:&nbsp;</p><ul><li>Není-li vyplněno pole University Name zobrazí: University Name is required.&nbsp;</li><li>Není-li vyplněno pole Field of Study zobrazí: Field of study is required.&nbsp;</li><li>Není-li vyplněno pole&nbsp;Study Branch&nbsp;zobrazí: Specialization is required.&nbsp;</li><li>Není-li vyplněno pole Start Date zobrazí: Start date must be in DD-MM-YYYY format.&nbsp;</li><li>Není-li vyplněno pole End Date zobrazí: End date must be in DD-MM-YYYY format.&nbsp;</li><li>Není-li vyplněno pole University Country zobrazí: University Country is required.&nbsp;</li></ul><p>Pro Previous Study: High School&nbsp;</p><ul><li>Není-li vyplněno pole School Name zobrazí: School Name is required.&nbsp;</li><li>Není-li vyplněno pole School Country zobrazí: School Country is required.&nbsp;</li><li>Není-li vyplněno pole End Date zobrazí: End date must be in DD-MM-YYYY format.&nbsp;</li></ul></td></tr></tbody></table>
 
-**Alternativní scénář AS9 - nenahrání některých povinných příloh**
+**Alternativní scénář AS9 - Nenahrání některých povinných příloh**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 19i1 | Aktér | Nenahraje všechny požadované přílohy povinné ke studijnímu programu a klikne na tlačítko "CONTINUE”. |
 | 19i2 | Systém | Validuje nahrání příloh a formát příloh.<br><br>Neuloží nahrané přílohy. Zůstane na obrazovce “Application form – Attachments”. <br><br>Zobrazí chybovou hlášku: Please upload all required attachments. Ensure files are in the correct format. |
 
-**Alternativní scénář AS10 - nahrání příloh nepovoleného formátu nebo**
+**Alternativní scénář AS10 - Nahrání příloh nepovoleného formátu nebo**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
@@ -143,7 +143,7 @@ Stav přihlášky je dokončená a odeslána, registrovanému uživateli systém
 | 3l1 | Aktér | Vyplní pole Birth Date nevalidním formátem. |
 | 3l2 | Systém | Validuje vyplnění polí. <br><br>Neuloží zadané datum. Zůstane na obrazovce “Application form – Personal Information”. <br><br>Zobrazí chybovou hlášku: Birth date must be in DD-MM-YYYY format. <br><br>Kontroluje že datum má formát DD-MM-YYYY |
 
-**Alternativní scénář AS13 - Chybný formát data narození**
+**Alternativní scénář AS13 - Chybný formát telefonu**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
