@@ -134,7 +134,7 @@ Stav přihlášky je dokončená a odeslána, registrovanému uživateli systém
 | 1k3 | Aktér | Klikne na záložku Applications v levém menu. |
 | 1k4 | Systém | Zobrazí obrazovku „Profile – Your Applications“, kde je seznam dokončených a rozpracovaných přihlášek. |
 | 1k5 | Aktér | Klikne na tlačítko „CONTINUE“ u rozpracované přihlášky. |
-| 1k6 | Systém | Otevře rozpracovanou přihlášku na kroku v kterém byla uložena. |
+| 1k6 | Systém | Otevře rozpracovanou přihlášku na kroku, ve kterém byla uložena. |
 
 **Alternativní scénář AS12 - Chybný formát data narození**
 
