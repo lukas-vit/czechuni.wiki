@@ -32,7 +32,7 @@ Uživatel má zobrazený katalog studijních programů.
 
 | Krok | Role | Akce |
 | --- | --- | --- |
-| 1   | Aktér | Stiskne tlačítko “FIND YOUR PROGRAMME” nebo položku menu v horní liště “Programmes” v horní liště. |
+| 1   | Aktér | Stiskne tlačítko “FIND YOUR PROGRAMME” nebo položku menu v horní liště “Programmes” v horní liště nebo tlačítko "VIEW ALL STUDY PROGRAMMES" v sekci Programmes.|
 | 2   | Systém | Zobrazí obrazovku “Programmes”, na které zobrazí všechny aktivní studijní programy. |
 | 3   | Aktér | Prohlíží si zobrazené aktivní studijní programy. |
 
