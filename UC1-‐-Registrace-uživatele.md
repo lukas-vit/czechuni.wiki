@@ -45,30 +45,30 @@ Uživatel je zaregistrovaný a je informován o úspěšné registraci a násled
 
 | Krok | Role | Akce |
 | --- | --- | --- |
-| 2a1 | Aktér | Klikne na odkaz „Terms and Conditions” |
-| 2a2 | Systém | Zobrazí obrazovku “Terms and conditions”. |
-| 2a3 | Aktér | Může si přečíst Terms and Conditions<br><br>Klikne na tlačítko “REGISTER”. |
-| 2a4 | Systém | Zobrazí opětovně obrazovku “Registration”. |
+| 3a1 | Aktér | Klikne na odkaz „Terms and Conditions” |
+| 3a2 | Systém | Zobrazí obrazovku “Terms and conditions”. |
+| 3a3 | Aktér | Může si přečíst Terms and Conditions<br><br>Klikne na tlačítko “REGISTER”. |
+| 3a4 | Systém | Zobrazí opětovně obrazovku “Registration”. |
 | 3   | Aktér | Pokračuje krokem 3 v Základním scénáři. |
 
 **Alternativní scénář AS2 – Zobrazení Privacy policy**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
-| 2b1 | Aktér | Klikne na odkaz „Privacy policy” |
-| 2b2 | Systém | Přesune uživatele na obrazovku Privacy policy |
-| 2b3 | Aktér | Může si přečíst Privacy policy<br><br>Klikne tlačítko “REGISTER”. |
-| 2b4 | Systém | Přesune uživatele zpět na stránku “Registration”. |
+| 3b1 | Aktér | Klikne na odkaz „Privacy policy” |
+| 3b2 | Systém | Přesune uživatele na obrazovku Privacy policy |
+| 3b3 | Aktér | Může si přečíst Privacy policy<br><br>Klikne tlačítko “REGISTER”. |
+| 3b4 | Systém | Přesune uživatele zpět na stránku “Registration”. |
 | 3   | Aktér | Pokračuje krokem 4 v Základním scénáři. |
 
 **Alternativní scénář AS3 – Zobrazení Přihlášení – Neregistrovaný uživatel**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
-| 2c1 | Aktér | Klikne na odkaz „Already registered?” |
-| 2c2 | Systém | Zobrazí obrazovku “Login”. |
-| 2c3 | Aktér | Klikne na tlačítko „Register”. |
-| 2c4 | Systém | Zobrazí obrazovku “Registration”. |
+| 3c1 | Aktér | Klikne na odkaz „Already registered?” |
+| 3c2 | Systém | Zobrazí obrazovku “Login”. |
+| 3c3 | Aktér | Klikne na tlačítko „Register”. |
+| 3c4 | Systém | Zobrazí obrazovku “Registration”. |
 | 3   | Aktér | Pokračuje krokem 3 v Základním scénáři. |
 
 **Alternativní scénář AS4 – Nevyplnění povinných údajů**
