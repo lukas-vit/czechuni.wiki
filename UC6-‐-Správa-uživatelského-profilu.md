@@ -8,7 +8,7 @@ UC6
 
 **Identifikace obrazovek, které se vztahují k případu užití**
 
-Profile, Account Information, Update Password, Your Applications, Application Information – Previous Studies, Application Information – Adresses, Application Information – Personal Information, Find my Education
+Profile, Profile - Account Information, Profile – Password Update, Profile – Your Applications, Application Information – Previous Studies, Application Information – Adresses, Application Information – Personal Information, Find my Education
 
 **Cíl případu užití**
 
@@ -33,49 +33,49 @@ Zobrazený uživatelský profil přihlášeného registrovaného uživatele a ul
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 1   | Aktér | Klikne na ikonu uživatelského profilu (na své uživatelské jméno) v horní liště obrazovky a vybere tlačítko “Profile”. |
-| 2   | Systém | Zobrazí obrazovku “Account Information”, kde jsou předvyplněná pole k editaci.  <br><br/>Zobrazená pole k editaci:  <br>First Name, Last Name, Phone, Email |
+| 2   | Systém | Zobrazí obrazovku “Profile - Account Information”, kde jsou předvyplněná pole k editaci.  <br><br/>Zobrazená pole k editaci:  <br>First Name, Last Name, Phone, Email |
 | 3   | Aktér | Edituje údaje, zadává validní údaje a klikne na tlačítko “SAVE”. |
-| 4   | Systém | Ukládá zeditované údaje do databáze. Stále zobrazuje obrazovku “Account Information”. |
+| 4   | Systém | Ukládá zeditované údaje do databáze. Stále zobrazuje obrazovku “Profile - Account Information”. |
 
 **Alternativní scénář AS1-1 - nevyplnění údajů při úpravě profilu**
 
-<table><tbody><tr><th><p>Krok</p></th><th><p>Role</p></th><th><p>Akce</p></th></tr><tr><td><p>3a1</p></td><td><p>Aktér</p></td><td><p>Odstraní některý z předvyplněných údajů a nevyplní pole novým údajem.</p></td></tr><tr><td><p>3a2</p></td><td><p>Systém</p></td><td><p>Validuje vyplnění polí. Zobrazí chybovou hlášku:</p><ul><li>Chybí-li vyplněné First Name zobrazí: First Name is required.</li><li>Chybí-li vyplněné Last Name zobrazí: Last Name is required.</li><li>Chybí-li vyplněný Email zobrazí: Email is invalid.</li><li>Chybí-li vyplněný Phone zobrazí: Phone number is invalid.</li></ul><p>Neuloží provedené změny, zůstane na obrazovce “Account Information”.</p></td></tr></tbody></table>
+<table><tbody><tr><th><p>Krok</p></th><th><p>Role</p></th><th><p>Akce</p></th></tr><tr><td><p>3a1</p></td><td><p>Aktér</p></td><td><p>Odstraní některý z předvyplněných údajů a nevyplní pole novým údajem.</p></td></tr><tr><td><p>3a2</p></td><td><p>Systém</p></td><td><p>Validuje vyplnění polí. Zobrazí chybovou hlášku:</p><ul><li>Chybí-li vyplněné First Name zobrazí: First Name is required.</li><li>Chybí-li vyplněné Last Name zobrazí: Last Name is required.</li><li>Chybí-li vyplněný Email zobrazí: Email is invalid.</li><li>Chybí-li vyplněný Phone zobrazí: Phone number is invalid.</li></ul><p>Neuloží provedené změny, zůstane na obrazovce “Profile - Account Information”.</p></td></tr></tbody></table>
 
 **Alternativní scénář AS1-2 – duplikace emailů při úpravě profilu**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 3b1 | Aktér | Edituje pole Email a zadá emailovou adresu, která je již obsazená |
-| 3b2 | Systém | Validuje vyplnění polí. Zobrazí chybovou hlášku: The email has already been taken.<br><br>Neuloží provedené změny, zůstane na obrazovce “Account Information”. |
+| 3b2 | Systém | Validuje vyplnění polí. Zobrazí chybovou hlášku: The email has already been taken.<br><br>Neuloží provedené změny, zůstane na obrazovce “Profile - Account Information”. |
 
 **Alternativní scénář AS1-3 – chybný formát telefonu při úpravě profilu**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 2c1 | Aktér | Edituje pole Phone a zadá nevalidní formát telefonníáho čísla. |
-| 2c2 | Systém | Validuje vyplnění polí. (U telefonu kontruloje že jsou zadané pouze čísla, že pole není prázdné a že řetězec čísel má alespoň 9 čísel, může obsaovat předčíslí).  <br>Zobrazí chybovou hlášku: Phone number is invalid.<br><br>Neuloží provedené změny, zůstane na obrazovce “Account Information”. |
+| 2c2 | Systém | Validuje vyplnění polí. (U telefonu kontruloje že jsou zadané pouze čísla, že pole není prázdné a že řetězec čísel má alespoň 9 čísel, může obsaovat předčíslí).  <br>Zobrazí chybovou hlášku: Phone number is invalid.<br><br>Neuloží provedené změny, zůstane na obrazovce “Profile - Account Information”. |
 
 **Základní scénář 2 - Správa přihlášek - zobrazení dokončených přihlášek**
 
 | Kroky | Role | Akce |
 | --- | --- | --- |
 | 1   | Aktér | Klikne na ikonu profilu v horní liště obrazovky a klikne na tlačítko “Profile”. |
-| 2   | Systém | Zobrazí obrazovku “Account Information”. |
+| 2   | Systém | Zobrazí obrazovku “Profile - Account Information”. |
 | 3   | Aktér | Klikne na záložku “Aplications” v levém menu. |
-| 4   | Systém | Zobrazí obrazovku “Your Applications”, kde jsou rozpracované a dokončené přihlášky. |
+| 4   | Systém | Zobrazí obrazovku “Profile – Your Applications”, kde jsou rozpracované a dokončené přihlášky. |
 | 5   | Aktér | Klikne na dokončenou přihlášku (Completed) na tlačítko “DETAIL”. |
 | 6   | Systém | Zobrazuje Summary podané přihlášky ke studijnímu programu. |
 | 7   | Aktér | Klikne na tlačítko “BACK”. |
-| 8   | Systém | Zobrazí obrazovku “Your Applications”. |
+| 8   | Systém | Zobrazí obrazovku “Profile – Your Applications”. |
 
 **Základní scénář 3 - Změna hesla**
 
 | Kroky | Role | Akce |
 | --- | --- | --- |
 | 1   | Aktér | Klikne na ikonu profilu v horní liště obrazovky a klikne na tlačítko “Profile”. |
-| 2   | Systém | Zobrazí obrazovku “Account Information”. |
+| 2   | Systém | Zobrazí obrazovku “Profile - Account Information”. |
 | 3   | Aktér | Klikne na záložku “Password” |
-| 4   | Systém | Zobrazí obrazovku “Update Password”, kde jsou zobrazené pole k vyplnění.  <br><br/>Zobrazená pole:  <br>Current password, New Password, Confirm Password |
+| 4   | Systém | Zobrazí obrazovku “Profile – Password Update”, kde jsou zobrazené pole k vyplnění.  <br><br/>Zobrazená pole:  <br>Current password, New Password, Confirm Password |
 | 5   | Aktér | Vyplní pole Current password současným heslem a poté si zvolí nové heslo (heslo musí mít alespoň 8 znaků, malé veké znaky a speciální znaky a číslici), které vyplní do polí New password a Confirm password.<br><br>Klikne na tlačítko “SAVE”. |
 | 6   | Systém | Změní údaje a uloží je do databáze. Zobrazí informativní hlášku o uloženi (Saved.) Stále zobrazuje obrazovku “Password”. |
 
@@ -84,7 +84,7 @@ Zobrazený uživatelský profil přihlášeného registrovaného uživatele a ul
 | Kroky | Role | Akce |
 | --- | --- | --- |
 | 5d1 | Aktér | Vyplní pole Current Password současným heslem a poté zadá nevalidní řetězec do pole New Password. |
-| 5d2 | Systém | Ihned zvaliduje pole New Password a zobrazí chybovou hlášku: Password must contain at least 8 characters, including one uppercase letter, one lowercase letter, and one number.<br><br>Neuloží provedené změny, zůstane na obrazovce “Update Password”. |
+| 5d2 | Systém | Ihned zvaliduje pole New Password a zobrazí chybovou hlášku: Password must contain at least 8 characters, including one uppercase letter, one lowercase letter, and one number.<br><br>Neuloží provedené změny, zůstane na obrazovce “Profile – Password Update”. |
 
 **Alternativní scénář AS3-5 - Chybně zadané potvrzení nového hesla**
 
@@ -92,7 +92,7 @@ Zobrazený uživatelský profil přihlášeného registrovaného uživatele a ul
 | --- | --- | --- |
 | 4e1 | Aktér | Vyplní pole Current password současným heslem a poté si zvolí nové heslo (heslo musí mít alespoň 8 znaků, malé veké znaky a speciální znaky a číslici), které vyplní do pole New Password. |
 | 4e2 | Aktér | Zadá do pole Confirm Password jiný řetězec než , který zadal do pole New Password. |
-| 4e3 | Systém | Ihned zvaliduje pole Confirm Password a zobrazí chybovou hlášku: Passwords do not match.<br><br>Neuloží provedené změny, zůstane na obrazovce “Update Password” |
+| 4e3 | Systém | Ihned zvaliduje pole Confirm Password a zobrazí chybovou hlášku: Passwords do not match.<br><br>Neuloží provedené změny, zůstane na obrazovce “Profile – Password Update” |
 
 **Alternativní scénář AS3-6 - Chybně zadané původní heslo**
 
@@ -107,7 +107,7 @@ Zobrazený uživatelský profil přihlášeného registrovaného uživatele a ul
 | Kroky | Role | Akce |
 | --- | --- | --- |
 | 1   | Aktér | Klikne na ikonu profilu v horní liště obrazovky a klikne na tlačítko “Profile”. |
-| 2   | Systém | Zobrazí obrazovku “Account Information”. |
+| 2   | Systém | Zobrazí obrazovku “Profile - Account Information”. |
 | 3   | Aktér | Klikne na záložku “Application Information – Personal Information”. |
 | 4   | Systém | Zobrazí obrazovku “Application Information - Profile Information”, kde jsou předvyplněná pole k editaci.  <br>Zobrazí:  <br>Passport Number, Highest Education Level, Gender, Birth Date, Birth Place, Nationality |
 | 5   | Aktér | Edituje potřebné údaje a stiskne tlačítko “SAVE”. |
