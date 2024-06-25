@@ -8,7 +8,7 @@ UC8
 
 **Identifikace obrazovek, které se vztahují k případu užití**
 
-Programme, Find your education, Contact Us
+Programme, Find your Education, Contact Us
 
 **Cíl případu užití**
 
@@ -62,7 +62,7 @@ Po vyplnění kontaktního formuláře a jeho uzavření přes tlačítko “Sen
 
 | Krok | Role | Akce |
 | --- | --- | --- |
-| 1   | Aktér | Klikne na tlačítko “Contact us” v horní liště obrazovky “Find your Education” nebo se nachází na na detailu studijního programu (Obrazovka Programme). |
+| 1   | Aktér | Klikne na tlačítko “Contact Us” v horní liště obrazovky “Find your Education” nebo se nachází na na detailu studijního programu (Obrazovka Programme). |
 | 2   | Systém | Zobrazí obrazovku “Contact Us Form”. |
 | 3   | Aktér | Vyplní registrační údaje v okně “Contact Us Form”((First name, Last name, Email, Phone). |
 | 4   | Aktér | Nezaškrtne check-box “I want to register”. |
