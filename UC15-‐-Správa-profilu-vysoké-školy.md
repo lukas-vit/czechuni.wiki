@@ -30,7 +30,7 @@ Upravený profil vysoké školy.
 
 **Základní scénář - Administrátor a správce studijních programů**
 
-| <sub>Krok</sub> | <sub>Role</sub> | <sub>Akce</sub> |
+|Krok | Role | Akce |
 | --- | --- | --- |
 | 1 | Aktér | Klikne na tlačítko “Universities” v levém menu. |
 | 2 | Systém | Zobrazí obrazovku “Administration – Universities”, kde je seznam vysokých škol. |
