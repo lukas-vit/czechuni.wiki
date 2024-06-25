@@ -44,7 +44,7 @@ Stav přihlášky je dokončená a odeslána, registrovanému uživateli systém
 | 10  | Systém | Zobrazí obrazovku “Application Form – Previous Study” a z uživatelského profilu registrovaného uživatele dotáhne údaje o předešlém studiu.  Podle vyplnění údaje “Highest Education Level” na obrazovce “Application Form – Personal Information” se doplní a dále nabídne k editaci buď údaje v sekci University nebo v sekci Secondary education. <br><br>Atributy k editaci pro Previous Study: University: University Name, University Country, Start Date, End Date, Field of Study, Study Branch <br><br>Atributy k editaci pro Previous Study: High School: School Name, School Country, End Date |
 | 11  | Aktér | Edituje potřebné údaje a klikne na tlačítko “CONTINUE”. |
 | 12  | Systém | Validuje vyplnění povinných polí a formátu, uloží rozpracovanou přihlášku ke studijnímu programu do Applications v uživatelském profilu, uloží zadaná data do databáze a do uživatelského profilu, stav přihlášky: rozpracovaná. |
-| 13  | Systém | Zobrazí obrazovku “Application form - Services”. |
+| 13  | Systém | Zobrazí obrazovku “Application Form - Services”. |
 | 14  | Aktér | Může zaškrtnout žádné, jedno nebo více check-boxů s “Additional services”. |
 | 15  | Aktér | Po zaškrtnutí check-box “Other Services to Support your Convenient Daily Life in Czechia”, může do volného textu napsat specifikaci služby/požadavku. |
 | 16  | Aktér | Klikne na tlačítko “CONTINUE”. <br><br>&nbsp; |
