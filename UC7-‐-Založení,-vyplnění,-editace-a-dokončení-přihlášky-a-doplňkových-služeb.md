@@ -118,7 +118,7 @@ Stav přihlášky je dokončená a odeslána, registrovanému uživateli systém
 | 19i1 | Aktér | Nenahraje všechny požadované přílohy povinné ke studijnímu programu a klikne na tlačítko "CONTINUE”. |
 | 19i2 | Systém | Validuje nahrání příloh a formát příloh.<br><br>Neuloží nahrané přílohy. Zůstane na obrazovce “Application form – Attachments”. <br><br>Zobrazí chybovou hlášku: Please upload all required attachments. Ensure files are in the correct format. |
 
-**Alternativní scénář AS10 - Nahrání příloh nepovoleného formátu nebo**
+**Alternativní scénář AS10 - Nahrání příloh nepovoleného formátu**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
