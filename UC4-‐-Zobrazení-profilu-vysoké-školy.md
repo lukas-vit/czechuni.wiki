@@ -39,5 +39,6 @@ Zobrazený profil vysoké školy.
 
 | Krok | Role | Akce |
 | --- | --- | --- |
+| 1a1 | Aktér | Klikne na tlačítko "Find your Education" v horním menu. |
 | 1a1 | Aktér | Klikne na profil univerzity v sekci Universities. |
 | 2   | Systém | Zobrazí profil univerzity.  <br><br/>Zobrazí:  <br>Fotku vysoké školy, popis školy, kontaktní údaje, mapu, první 3 studijní programy s možností zobrazit více, odkazy na sociální sítě školy a doplňkové informace o vysoké škole (počet programů, počet studentů, rok založení vysoké školy). |
