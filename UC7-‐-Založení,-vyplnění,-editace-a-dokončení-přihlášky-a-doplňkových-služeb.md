@@ -36,7 +36,7 @@ Stav přihlášky je dokončená a odeslána, registrovanému uživateli systém
 | 2   | Systém | Založí novou přihlášku ke studijnímu programu, zobrazí obrazovku “Aplication Form – Personal Information”, připojí do názvu této obrazovky název studijního programu a dotáhne údaje o registrovaném uživateli:  <br><br>Předvyplněná pole:   <br>First Name, Last Name, Gender, Nationality, Birth Date, Birth Place, Email, Phone, Passport Number, Highest Education Level |
 | 3   | Aktér | Edituje potřebné údaje, klikne na check-box ”I agree to the Terms and Conditions and Privacy policy.” a klikne na tlačítko “CONTINUE”. |
 | 4   | Systém | Validuje vyplnění povinných polí a formátu, uloží rozpracovanou přihlášku ke studijnímu programu do Applications v uživatelském profilu, uloží zadaná data do databáze a do uživatelského profilu, stav přihlášky: rozpracovaná. |
-| 5   | Systém | Zobrazí obrazovku “Aplication Form - Addresses” a z uživatelského profilu registrovaného uživatele dotáhne údaje o adrese trvalého pobytu (“Permanent Address”)  <br><br>Z uživatelského profilu registrovaného uživatele dotáhne údaje o Kontaktní adrese, má-li ji registrovaný uživatel vyplněnou. Pokud ji nemá vyplněnou, vyplní se do Sekce Contact Address stejné hodnoty jako u entity Permanent Address. (Sekce Contact Address je skryté) <br><br>&nbsp;<br><br>Pole k editaci: Street, City, ZIP Code, Country |
+| 5   | Systém | Zobrazí obrazovku “Application Form - Addresses” a z uživatelského profilu registrovaného uživatele dotáhne údaje o adrese trvalého pobytu (“Permanent Address”)  <br><br>Z uživatelského profilu registrovaného uživatele dotáhne údaje o Kontaktní adrese, má-li ji registrovaný uživatel vyplněnou. Pokud ji nemá vyplněnou, vyplní se do Sekce Contact Address stejné hodnoty jako u entity Permanent Address. (Sekce Contact Address je skryté) <br><br>&nbsp;<br><br>Pole k editaci: Street, City, ZIP Code, Country |
 | 6   | Aktér | Klikne na check-box “The contact address is different from the permanent address” |
 | 7   | Systém | Zobrazí sekci Contact Address. <br><br>&nbsp; |
 | 8   | Aktér | Edituje potřebné údaje a klikne na tlačítko “CONTINUE”. |
@@ -97,7 +97,7 @@ Stav přihlášky je dokončená a odeslána, registrovanému uživateli systém
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 3e1 | Aktér | Nezaškrtne check-box  “ <br><br>I agree to the Terms and Conditions and Privacy Policy <br><br>” a klikne na tlačítko “CONTINUE”. |
-| 3e2 | Systém | Neuloží data z přihlášky a nezobrazí obrazovku “Application form - Addresses”. <br><br>Zobrazí chybovou hlášku: “You must accept GDPR to continue.” |
+| 3e2 | Systém | Neuloží data z přihlášky a nezobrazí obrazovku “Application Form - Addresses”. <br><br>Zobrazí chybovou hlášku: “You must accept GDPR to continue.” |
 
 **Alternativní scénář AS6 – Nevyplnění některých povinných údajů v přihlášce u Personal Information**
 
