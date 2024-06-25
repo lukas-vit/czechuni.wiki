@@ -8,7 +8,7 @@ UC13
 
 **Identifikace obrazovek, které se vztahují k případu užití**
 
-Administration, Administration – Additional Services, Administration – Create New Service, Administration – Service Information
+Administration, Administration – Additional Services, Administration – Create New Service, Administration – Service Information, Administration - Clone Service
 
 **Cíl případu užití**
 
@@ -44,7 +44,7 @@ Upravený seznam doplňkových služeb.
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 3a1 | Aktér | Klikne na tlačítko "CLONE” u služby, kterou by chtěl naklonovat. |
-| 3a2 | Systém | Zobrazí obrazovku “Clone Service”  <br>Zobrazí:  <br>Name, Price, Description, Is active (checkbox) |
+| 3a2 | Systém | Zobrazí obrazovku “Administration - Clone Service”  <br>Zobrazí:  <br>Name, Price, Description, Is active (checkbox) |
 | 3a3 | Aktér | Vyplní všechny povinné údaje a stiskne tlačítko “SAVE”. |
 | 3a4 | Systém | Ověří, že jsou povinné atributy vyplněné.<br><br>Založí novou službu a zobrazí obrazovku “Administration – Additional Services”.<br><br>Systém zobrazí hlášku o úspěšném provedení operace: Service updated successfully |
 
