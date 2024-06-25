@@ -41,7 +41,7 @@ Stav přihlášky je dokončená a odeslána, registrovanému uživateli systém
 | 7   | Systém | Zobrazí sekci Contact Address. <br><br>&nbsp; |
 | 8   | Aktér | Edituje potřebné údaje a klikne na tlačítko “CONTINUE”. |
 | 9   | Systém | Validuje vyplnění povinných polí a formátu, uloží rozpracovanou přihlášku ke studijnímu programu do Applications v uživatelském profilu, uloží zadána data do databáze a do uživatelského profilu, stav přihlášky: rozpracovaná. |
-| 10  | Systém | Zobrazí obrazovku “Application form – Previous Study” a z uživatelského profilu registrovaného uživatele dotáhne údaje o předešlém studiu.  Podle vyplnění údaje “Highest Education Level” na obrazovce “Application Form – Personal Information” se doplní a dále nabídne k editaci buď údaje v sekci University nebo v sekci Secondary education. <br><br>Atributy k editaci pro Previous Study: University: University Name, University Country, Start Date, End Date, Field of Study, Study Branch <br><br>Atributy k editaci pro Previous Study: High School: School Name, School Country, End Date |
+| 10  | Systém | Zobrazí obrazovku “Application Form – Previous Study” a z uživatelského profilu registrovaného uživatele dotáhne údaje o předešlém studiu.  Podle vyplnění údaje “Highest Education Level” na obrazovce “Application Form – Personal Information” se doplní a dále nabídne k editaci buď údaje v sekci University nebo v sekci Secondary education. <br><br>Atributy k editaci pro Previous Study: University: University Name, University Country, Start Date, End Date, Field of Study, Study Branch <br><br>Atributy k editaci pro Previous Study: High School: School Name, School Country, End Date |
 | 11  | Aktér | Edituje potřebné údaje a klikne na tlačítko “CONTINUE”. |
 | 12  | Systém | Validuje vyplnění povinných polí a formátu, uloží rozpracovanou přihlášku ke studijnímu programu do Applications v uživatelském profilu, uloží zadaná data do databáze a do uživatelského profilu, stav přihlášky: rozpracovaná. |
 | 13  | Systém | Zobrazí obrazovku “Application form - Services”. |
@@ -155,7 +155,7 @@ Stav přihlášky je dokončená a odeslána, registrovanému uživateli systém
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 10n1 | Aktér | Vyplní pole Start Date nebo End Date nevalidním formátem. |
-| 10n2 | Systém | Validuje vyplnění polí. <br><br>Neuloží zadané datum. Zůstane na obrazovce “Application form – Previous Study”. <br><br>Zobrazí chybovou hlášku: End date must be in DD-MM-YYYY format. <br><br>Kontroluje, že datum má formát DD-MM-YYYY. |
+| 10n2 | Systém | Validuje vyplnění polí. <br><br>Neuloží zadané datum. Zůstane na obrazovce “Application Form – Previous Study”. <br><br>Zobrazí chybovou hlášku: End date must be in DD-MM-YYYY format. <br><br>Kontroluje, že datum má formát DD-MM-YYYY. |
 
 **Alternativní scénář AS15 - Nevyplnění volného pole u Services**
 
