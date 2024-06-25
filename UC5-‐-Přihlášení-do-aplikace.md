@@ -37,7 +37,7 @@ Registrovaný uživatel je úspěšně přihlášen.
 | 3   | Aktér | Vyplní pole Email a Password validními údaji. |
 | 4   | Aktér | Klikne na tlačítko “Login”. |
 | 5   | Systém | Zvaliduje vyplněné údaje. |
-| 6   | Systém | Přihlásí uživatele, přesune uživatele na obrazovku “Find your education” a zobrazí hlášku o úspěšném přihlášení. |
+| 6   | Systém | Přihlásí uživatele, přesune uživatele na obrazovku “Find your Education” a zobrazí hlášku o úspěšném přihlášení. |
 
 **Alternativní scénář AS1 – Vyplnění nevalidních údajů**
 
