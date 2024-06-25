@@ -32,10 +32,10 @@ Uživatel je zaregistrovaný a je informován o úspěšné registraci a násled
 
 | Krok | Role | Akce |
 | --- | --- | --- |
-| 1   | Aktér | Klikne na tlačítko „Register“ na horní liště. |
+| 1   | Aktér | Klikne na tlačítko „REGISTER“ na horní liště. |
 | 2   | Systém | Zobrazí obrazovku “Registration”, kde jsou prázdná pole k vyplnění.<br><br>Pole: First name, Last name, E-mail, Phone, Highest Education Level, Nationality, Password, Confirm password |
 | 3   | Aktér | Vyplní prázdná pole nebo vybere údaje z nabídky (dropdown). |
-| 4   | Aktér | Klikne na tlačítko „Register“. |
+| 4   | Aktér | Klikne na tlačítko „REGISTER“. |
 | 5   | Systém | Zvaliduje vyplněné údaje a uloží je do databáze.<br><br>Systém kontroluje: Povinnost údajů, Shodu polí Password a Confirm Password a znaky (heslo musí mít alespoň 8 znaků, malá a veká písmena a speciální znaky), Duplicitu emailů |
 | 6   | Systém | Pokud je kontrola v pořádku, zašle uživateli email, kde musí uživatel potvrdit svou registraci . |
 | 7   | Aktér | Klikne na odkaz v e-mailu. |
@@ -45,9 +45,9 @@ Uživatel je zaregistrovaný a je informován o úspěšné registraci a násled
 
 | Krok | Role | Akce |
 | --- | --- | --- |
-| 2a1 | Aktér | Klikne na odkaz „ Terms and Conditions” |
+| 2a1 | Aktér | Klikne na odkaz „Terms and Conditions” |
 | 2a2 | Systém | Zobrazí obrazovku “Terms and conditions”. |
-| 2a3 | Aktér | Může si přečíst Terms and Conditions<br><br>Klikne na ikonu profilu a na tlačítko “Registration”. |
+| 2a3 | Aktér | Může si přečíst Terms and Conditions<br><br>Klikne na tlačítko “REGISTER”. |
 | 2a4 | Systém | Zobrazí opětovně obrazovku “Registration”. |
 | 3   | Aktér | Pokračuje krokem 3 v Základním scénáři. |
 
@@ -57,7 +57,7 @@ Uživatel je zaregistrovaný a je informován o úspěšné registraci a násled
 | --- | --- | --- |
 | 2b1 | Aktér | Klikne na odkaz „Privacy policy” |
 | 2b2 | Systém | Přesune uživatele na obrazovku Privacy policy |
-| 2b3 | Aktér | Může si přečíst Privacy policy<br><br>Klikne tlačítko “Register”. |
+| 2b3 | Aktér | Může si přečíst Privacy policy<br><br>Klikne tlačítko “REGISTER”. |
 | 2b4 | Systém | Přesune uživatele zpět na stránku “Registration”. |
 | 3   | Aktér | Pokračuje krokem 4 v Základním scénáři. |
 
