@@ -8,7 +8,7 @@ UC15
 
 **Identifikace obrazovek, které se vztahují k případu užití**
 
-Administration, Universities, About University
+Administration, Administration – Universities, Administration – About University
 
 **Cíl případu užití**
 
@@ -33,20 +33,20 @@ Upravený profil vysoké školy.
 | <sub>Krok</sub> | <sub>Role</sub> | <sub>Akce</sub> |
 | --- | --- | --- |
 | 1 | Aktér | Klikne na tlačítko “Universities” v levém menu. |
-| 2 | Systém | Zobrazí obrazovku “Universities”, kde je seznam vysokých škol. |
+| 2 | Systém | Zobrazí obrazovku “Administration – Universities”, kde je seznam vysokých škol. |
 | 3 | Aktér | Klikne na tlačítko “EDIT” u vysoké školu, jejíž profil chce upravit. |
-| 4 | Systém | Zobrazí stránku “About University”, kde jsou v první záložce všechny atributy vysoké školy, které může uživatel upravit a v druhé záložce jsou přiřazené studijní programy.  <br><br/>Atributy Povinné:<br><br>About University, University Name, University Type, University Email, University Phone, University Website, University City, University Street and Number, University Zip Code,  <br>Atributy nepovinné:  <br>University Location Map, Number of University Programmes, Number of Students each Year, Date of University Foundation, Facebook link, Instagram link, X (Twitter) link, Youtube link, LinkedIn link, Header Image, Logo image Instagram link, X (Twitter) link, Youtube link, LinkedIn link, Logo image. |
+| 4 | Systém | Zobrazí stránku “Administration – About University”, kde jsou v první záložce všechny atributy vysoké školy, které může uživatel upravit a v druhé záložce jsou přiřazené studijní programy.  <br><br/>Atributy Povinné:<br><br>About University, University Name, University Type, University Email, University Phone, University Website, University City, University Street and Number, University Zip Code,  <br>Atributy nepovinné:  <br>University Location Map, Number of University Programmes, Number of Students each Year, Date of University Foundation, Facebook link, Instagram link, X (Twitter) link, Youtube link, LinkedIn link, Header Image, Logo image Instagram link, X (Twitter) link, Youtube link, LinkedIn link, Logo image. |
 | 5 | Aktér | Upraví potřebné atributy a stiskne tlačítko “SAVE”. |
-| 6 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br><sub>Uloží a upraví profil vysoké školy.  <br>Zobrazí obrazovku “Universities”<br><br><sub>Zobrazí informační hlášku o úspěšném provedení operace: University updated successfully. |
+| 6 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br><sub>Uloží a upraví profil vysoké školy.  <br>Zobrazí obrazovku “Administration – Universities”<br><br><sub>Zobrazí informační hlášku o úspěšném provedení operace: University updated successfully. |
 
 **Základní scénář - Správce vysoké školy**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 1   | Aktér | Klikne na tlačítko “University Profile” v levém menu. |
-| 2   | Systém | Zobrazí stránku “About University”, kde jsou v první záložce všechny atributy vysoké školy, které může uživatel upravit.  <br><br/>Atributy Povinné:<br><br>About University, University Name, University Type, University Email, University Phone, University Website, University City, University Street and Number, University Zip Code,  <br>Atributy nepovinné:  <br>University Location Map, Number of University Programmes, Number of Students each Year, Date of University Foundation, Facebook link, Instagram link, X (Twitter) link, Youtube link, LinkedIn link, Header Image, Logo image Instagram link, X (Twitter) link, Youtube link, LinkedIn link, Logo image. |
+| 2   | Systém | Zobrazí stránku “Administration – About University”, kde jsou v první záložce všechny atributy vysoké školy, které může uživatel upravit.  <br><br/>Atributy Povinné:<br><br>About University, University Name, University Type, University Email, University Phone, University Website, University City, University Street and Number, University Zip Code,  <br>Atributy nepovinné:  <br>University Location Map, Number of University Programmes, Number of Students each Year, Date of University Foundation, Facebook link, Instagram link, X (Twitter) link, Youtube link, LinkedIn link, Header Image, Logo image Instagram link, X (Twitter) link, Youtube link, LinkedIn link, Logo image. |
 | 3   | Aktér | Upraví potřebné atributy a stiskne tlačítko “SAVE”. |
-| 4   | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Uloží a upraví profil vysoké školy.  <br>Zobrazí obrazovku “Universities”<br><br>Zobrazí informační hlášku o úspěšném provedení operace: University updated successfully. |
+| 4   | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Uloží a upraví profil vysoké školy.  <br>Zobrazí obrazovku “Administration – Universities”<br><br>Zobrazí informační hlášku o úspěšném provedení operace: University updated successfully. |
 
 **Alternativní scénář AS1 – Zobrazení náhledu před uložením**
 
@@ -64,20 +64,20 @@ Upravený profil vysoké školy.
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 5c1 | Aktér | Při úpravě atributů zadá špatný formát emailu a stiskne tlačítko “SAVE”. |
-| 5c1 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Zobrazí chybovou hlášku: The email field must be a valid email address.<br><br>Zůstane na obrazovce “University Profile Detail” a neprovede žádné změny.  <br>Kontroluje, že email má formát: {alespoň jeden znak}@{alespoň jeden znak}.{alespoň jeden znak} |
+| 5c1 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Zobrazí chybovou hlášku: The email field must be a valid email address.<br><br>Zůstane na obrazovce “Administration – About University” a neprovede žádné změny.  <br>Kontroluje, že email má formát: {alespoň jeden znak}@{alespoň jeden znak}.{alespoň jeden znak} |
 
 **Alternativní scénář AS4 – Chybný formát telefonu**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 5d1 | Aktér | Vyplní všechna pole validními údaji a zadá chybný formát telefonu a stiskne tlačítko “SAVE”. |
-| 5d2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Zobrazí chybovou hlášku: The phone field format is invalid.<br><br>Zůstane na obrazovce “University Profile Detail” a neprovede žádné změny.  <br>Kontroluje, že telefon obsahuje pouze čísla, má alespoň devět znaků a může obsahovat předčíslí. |
+| 5d2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Zobrazí chybovou hlášku: The phone field format is invalid.<br><br>Zůstane na obrazovce “Administration – About University” a neprovede žádné změny.  <br>Kontroluje, že telefon obsahuje pouze čísla, má alespoň devět znaků a může obsahovat předčíslí. |
 
 **Alternativní scénář AS5 – Chybný formát univerzitních stránek**
 
 | 5e1 | Administrátor | Vyplní všechna pole validními údaji a zadá chybný formát odkazu na web vysoké školy a stiskne tlačítko “SAVE”. |
 | --- | --- | --- |
-| 5e2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Zobrazí chybovou hlášku: The website field must be a valid URL.<br><br>Zůstane na obrazovce “About University” a neprovede žádné změny. |
+| 5e2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Zobrazí chybovou hlášku: The website field must be a valid URL.<br><br>Zůstane na obrazovce “Administration – About University” a neprovede žádné změny. |
 
 **Alternativní scénář AS6 – Neuložení provedených změn**
 
@@ -86,7 +86,7 @@ Upravený profil vysoké školy.
 | 5f1 | Aktér | Stiskne tlačítko “CANCEL”. |
 | 5f2 | Systém | Zobrazí modální okno s potvrzením o opuštění zakladání školy.  <br>Zobrazí:  <br>Nadpis - Cancel editing university profile.<br><br>Text - Are you sure you want to cancel editing university profile? All your progress will be lost!<br><br>Tlačítka - CLOSE WINDOW, CONFIRL CANCEL, X |
 | 5f3 | Aktér | Stiskne tlačítko “CONFIRM CANCEL” |
-| 5f4 | Systém | Neuloží provedené změny a zobrazí stránku “Universities”. |
+| 5f4 | Systém | Neuloží provedené změny a zobrazí stránku “Administration – Universities”. |
 
 **Alternativní scénář AS7 – Částečné opuštění úpravy profilu vysoké školy**
 
@@ -95,4 +95,4 @@ Upravený profil vysoké školy.
 | 5g1 | Aktér | Stiskne tlačítko “CANCEL”. |
 | 5g2 | Systém | Zobrazí modální okno s potvrzením o opuštění zakladání školy.  <br>Zobrazí:  <br>Nadpis - Cancel editing university profile.<br><br>Text - Are you sure you want to cancel editing university profile? All your progress will be lost!<br><br>Tlačítka - CLOSE WINDOW, CONFIRL CANCEL, X |
 | 5g3 | Aktér | Stiskne tlačítko “CLOSE WINDOW” nebo “X” |
-| 5g4 | Systém | Neprovede žádné změny a zůstane na obrazovce “About University”. |
+| 5g4 | Systém | Neprovede žádné změny a zůstane na obrazovce “Administration – About University”. |
