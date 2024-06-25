@@ -8,7 +8,7 @@ UC7
 
 **Identifikace obrazovek, které se vztahují k případu užití**
 
-Programme , Application Form – Personal Information, Application form - Addresses, Application form – Previous Study, Application form 4 - Services, Application form – Attachments, Application form – Summary, Profile – Your Applications 
+Programme , Application Form – Personal Information, Application Form - Addresses, Application Form – Previous Study, Application Form - Services, Application Form – Attachments, Application Form – Summary, Profile – Your Applications 
 
 **Cíl případu užití**
 
