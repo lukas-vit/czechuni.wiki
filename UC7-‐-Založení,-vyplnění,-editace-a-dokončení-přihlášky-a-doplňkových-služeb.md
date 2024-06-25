@@ -141,7 +141,7 @@ Stav přihlášky je dokončená a odeslána, registrovanému uživateli systém
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 3l1 | Aktér | Vyplní pole Birth Date nevalidním formátem. |
-| 3l2 | Systém | Validuje vyplnění polí. <br><br>Neuloží zadané datum. Zůstane na obrazovce “Application form – Personal Information”. <br><br>Zobrazí chybovou hlášku: Birth date must be in DD-MM-YYYY format. <br><br>Kontroluje že datum má formát DD-MM-YYYY |
+| 3l2 | Systém | Validuje vyplnění polí. <br><br>Neuloží zadané datum. Zůstane na obrazovce “Application form – Personal Information”. <br><br>Zobrazí chybovou hlášku: Birth date must be in DD-MM-YYYY format. <br><br>Kontroluje, že datum má formát DD-MM-YYYY. |
 
 **Alternativní scénář AS13 - Chybný formát telefonu**
 
