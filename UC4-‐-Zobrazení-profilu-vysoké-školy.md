@@ -16,7 +16,7 @@ Cílem je umožnit uživateli zobrazit si profil univerzity a dozvědět se o n�
 
 **Primární aktér(ři)**
 
-Neregistrovaný uživatel, registrovaný uživatel
+Neregistrovaný uživatel, Registrovaný uživatel
 
 **Pomocný aktér(ři)**
 
