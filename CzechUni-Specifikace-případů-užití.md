@@ -53,7 +53,7 @@ Rozsah tohoto dokumentu je v pouze v rámci projektu vývoje webové aplikace Cz
 | UC19 | [Zaktivnění/zneaktivnění studijního programu](https://github.com/lukas-vit/czechuni/wiki/UC19-%E2%80%90-Zaktivn%C4%9Bn%C3%AD-zneaktivn%C4%9Bn%C3%AD-studijn%C3%ADho-programu) |
 | UC20 | [Přiřazení role a správa profilu správce vysoké školy a správce studijních programů](https://github.com/lukas-vit/czechuni/wiki/UC20-%E2%80%90-P%C5%99i%C5%99azen%C3%AD-role-a-spr%C3%A1va-profilu-spr%C3%A1vce-vysok%C3%A9-%C5%A1koly-a-spr%C3%A1vce-studijn%C3%ADch-program%C5%AF) |
 | UC21 | [Správa uživatelského profilu administrátorem](https://github.com/lukas-vit/czechuni/wiki/UC21-%E2%80%90-Spr%C3%A1va-u%C5%BEivatelsk%C3%A9ho-profilu-administr%C3%A1torem) |
-| UC22 | Správa přihlášek |
+| UC22 | [Správa přihlášek](https://github.com/lukas-vit/czechuni/wiki/UC22-%E2%80%90-Spr%C3%A1va-p%C5%99ihl%C3%A1%C5%A1ek) |
 | UC23 | [Zobrazení aplikace v jazyce čínština](https://github.com/lukas-vit/czechuni/wiki/UC23-%E2%80%90-Zobrazen%C3%AD-aplikace-v-jazyce-%C4%8D%C3%ADn%C5%A1tina) |
 | UC24 | [Správa číselníku národností](https://github.com/lukas-vit/czechuni/wiki/UC24-%E2%80%90-Spr%C3%A1va-%C4%8D%C3%ADseln%C3%ADku-n%C3%A1rodnost%C3%AD) |
 | UC25 | [Správa číselníku jazyků](https://github.com/lukas-vit/czechuni/wiki/UC25-%E2%80%90-Spr%C3%A1va-%C4%8D%C3%ADseln%C3%ADku-jazyk%C5%AF) |
