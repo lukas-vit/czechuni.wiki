@@ -8,7 +8,7 @@ UC14
 
 **Identifikace obrazovek, které se vztahují k případu užití**
 
-Administration, Universities, About University
+Administration, Administration – Universities, Administration – About University
 
 **Cíl případu užití**
 
@@ -33,11 +33,11 @@ Založený profil vysoké školy.
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 1   | Aktér | Klikne na tlačítko “Universities” v levém menu. |
-| 2   | Systém | Zobrazí obrazovku “Universities, kde je seznam vysokých škol. |
+| 2   | Systém | Zobrazí obrazovku “Administration – Universities, kde je seznam vysokých škol. |
 | 3   | Aktér | Klikne na tlačítko “NEW”. |
-| 4   | Systém | Zobrazí stránku “About University”, kde jsou v první záložce všechny atributy vysoké školy, které se musí nastavit a v druhé záložce jsou přiřazené studijní programy.  <br><br/>Atributy povinné:<br><br>University Description, University Name, University Type, University Email, University Phone, University Website, University City, University Street and Number, University Zip Code,  <br>Atributy nepovinné:<br><br>University Location Map, Number of University Programmes, Number of Students each Year, Date of University Foundation, Facebook link, Instagram link, X (Twitter) link, Youtube link, LinkedIn link, Header Image, Logo image. |
+| 4   | Systém | Zobrazí stránku “Administration – About University”, kde jsou v první záložce všechny atributy vysoké školy, které se musí nastavit a v druhé záložce jsou přiřazené studijní programy.  <br><br/>Atributy povinné:<br><br>University Description, University Name, University Type, University Email, University Phone, University Website, University City, University Street and Number, University Zip Code,  <br>Atributy nepovinné:<br><br>University Location Map, Number of University Programmes, Number of Students each Year, Date of University Foundation, Facebook link, Instagram link, X (Twitter) link, Youtube link, LinkedIn link, Header Image, Logo image. |
 | 5   | Aktér | Vyplní povinné atributy a případně i nepovinné a stiskne tlačítko “SAVE”. |
-| 6   | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Uloží a založí profil vysoké školy.  <br>Zobrazí obrazovku “Universities”.<br><br>Zobrazí hlášku o úspěšném provedení operace: University created successfully. |
+| 6   | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Uloží a založí profil vysoké školy.  <br>Zobrazí obrazovku “Administration – Universities”.<br><br>Zobrazí hlášku o úspěšném provedení operace: University created successfully. |
 
 **Alternativní scénář AS1 – Zobrazení náhledu před uložením**
 
@@ -69,7 +69,7 @@ Založený profil vysoké školy.
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 5e1 | Aktér | Vyplní všechna pole validními údaji a zadá chybný formát odkazu na web vysoké školy a stiskne tlačítko “SAVE” |
-| 5e2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Zobrazí chybovou hlášku: The website field must be a valid URL.<br><br>Zůstane na obrazovce “About University” a neprovede žádné změny. |
+| 5e2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Zobrazí chybovou hlášku: The website field must be a valid URL.<br><br>Zůstane na obrazovce “Administration – About University” a neprovede žádné změny. |
 
 **Alternativní scénář AS6 – Nezaložení profilu vysoké školy**
 
@@ -78,7 +78,7 @@ Založený profil vysoké školy.
 | 5f1 | Aktér | Stiskne tlačítko “CANCEL”. |
 | 5f2 | Systém | Zobrazí modální okno s potvrzením o opuštění zakladání školy.  <br>Zobrazí:  <br>Nadpis - Cancel editing university profile.<br><br>Text - Are you sure you want to cancel editing university profile? All your progress will be lost!<br><br>Tlačítka - CLOSE WINDOW, CONFIRL CANCEL, X |
 | 5f3 | Aktér | Stiskne tlačítko “CONFIRM CANCEL”. |
-| 5f4 | Systém | Neuloží provedené změny a zobrazí stránku “Universities”. |
+| 5f4 | Systém | Neuloží provedené změny a zobrazí stránku “Administration – Universities”. |
 
 **Alternativní scénář AS7 – Částečné opuštění zakládání profilu vysoké školy**
 
@@ -87,4 +87,4 @@ Založený profil vysoké školy.
 | 5g1 | Aktér | Stiskne tlačítko “CANCEL”. |
 | 5g2 | Systém | Zobrazí modální okno s potvrzením o opuštění zakladání školy.  <br>Zobrazí:  <br>Nadpis - Cancel editing university profile.<br><br>Text - Are you sure you want to cancel editing university profile? All your progress will be lost!<br><br>Tlačítka - CLOSE WINDOW, CONFIRL CANCEL, X |
 | 5g3 | Aktér | Stiskne tlačítko “CLOSE WINDOW” nebo “X”. |
-| 5g4 | Systém | Neprovede žádné změny a zůstane na obrazovce “About University”. |
+| 5g4 | Systém | Neprovede žádné změny a zůstane na obrazovce “Administration – About University”. |
