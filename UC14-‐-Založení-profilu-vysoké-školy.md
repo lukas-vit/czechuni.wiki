@@ -55,14 +55,14 @@ Založený profil vysoké školy.
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 5c1 | Aktér | Vyplní všechna pole validními údaji a zadá špatný formát emailu a stiskne tlačítko “SAVE” |
-| 5c2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Zobrazí chybovou hlášku: The email field must be a valid email address.<br><br>Zůstane na obrazovce “University Profile Detail” a neprovede žádné změny.  <br>Kontroluje, že email má formát: ({alespoň jeden znak}@{alespoň jeden znak}.{alespoň jeden znak}) |
+| 5c2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Zobrazí chybovou hlášku: The email field must be a valid email address.<br><br>Zůstane na obrazovce “Administration – About University” a neprovede žádné změny.  <br>Kontroluje, že email má formát: ({alespoň jeden znak}@{alespoň jeden znak}.{alespoň jeden znak}) |
 
 **Alternativní scénář AS4 – Chybný formát telefonu**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 5d1 | Aktér | Vyplní všechna pole validními údaji a zadá chybný formát telefonu a stiskne tlačítko “SAVE” |
-| 5d2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Zobrazí chybovou hlášku: The phone field format is invalid.<br><br>Zůstane na obrazovce “University Profile Detail” a neprovede žádné změny.  <br>Kontroluje, že telefon obsahuje pouze čísla, má alespoň devět znaků a může obsahovat předčíslí. |
+| 5d2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Zobrazí chybovou hlášku: The phone field format is invalid.<br><br>Zůstane na obrazovce “Administration – About University” a neprovede žádné změny.  <br>Kontroluje, že telefon obsahuje pouze čísla, má alespoň devět znaků a může obsahovat předčíslí. |
 
 **Alternativní scénář AS5 – Chybný formát univerzitních stránek**
 
