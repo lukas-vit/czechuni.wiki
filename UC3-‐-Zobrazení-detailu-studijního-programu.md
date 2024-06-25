@@ -47,11 +47,11 @@ Zobrazený detail studijního programu.
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 1a1 | Aktér | Klikne na studijní program, který ho zaujal. |
-| 1a2 | Systém | Zobrazí obrazovku Programme. |
+| 1a2 | Systém | Zobrazí obrazovku "Programme". |
 
 **Alternativní scénář AS2 – Vstup ze stránky Find your Education (sekce Newly Added Programmes)**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 1b1 | Aktér | Klikne na studijní program, který ho zaujal. |
-| 1b2 | Systém | Zobrazí obrazovku Programme. |
+| 1b2 | Systém | Zobrazí obrazovku "Programme". |
