@@ -49,7 +49,7 @@ Stav přihlášky je dokončená a odeslána, registrovanému uživateli systém
 | 15  | Aktér | Po zaškrtnutí check-box “Other Services to Support your Convenient Daily Life in Czechia”, může do volného textu napsat specifikaci služby/požadavku. |
 | 16  | Aktér | Klikne na tlačítko “CONTINUE”. <br><br>&nbsp; |
 | 17  | Systém | Validuje vyplnění povinných polí a formátu, uloží rozpracovanou přihlášku ke studijnímu programu do Applications v uživatelském profilu, uloží zadaná data do databáze a do uživatelského profilu, stav přihlášky: rozpracovaná. |
-| 18  | Systém | Zobrazí obrazovku “Application form – Attachments”, na obrazovce jsou označeny přílohy, které byly jako povinné určeny v rámci správy studijního programu. |
+| 18  | Systém | Zobrazí obrazovku “Application Form – Attachments”, na obrazovce jsou označeny přílohy, které byly jako povinné určeny v rámci správy studijního programu. |
 | 19  | Aktér | Nahraje přílohy k přihlášce a klikne na tlačítko “CONTINUE”. |
 | 20  | Systém | Validuje nahrání příloh, formát příloh akceptované v aplikaci a jejich velikost, uloží rozpracovanou přihlášku ke studijnímu programu do Applications v uživatelském profilu s, uloží zadána data do databáze a do uživatelského profilu, stav přihlášky: rozpracovaná. <br><br>&nbsp; |
 | 21  | Systém | Zpracuje data o celé přihlášce zobrazí obrazovku “Application form - Summary” – informace o programu a vyplněné přihlášce. |
@@ -116,14 +116,14 @@ Stav přihlášky je dokončená a odeslána, registrovanému uživateli systém
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 19i1 | Aktér | Nenahraje všechny požadované přílohy povinné ke studijnímu programu a klikne na tlačítko "CONTINUE”. |
-| 19i2 | Systém | Validuje nahrání příloh a formát příloh.<br><br>Neuloží nahrané přílohy. Zůstane na obrazovce “Application form – Attachments”. <br><br>Zobrazí chybovou hlášku: Please upload all required attachments. Ensure files are in the correct format. |
+| 19i2 | Systém | Validuje nahrání příloh a formát příloh.<br><br>Neuloží nahrané přílohy. Zůstane na obrazovce “Application Form – Attachments”. <br><br>Zobrazí chybovou hlášku: Please upload all required attachments. Ensure files are in the correct format. |
 
 **Alternativní scénář AS10 - Nahrání příloh nepovoleného formátu**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 19j1 | Aktér | Nahraje přílohu v chybném formátu a klikne na tlačítko "CONTINUE”. |
-| 19j2 | Systém | Validuje nahrání příloh a formát příloh akceptované v aplikaci.  <br><br>Neuloží nahrané přílohy. Zůstane na obrazovce “Application form – Attachments”. <br><br>Zobrazí chybovou hlášku: Please upload all required attachments. Ensure files are in the correct format. Some files have invalid formats. |
+| 19j2 | Systém | Validuje nahrání příloh a formát příloh akceptované v aplikaci.  <br><br>Neuloží nahrané přílohy. Zůstane na obrazovce “Application Form – Attachments”. <br><br>Zobrazí chybovou hlášku: Please upload all required attachments. Ensure files are in the correct format. Some files have invalid formats. |
 
 **Alternativní scénář AS11 - Vstup do rozpracované přihlášky z profilu**
 
