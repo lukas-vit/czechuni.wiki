@@ -35,7 +35,7 @@ Upravený seznam povinných příloh.
 | 1   | Aktér | Klikne na tlačítko "Required attachments” v levém menu. |
 | 2   | Systém | Zobrazí obrazovku “Administration – Required Attachments”, kde je seznam všech povinných příloh s možnostmi “EDIT”, “DISABLE”, “DELETE”. |
 | 3   | Aktér | Klikne na tlačítko “NEW” v pravém horním rohu. |
-| 4   | Systém | Zobrazí obrazovku “Administration – Create New Attachment”.  <br><br/>tributy k vyplnění:  <br>Name (povinný), Description, Type, Format, Is active (boolean). |
+| 4   | Systém | Zobrazí obrazovku “Administration – Create New Attachment”.  <br><br/>Atributy k vyplnění:  <br>Name (povinný), Description, Type, Format, Is active (boolean). |
 | 5   | Aktér | Vyplní všechny povinné údaje a stiskne tlačítko “SAVE”. |
 | 6   | Systém | Ověří, že jsou povinné atributy vyplněné.<br><br>Uloží a založí novou přílohu.  <br>Zůstane na stejné obrazovce a zobrazí informační hlášku o úspěšném založení přílohy: Required attachment updated successfully. |
 
