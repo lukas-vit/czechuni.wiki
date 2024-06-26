@@ -8,7 +8,7 @@ UC18
 
 **Identifikace obrazovek, které se vztahují k případu užití**
 
-Administration, Study Programme Edit, Study Programmes
+Administration, Administration – Programme Information, Administration – Study Programmes
 
 **Cíl případu užití**
 
@@ -33,11 +33,11 @@ Upravený studijní program.
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 1   | Aktér | Administrátor, správce studijních programů – Klikne na tlačítko “Programmes”.<br><br>Správce vysoké školy – Klikne na tlačítko “Study Programmes”. |
-| 2   | Systém | Zobrazí obrazovku “Study programmes”, kde je seznam studijních programů, které má daný uživatel na starost. |
+| 2   | Systém | Zobrazí obrazovku “Administration – Study Programmes”, kde je seznam studijních programů, které má daný uživatel na starost. |
 | 3   | Aktér | Klikne na tlačítko “EDIT” u studijního programu, který chce upravit. |
-| 4   | Systém | Zobrazí obrazovku “Programme Information”, kde jsou všechny atributy studijního programu, které se musí nastavit.<br><br>Povinné tributy:  <br>Programme name, Programme Length, Application Deadline, Start Date, End Date, Price, Location, Specialization, Form of Study, University, Degree type, Languages, Required Attachments, Short Description, Long Description, Subjects, Requirements<br><br>Nepovinné atributy:<br><br>Header Image, Logo Image |
+| 4   | Systém | Zobrazí obrazovku “Administration – Programme Information”, kde jsou všechny atributy studijního programu, které se musí nastavit.<br><br>Povinné tributy:  <br>Programme name, Programme Length, Application Deadline, Start Date, End Date, Price, Location, Specialization, Form of Study, University, Degree type, Languages, Required Attachments, Short Description, Long Description, Subjects, Requirements<br><br>Nepovinné atributy:<br><br>Header Image, Logo Image |
 | 5   | Aktér | Vyplní správně potřebné atributy a stiskne tlačítko “Save”. |
-| 6   | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Uloží a založí profil vysoké školy.  <br>Zobrazí obrazovku “Study Programmes” |
+| 6   | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Uloží a založí profil vysoké školy.  <br>Zobrazí obrazovku “Administration – Study Programmes” |
 
 **Alternativní scénář AS1 – Zobrazení náhledu před uložením**
 
@@ -57,7 +57,7 @@ Upravený studijní program.
 | 5c1 | Aktér | Stiskne tlačítko “CANCEL”. |
 | 5c2 | Systém | Zobrazí modální okno s potvrzením o opuštění zakladání studijního programu.  <br>Zobrazí:  <br>Nadpis - Cancel creating programme<br><br>Text - Are you sure you want to cancel creating programme? All your progress will be lost!<br><br>Tlačítka - CLOSE WINDOW, CONFIRL CANCEL, X |
 | 5c3 | Aktér | Stiskne tlačítko “CONFIRM CANCEL”. |
-| 5c4 | Systém | Neuloží provedené změny a zobrazí stránku “Study programmes”. |
+| 5c4 | Systém | Neuloží provedené změny a zobrazí stránku “Administration – Study Programmes”. |
 
 **Alternativní scénář AS4 – Částečné opuštění úpravy studijního programu**
 
@@ -66,25 +66,25 @@ Upravený studijní program.
 | 5d1 | Aktér | Stiskne tlačítko “CANCEL”. |
 | 5d2 | Systém | Zobrazí modální okno s potvrzením o opuštění zakladání studijního programu.  <br>Zobrazí:  <br>Nadpis - Cancel creating programme<br><br>Text - Are you sure you want to cancel creating programme? All your progress will be lost!<br><br>Tlačítka - CLOSE WINDOW, CONFIRL CANCEL, X |
 | 5d3 | Aktér | Stiskne tlačítko “CLOSE WINDOW” nebo “X” . |
-| 5d4 | Systém | Neprovede žádné změny a zůstane na obrazovce “Study Programme Edit”. |
+| 5d4 | Systém | Neprovede žádné změny a zůstane na obrazovce “Administration – Programme Information”. |
 
 **Alternativní scénář AS5 – Chybný formát délky programu**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 5e1 | Aktér | Při úpravě atributů zadá v poli Programme Length chybný formát. Stiskne tlačítko “SAVE”. |
-| 5c2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.  <br>Zobrazí chybovou hlášku:  <br>Zadal-li příliš dlouhé číslo zobrazí: The length field must not be greater than 100.<br><br>Zadal-li chybný formát zobrazí: The length field must be a number.<br><br>Neprovede žádné změny a zůstane na obrazovce “Study Programme Edit”.  <br>U délky studia kontroluje to, že pole nesmí být prázdné a může obsahovat pouze čísla menší než 100 a pro desetinnou čárku je použita tečka. |
+| 5c2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.  <br>Zobrazí chybovou hlášku:  <br>Zadal-li příliš dlouhé číslo zobrazí: The length field must not be greater than 100.<br><br>Zadal-li chybný formát zobrazí: The length field must be a number.<br><br>Neprovede žádné změny a zůstane na obrazovce “Administration – Programme Information”.  <br>U délky studia kontroluje to, že pole nesmí být prázdné a může obsahovat pouze čísla menší než 100 a pro desetinnou čárku je použita tečka. |
 
 **Alternativní scénář AS6 – Chybný formát délky programu**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 5f1 | Aktér | Při úpravě atributů zadá v poli Price chybný formát. Stiskne tlačítko “SAVE”. |
-| 5f2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.  <br>Zobrazí chybovou hlášku:  <br>Zadal-li příliš dlouhé číslo zobrazí: The price field must not be greater than 1000000.<br><br>Zadal-li chybný formát zobrazí: The price field must be a number.<br><br>Neprovede žádné změny a zůstane na obrazovce “Study Programme Edit”.  <br>U ceny studia kontroluje to, že pole nesmí být prázdné a může obsahovat pouze čísla menší než 1000000 a pro desetinnou čárku je použita tečka. |
+| 5f2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.  <br>Zobrazí chybovou hlášku:  <br>Zadal-li příliš dlouhé číslo zobrazí: The price field must not be greater than 1000000.<br><br>Zadal-li chybný formát zobrazí: The price field must be a number.<br><br>Neprovede žádné změny a zůstane na obrazovce “Administration – Programme Information”.  <br>U ceny studia kontroluje to, že pole nesmí být prázdné a může obsahovat pouze čísla menší než 1000000 a pro desetinnou čárku je použita tečka. |
 
 **Alternativní scénář AS7 – Překročení maximální délky krátkého popisu programu**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 5g1 | Aktér | Při úpravě atributů zadá v poli Short Description příliš mnoho znaků. |
-| 5g2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.  <br>Zobrazí chybovou hlášku:  <br>Neprovede žádné změny a zůstane na obrazovce “Study Programme Edit”.  <br>U krátkého popisu studijního programu kontroluje, že počet znaků není větší než 255. |
+| 5g2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.  <br>Zobrazí chybovou hlášku:  <br>Neprovede žádné změny a zůstane na obrazovce “Administration – Programme Information”.  <br>U krátkého popisu studijního programu kontroluje, že počet znaků není větší než 255. |
