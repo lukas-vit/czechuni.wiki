@@ -16,7 +16,7 @@ Umožnit aktérovi zobrazit a pročíst si text na obrazovce “About Us.
 
 **Primární aktér(ři)**
 
-Registrovaný uživatel, Neregistrovaný uživatel, Administrátor, Správce Vysoké školy, Správce studijních programů
+Registrovaný uživatel, Neregistrovaný uživatel, Správce vysoké školy, Správce studijních programů, Administrátor
 
 **Pomocný aktér(ři)**
 
