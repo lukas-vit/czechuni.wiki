@@ -16,7 +16,7 @@ Umožnit aktérovi zobrazit si stránku “Terms and Conditions”.
 
 **Primární aktér(ři)**
 
-Registrovaný uživatel, Neregistrovaný uživatel, Administrátor, Správce Vysoké školy, Správce studijních programů
+Registrovaný uživatel, Neregistrovaný uživatel, Správce vysoké školy, Správce studijních programů, Administrátor
 
 **Pomocný aktér(ři)**
 
