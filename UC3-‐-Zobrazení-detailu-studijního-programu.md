@@ -16,7 +16,7 @@ Cílem je umožnit uživateli zobrazit detail studijního programu.
 
 **Primární aktér(ři)**
 
-Nepřihlášený uživatel, Přihlášený uživatel, Správce vysoké školy, Správce studijních programů
+Nepřihlášený uživatel, Přihlášený uživatel, Správce vysoké školy, Správce studijních programů, Administrátor
 
 **Pomocný aktér(ři)**
 
@@ -35,7 +35,7 @@ Zobrazený detail studijního programu.
 | 1   | Nepřihlášený uživatel | Klikne na studijní program, který ho zaujal. |
 | 2   | Systém | Zobrazí obrazovku “Programme”  <br>Zobrazí: Specifické atributy programu, Obecně platné atributy programu, Krátký popis programu a popis univerzity s odkazem na profil univerzity, Sekce Předměty (která je prázdná)<br><br>U krátkého popisu programu zobrazí informační hlášku s odkazem na přihlášení: You have to be logged in to see the full programme info. Click here to login  <br>U sekce Předměty zobrazí hlášku s odkazem na přihlášení: You have to be logged in to see the full subjects. Click here to login |
 
-**Základní scénář – Přihlášený uživatel, Správce vysoké školy, Správce studijních programů**
+**Základní scénář – Přihlášený uživatel, Správce vysoké školy, Správce studijních programů, Administrátor**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
