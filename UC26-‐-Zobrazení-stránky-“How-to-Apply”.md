@@ -16,7 +16,7 @@ Umožnit aktérovi zobrazit si stránky “How to Apply”, kde se dozví inform
 
 **Primární aktér(ři)**
 
-Registrovaný uživatel, Neregistrovaný uživatel
+Registrovaný uživatel, Neregistrovaný uživatel, Správce vysoké školy, Správce studijních programů, Administrátor
 
 **Pomocný aktér(ři)**
 
