@@ -42,7 +42,7 @@ Uživatel má zobrazený katalog studijních programů.
 | --- | --- | --- |
 | 1a1 | Aktér | Nachází se na jiné obrazovce, než je "Programme catalogue”. |
 | 1a2 | Aktér | Klikne položku na “Programmes” v menu v horní liště . |
-| 2   | Systém | Pokračuje krokem 3 v Základním scénáři. |
+| 2   | Systém | Pokračuje krokem 2 v Základním scénáři. |
 
 **Alternativní scénář AS2 – Filtrování studijních programů**
 
