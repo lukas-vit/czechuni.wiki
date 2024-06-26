@@ -153,7 +153,7 @@ Zobrazený uživatelský profil přihlášeného registrovaného uživatele a ul
 | 5 | Aktér| Klikne na tlačítko "DELETE PROFILE". |
 | 6 | Systém | Zobrazí modální okno s potvrzením o odstranění.  <br>Zobrazí:  <br>Nadpis - Delete Profile<br><br>Text - Are you sure you want to delete this profile?<br><br>Tlačítka - CLOSE WINDOW, DELETE, X |
 | 7 | Aktér | Stiskne tlačítko “DELETE”. |
-| 8 | Systém | Odstraní profil uživatele, vymaže ho z databáze. Zobrazí obrazovku “Find my Education”. |
+| 8 | Systém | Odstraní profil uživatele, vymaže ho z databáze. Zobrazí obrazovku “Find my Education”. Zobrazí informativní hlášku o úspěšném provedení operace: Your account has been deleted. |
 
 **Alternativní scénář AS5-11 - Nedstranění uživatelského profilu - Registrovaný uživatel**
 
