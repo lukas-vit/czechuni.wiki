@@ -16,7 +16,7 @@ Cílem je umožnit uživateli zobrazit si profil univerzity a dozvědět se o n�
 
 **Primární aktér(ři)**
 
-Neregistrovaný uživatel, Registrovaný uživatel, Správce vysoké školy, Správce studijních programů
+Neregistrovaný uživatel, Registrovaný uživatel, Správce vysoké školy, Správce studijních programů, Administrátor
 
 **Pomocný aktér(ři)**
 
