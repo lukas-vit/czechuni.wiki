@@ -16,7 +16,7 @@ Cílem je umožnit uživateli prohlížet si katalog studijních programů.
 
 **Primární aktér(ři)**
 
-Neregistrovaný uživatel, Registrovaný uživatel, Správce vysoké školy, Správce studijních programů
+Neregistrovaný uživatel, Registrovaný uživatel, Správce vysoké školy, Správce studijních programů, Administrátor
 
 **Pomocný aktér(ři)**
 
