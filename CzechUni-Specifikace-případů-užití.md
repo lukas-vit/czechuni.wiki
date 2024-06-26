@@ -26,7 +26,7 @@ Rozsah tohoto dokumentu je v pouze v rámci projektu vývoje webové aplikace Cz
 [Seznam obrazovek](https://github.com/lukas-vit/czechuni/wiki/Seznam-obrazovek)
 
 ## Globální Use Case
-![General_Use_case-Stránka-1 drawio](https://github.com/lukas-vit/czechuni/assets/126244526/02b5ce32-31c5-4150-9a33-7b7d489411df)
+![General_Use_case-Stránka-1 drawio (1)](https://github.com/lukas-vit/czechuni/assets/126244526/effd0286-0105-418e-a1d9-0cafb9556538)
 
 
 # Seznam případů užití
