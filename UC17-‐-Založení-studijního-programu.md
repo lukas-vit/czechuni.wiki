@@ -34,7 +34,7 @@ Založený nový studijní program.
 | 1   | Aktér | Klikne na tlačítko “Programmes”. |
 | 2   | Systém | Zobrazí obrazovku “Administration - Study Programmes”, kde je seznam studijních programů, které má daný uživatel na starost. |
 | 3   | Aktér | Klikne na tlačítko “NEW”. |
-| 4   | Systém | Zobrazí obrazovku “Programme Information”, kde jsou všechny atributy studijního programu, které se musí nastavit.<br><br>Povinné tributy:  <br>Programme name, Programme Length, Application Deadline, Start Date, End Date, Price, Location, Specialization, Form of Study, University, Degree type, Languages, Required Attachments, Short Description, Long Description, Subjects, Requirements, Header Image, Logo Image |
+| 4   | Systém | Zobrazí obrazovku “Administration – Programme Information”, kde jsou všechny atributy studijního programu, které se musí nastavit.<br><br>Povinné tributy:  <br>Programme name, Programme Length, Application Deadline, Start Date, End Date, Price, Location, Specialization, Form of Study, University, Degree type, Languages, Required Attachments, Short Description, Long Description, Subjects, Requirements, Header Image, Logo Image |
 | 5   | Aktér | Vyplní správně potřebné atributy a stiskne tlačítko “SAVE”. |
 | 6   | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Uloží a založí profil vysoké školy.  <br>Zobrazí obrazovku “Administration - Study Programmes”.<br><br>Zobrazí informační hlášku o úspěšném provedení operace: Programme stored successfully. |
 
