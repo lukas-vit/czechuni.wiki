@@ -44,7 +44,7 @@ Upravený studijní program.
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 5a1 | Aktér | Vyplní potřebné atributy a stiskne tlačítko “Preview”. |
-| AS-3 | Systém | Zobrazí v novém okně náhled toho, jak bude vypadat stránka “Programme” pro studijní program. |
+| 5a2 | Systém | Zobrazí v novém okně náhled toho, jak bude vypadat stránka “Programme” pro studijní program. |
 
 **Alternativní scénář AS2 – Nevyplnění povinných údajů**
 
