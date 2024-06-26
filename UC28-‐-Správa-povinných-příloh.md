@@ -8,7 +8,7 @@ UC28
 
 **Identifikace obrazovek, které se vztahují k případu užití**
 
-Administration, Required attachments, Create New Attachment, Required Attachment Information
+Administration, Administration – Required Attachments, Administration – Create New Attachment, Administration – Required Attachments Information
 
 **Cíl případu užití**
 
@@ -33,9 +33,9 @@ Upravený seznam povinných příloh.
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 1   | Aktér | Klikne na tlačítko "Required attachments” v levém menu. |
-| 2   | Systém | Zobrazí obrazovku “Required Attachments”, kde je seznam všech povinných příloh s možnostmi “EDIT”, “DISABLE”, “DELETE”. |
+| 2   | Systém | Zobrazí obrazovku “Administration – Required Attachments”, kde je seznam všech povinných příloh s možnostmi “EDIT”, “DISABLE”, “DELETE”. |
 | 3   | Aktér | Klikne na tlačítko “NEW” v pravém horním rohu. |
-| 4   | Systém | Zobrazí obrazovku “Create New Attachment”.  <br><br/>tributy k vyplnění:  <br>Name (povinný), Description, Type, Format, Is active (boolean). |
+| 4   | Systém | Zobrazí obrazovku “Administration – Create New Attachment”.  <br><br/>tributy k vyplnění:  <br>Name (povinný), Description, Type, Format, Is active (boolean). |
 | 5   | Aktér | Vyplní všechny povinné údaje a stiskne tlačítko “SAVE”. |
 | 6   | Systém | Ověří, že jsou povinné atributy vyplněné.<br><br>Uloží a založí novou přílohu.  <br>Zůstane na stejné obrazovce a zobrazí informační hlášku o úspěšném založení přílohy: Required attachment updated successfully. |
 
@@ -44,14 +44,14 @@ Upravený seznam povinných příloh.
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 3a1 | Aktér | Klikne na tlačítko “DISABLE”/”ENABLE” u konkrétní přílohy, kterou chce zaktivnit/zneaktivnit. |
-| 3a2 | Systém | Zneaktivní/zneaktivní vybranou přílohu. Zůstane na obrazovce “Required attachments”, kde je zašktrnutý nebo nezaškrtnutý checkbox ve sloupci “IS ACTIVE”.  <br>Jednalo-li se o zneaktivnění, tak se daná příloha již nebude nabízet zájemcům o studium.<br><br>Zobrazí hlášku o úspěšném provedení operace: Required attachment updated successfully |
+| 3a2 | Systém | Zneaktivní/zneaktivní vybranou přílohu. Zůstane na obrazovce “Administration – Required Attachments”, kde je zašktrnutý nebo nezaškrtnutý checkbox ve sloupci “IS ACTIVE”.  <br>Jednalo-li se o zneaktivnění, tak se daná příloha již nebude nabízet zájemcům o studium.<br><br>Zobrazí hlášku o úspěšném provedení operace: Required attachment updated successfully |
 
 **Alternativní scénář AS2 – Úprava stávající přílohy**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 3b1 | Aktér | Klikne tlačítko “EDIT” nebo na název přílohy u konkrétní přílohy, kterou chce upravit. |
-| 3b2 | Systém | Otevře obrazovku “Required Attachment Information”, kde jsou předvyplněné atributy “Name”, “Description”, “Type”, “Is active” (boolean). |
+| 3b2 | Systém | Otevře obrazovku “Administration – Required Attachments Information”, kde jsou předvyplněné atributy “Name”, “Description”, “Type”, “Is active” (boolean). |
 | 3b2 | Aktér | Upraví atributy podle potřeby a klikne na tlačítko “SAVE”. |
 | 3b4 | Systém | Ověří, že jsou povinné atributy vyplněné.<br><br>Upraví zvolenou přílohu, zůstane na stejné obrazovce<br><br>Zobrazí informační hlášku o úspěšném provedení operace: Required attachment updated successfully. |
 
@@ -96,4 +96,4 @@ Upravený seznam povinných příloh.
 | 5g1 | Aktér | Vyplní alespoň jedno pole a klikne na libovolné tlačítko (kromě tlačítka “SAVE”). |
 | 5g2 | Systém | Zobrazí modální okno s potvrzením o opuštění stránky.  <br>Zobrazí:  <br>Nadpis - Leave editing?<br><br>Text - Are you sure you want to leave this page? All your progress will be lost!<br><br>Tlačítka - CLOSE WINDOW, LEAVE PAGE, X |
 | 5g3 | Aktér | Klikne na tlačítko “CLOSE WINDOW” nebo “X”. |
-| 5g4 | Systém | Neprovede žádnou změnu, zůstane na obrazovce “Create new attachment”. |
+| 5g4 | Systém | Neprovede žádnou změnu, zůstane na obrazovce “Administration – Create New Attachment”. |
