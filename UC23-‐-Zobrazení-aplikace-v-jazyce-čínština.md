@@ -16,7 +16,7 @@ Umožnit registrovanému i neregistrovanému uživateli zobrazit si určité tex
 
 **Primární aktér(ři)**
 
-Administrátor
+Neregistrovaný uživatel, Registrovaný uživatel, Správce vysoké školy, Správce studijních programů, Administrátor
 
 **Pomocný aktér(ři)**
 
