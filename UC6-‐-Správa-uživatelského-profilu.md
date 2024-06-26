@@ -164,6 +164,9 @@ Zobrazený uživatelský profil přihlášeného registrovaného uživatele a ul
 
 
 **Základní scénář 6 - Správa adresy - Správce vysoké školy, Správce studijních programů, Administrátor**
+
+| Krok | Role | Akce |
+| --- | --- | --- |
 | 1 | Aktér | Klikne na ikonu profilu v horní liště obrazovky a klikne na tlačítko “Profile”. |
 | 2 | Systém | Zobrazí obrazovku “Profile - Account Information”. |
 | 3 | Aktér| Klikne na tlačítko "Address" v levém menu. |
