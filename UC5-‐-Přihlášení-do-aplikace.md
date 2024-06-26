@@ -16,7 +16,7 @@ Umožnit uživateli, který je registrovaný, přihlásit se do aplikace, aby mo
 
 **Primární aktér(ři)**
 
-Registrovaný uživatel, Administrátor, Správce studijních programů, Správce vysoké školy
+Registrovaný uživatel, Administrátor, Správce vysoké školy, Správce studijních programů, Administrátor
 
 **Pomocný aktér(ři)**
 
