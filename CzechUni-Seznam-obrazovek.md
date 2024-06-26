@@ -72,3 +72,4 @@
 | S68 | University Profile - Responsive Programmes (_Studijní programy - responzivní_)|  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S68:-University-Profile-%E2%80%90-Responsive-Programmes-(Studijn%C3%AD-programy-%E2%80%90-responzivn%C3%AD))   |
 | S69 | Responsive University Profile (_Profil vysoké školy - responzivní_)|  [odkaz](https://github.com/lukas-vit/czechuni/wiki/S69:-Responsive-University-Profile-(Profil-vysok%C3%A9-%C5%A1koly-%E2%80%90-responzivn%C3%AD))   |
 | S70 | Password Reset| [Odkaz](https://github.com/lukas-vit/czechuni/wiki/S70:-Password-Reset) |
+| S71 | Profile - Settings| [Odkaz](https://github.com/lukas-vit/czechuni/wiki/S71:-Profile-%E2%80%90-Settings) |
