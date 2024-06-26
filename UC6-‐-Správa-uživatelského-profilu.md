@@ -144,6 +144,8 @@ Zobrazený uživatelský profil přihlášeného registrovaného uživatele a ul
 
 **Základní scénář 5 - Odstranění uživatelského profilu - Registrovaný uživatel**
 
+| Krok | Role | Akce |
+| --- | --- | --- |
 | 1 | Aktér | Klikne na ikonu profilu v horní liště obrazovky a klikne na tlačítko “Profile”. |
 | 2 | Systém | Zobrazí obrazovku “Profile - Account Information”. |
 | 3 | Aktér| Klikne na tlačítko "Settings" v levém menu. |
@@ -155,6 +157,8 @@ Zobrazený uživatelský profil přihlášeného registrovaného uživatele a ul
 
 **Alternativní scénář AS5-11 - Nedstranění uživatelského profilu - Registrovaný uživatel**
 
+| Krok | Role | Akce |
+| --- | --- | --- |
 | 7k1 | Aktér | Stiskne tlačítko “CLOSE WINDOW” nebo "X". |
 | 7k2 | Systém | Neprovede žádné změny. Zavře modální okno a zůstane na obrazovce "Profile - Settings". |
 
