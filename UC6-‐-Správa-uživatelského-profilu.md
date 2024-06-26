@@ -28,7 +28,7 @@ Uživatel je přihlášen, nachází se na obrazovce Find my education.
 
 Zobrazený uživatelský profil přihlášeného registrovaného uživatele a uložení editovaných údajů o uživateli. 
 
-**Základní scénář – Úprava profilu**
+**Základní scénář 1 - Úprava profilu**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
