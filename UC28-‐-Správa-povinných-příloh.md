@@ -53,7 +53,7 @@ Upravený seznam povinných příloh.
 | 3b1 | Aktér | Klikne tlačítko “EDIT” nebo na název přílohy u konkrétní přílohy, kterou chce upravit. |
 | 3b2 | Systém | Otevře obrazovku “Administration – Required Attachments Information”, kde jsou předvyplněné atributy “Name”, “Description”, “Type”, “Is active” (boolean). |
 | 3b2 | Aktér | Upraví atributy podle potřeby a klikne na tlačítko “SAVE”. |
-| 3b4 | Systém | Ověří, že jsou povinné atributy vyplněné.<br><br>Upraví zvolenou přílohu, zůstane na stejné obrazovce<br><br>Zobrazí informační hlášku o úspěšném provedení operace: Required attachment updated successfully. |
+| 3b4 | Systém | Ověří, že jsou povinné atributy vyplněné.<br><br>Upraví zvolenou přílohu, zůstane na stejné obrazovce.<br><br>Zobrazí informační hlášku o úspěšném provedení operace: Required attachment updated successfully. |
 
 **Alternativní scénář AS3 – Odstranění přílohy**
 
@@ -62,7 +62,7 @@ Upravený seznam povinných příloh.
 | 3c1 | Aktér | Klikne na tlačítko “DELETE” u konkrétní přílohy, kterou chce odstranit. |
 | 3c2 | Systém | Zobrazí modální okno s potvrzením o odstranění.  <br>Zobrazí:  <br>Nadpis - Delete confirmation<br><br>Text - Are you sure you want to delete this item?<br><br>Tlačítka - CLOSE WINDOW, DELETE, X |
 | 3c3 | Aktér | Klikne na tlačítko “DELETE”. |
-| 3c4 | Systém | Odstraní danou přílohu, vymaže ji z databáze a zobrazí obrazovku “Additional Services”.<br><br>Zobrazí hlášku o úspěšním provedení operace: Required attachment deleted successfully |
+| 3c4 | Systém | Odstraní danou přílohu, vymaže ji z databáze a zobrazí obrazovku “Administration – Required Attachments”.<br><br>Zobrazí hlášku o úspěšním provedení operace: Required attachment deleted successfully |
 
 **Alternativní scénář AS4 - Opuštění odstranění přílohy**
 
@@ -71,14 +71,14 @@ Upravený seznam povinných příloh.
 | 3d1 | Aktér | Klikne na tlačítko “DELETE” u konkrétní přílohy, kterou chce odstranit. |
 | 3d2 | Systém | Zobrazí modální okno s potvrzením o odstranění.  <br>Zobrazí:  <br>Nadpis - Delete confirmation<br><br>Text - Are you sure you want to delete this item?<br><br>Tlačítka - CLOSE WINDOW, DELETE, X |
 | 3d3 | Aktér | Klikne na tlačítko “CLOSE WINDOW” nebo “X”. |
-| 3d4 | Systém | Neprovede žádnou změnu a zobrazí obrazovku “Additional Services”. |
+| 3d4 | Systém | Neprovede žádnou změnu a zobrazí obrazovku “Administration – Required Attachments”. |
 
 **Alternativní scénář AS5 - Nevyplnění jména přílohy**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 5e1 | Aktér | Nevyplní při zakládání pole “Name” a stiskne tlačítko “SAVE”. |
-| 5e2 | Systém | Ověří, že jsou povinné atributy vyplněné.<br><br>Zobrazí chybovou hlášku:<br><br>The name field is required.  <br>Zůstane na obrazovce “Cerate new attachment”. |
+| 5e2 | Systém | Ověří, že jsou povinné atributy vyplněné.<br><br>Zobrazí chybovou hlášku:<br><br>The name field is required.  <br>Zůstane na obrazovce “Administration – Create New Attachment”. |
 
 **Alternativní scénář AS6 - Opuštění zakládání nové přílohy**
 
