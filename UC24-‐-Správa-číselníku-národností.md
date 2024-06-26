@@ -62,7 +62,7 @@ Upravený číselník národností.
 | 3c1 | Aktér | Klikne na tlačítko “EDIT” nebo na název u konkrétní národnosti, kterou chce upravit. |
 | 3c2 | Systém | Zobrazí obrazovku “Administration – Nationality Information” kde jsou předvyplněná pole konkrétní národnosti.  <br>Zobrazí:  <br>Name, Code, Is active (bolean) |
 | 3c3 | Aktér | Upraví atributy podle potřeby a klikne na jakékoliv tlačítko kromě “SAVE” |
-| 3c4 | Systém | Zobrazí modální okno s potvrzením o opuštění úpravy jazyka..  <br>Zobrazí:  <br>Nadpis – Leave editing?<br><br>Text - Are you sure you want to leave this page? All your progress will be lost!<br><br>Tlačítka - CLOSE WINDOW, LEAVE PAGE, X |
+| 3c4 | Systém | Zobrazí modální okno s potvrzením o opuštění úpravy jazyka.  <br>Zobrazí:  <br>Nadpis – Leave editing?<br><br>Text - Are you sure you want to leave this page? All your progress will be lost!<br><br>Tlačítka - CLOSE WINDOW, LEAVE PAGE, X |
 | 3c5 | Aktér | Klikne na tlačítko “LEAVE PAGE”. |
 | 3c6 | Systém | Neprovede žádné změny s upravovanou národností a přesměruje uživatele na příslušnou obrazovku podle stisknutého tlačítka. |
 
