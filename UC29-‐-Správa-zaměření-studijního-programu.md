@@ -78,8 +78,6 @@ Upravený seznam studijních zaměření.
 
 **Alternativní scénář AS6 - Opuštění zakládání nového zaměření**
 
-**Alternativní scénář AS6 - Opuštění zakládání nového zaměření**
-
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 5f1 | Aktér | Vyplní alespoň jedno pole a klikne na libovolné tlačítko (kromě tlačítka “ADD”). |
