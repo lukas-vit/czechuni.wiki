@@ -66,7 +66,7 @@ Upravený uživatelský profil.
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 5d1 | Aktér | Upraví potřebné údaje a do pole email zadá chybný formát a stiskne tlačítko “SAVE”. |
-| 5d2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Zobrazí chybovou hlášku: The email field must be a valid email address. Zůstane na obrazovce “Administration – Client Information”<br><br>Neprovede žádné změny.  <br>Kontroluje, že email má formát: {alespoň jeden znak}@{alespoň jeden znak}.{alespoň jeden znak} |
+| 5d2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Zobrazí chybovou hlášku: The email field must be a valid email address. Zůstane na obrazovce “Administration – Client Information”.<br><br>Neprovede žádné změny.  <br>Kontroluje, že email má formát: {alespoň jeden znak}@{alespoň jeden znak}.{alespoň jeden znak} |
 
 **Alternativní scénář AS5 – Chybný formát telefonu**
 
