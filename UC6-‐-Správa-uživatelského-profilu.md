@@ -142,28 +142,7 @@ Zobrazený uživatelský profil přihlášeného registrovaného uživatele a ul
 | 10j1 | Aktér | Edituje pole ZIP Code (Buď u trvalé nebo kontaktní adresy) a zadá nesprávný řetězec. |
 | 10j2 | Systém | Validuje údaj vyplněný do pole ZIP Code (Pole musí obsahovat alespoň dva znaky, může obsahovat písmena, čísla a mezery a může být dlouhé maximálně na deset znaků)  <br><br>Zobrazí chybovou hlášku: Zip is required and must be valid.<br><br>Formulář nejde s chybným řetězcem v poli uložit. |
 
-**Základní scénář 5 - Odstranění uživatelského profilu - Registrovaný uživatel**
-
-| Krok | Role | Akce |
-| --- | --- | --- |
-| 1 | Aktér | Klikne na ikonu profilu v horní liště obrazovky a klikne na tlačítko “Profile”. |
-| 2 | Systém | Zobrazí obrazovku “Profile - Account Information”. |
-| 3 | Aktér| Klikne na tlačítko "Settings" v levém menu. |
-| 4 | Systém | Zobrazí obrazovku “Profile - Settings”. |
-| 5 | Aktér| Klikne na tlačítko "DELETE PROFILE". |
-| 6 | Systém | Zobrazí modální okno s potvrzením o odstranění.  <br>Zobrazí:  <br>Nadpis - Delete Profile<br><br>Text - Are you sure you want to delete this profile?<br><br>Tlačítka - CLOSE WINDOW, DELETE, X |
-| 7 | Aktér | Stiskne tlačítko “DELETE”. |
-| 8 | Systém | Odstraní profil uživatele, vymaže ho z databáze. Zobrazí obrazovku “Find my Education”. Zobrazí informativní hlášku o úspěšném provedení operace: Your account has been deleted. |
-
-**Alternativní scénář AS5-11 - Nedstranění uživatelského profilu - Registrovaný uživatel**
-
-| Krok | Role | Akce |
-| --- | --- | --- |
-| 7k1 | Aktér | Stiskne tlačítko “CLOSE WINDOW” nebo "X". |
-| 7k2 | Systém | Neprovede žádné změny. Zavře modální okno a zůstane na obrazovce "Profile - Settings". |
-
-
-**Základní scénář 6 - Správa adresy - Správce vysoké školy, Správce studijních programů, Administrátor**
+**Základní scénář 5 - Správa adresy - Správce vysoké školy, Správce studijních programů, Administrátor**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
@@ -176,6 +155,6 @@ Zobrazený uživatelský profil přihlášeného registrovaného uživatele a ul
 | 7 | Aktér | Edituje potřebné údaje a stiskne tlačítko “SAVE”. |
 | 8 | Systém | Změní údaje a uloží je do databáze. Zobrazí informativní hlášku o uloženi (Saved.) Stále zobrazuje obrazovku “Application Information - Addresses”. | .|
 
-**Alternativní scénář AS6-12 - Nevyplnění polí u Application information – Addresses - Správce vysoké školy, Správce studijních programů, Administrátor**
+**Alternativní scénář AS5-11 - Nevyplnění polí u Application information – Addresses - Správce vysoké školy, Správce studijních programů, Administrátor**
 
 <table><tbody><tr><th><p>Kroky</p></th><th><p>Role</p></th><th><p>Akce</p></th></tr><tr><td><p>7l1</p></td><td><p>Aktér</p></td><td><p>Odstraní v sekci Permanent Address něterá z polí Street, City nebo ZIP Code nebo odstraní v sekci Contact Address něterá z polí Street, City neboZIP Code.</p></td></tr><tr><td><p>7l2</p></td><td><p>Systém</p></td><td><p>Po odstranění informací z polí zobrazí chybovou hlášku:</p><ul><li>Pro Street: Street is required.</li><li>Pro City: City is required.</li><li>Pro ZIP Code: Zip is required and must be valid.</li></ul><p>Formulář nejde bez nevyplněných polí uložit.</p></td></tr></tbody></table>
