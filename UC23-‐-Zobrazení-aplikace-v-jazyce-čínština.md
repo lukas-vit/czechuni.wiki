@@ -36,7 +36,7 @@ Vybrané texty aplikace jsou zobrazené v čínštině.
 | 2   | Systém | Zobrazí aplikaci, kde jsou vybrané texty napsané v čínštině.  <br><br/>Identifikace textů v čínštině:  <br>\- Specifické atributy konání studijního programu  <br>\- Obecně platné atributy studijního programu  <br>\- Textace ve formuláři přihlášky (Application form 1-6)  <br>\- Popisné textace ve správě profilu <br>\- Informační obrazovky o společnosti, podmínkách, ochraně soukromí a o životě v česku. |
 | 3   | Aktér | Může si pročítat vybrané textace v čínštině. |
 
-**Alternativní scénář -AS1 Přepnutí aplikace zpět do angličtiny**
+**Alternativní scénář - AS1 Přepnutí aplikace zpět do angličtiny**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
