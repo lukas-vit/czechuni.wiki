@@ -58,7 +58,7 @@ Založený nový studijní program.
 | 5c3 | Aktér | Stiskne tlačítko “CONFIRM CANCEL”. |
 | 5c4 | Systém | Neuloží provedené změny a zobrazí stránku “Administration - Study Programmes”. |
 
-**Alternativní scénář AS4– Částečné opuštění zakládání studijního programu**
+**Alternativní scénář AS4 – Částečné opuštění zakládání studijního programu**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
