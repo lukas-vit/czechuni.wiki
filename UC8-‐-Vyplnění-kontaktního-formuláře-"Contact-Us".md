@@ -110,4 +110,4 @@ Po vyplnění kontaktního formuláře a jeho uzavření přes tlačítko “Sen
 | --- | --- | --- |
 | 3e1 | Aktér | Zaškrtne check-box “I want to register” |
 | 3e2 | Aktér | Vyplní všechny pole kromě Confirm Password validními údaji. Do pole Confirm Password zadá jiný řetězec než do pole Password. |
-| 3e3 | Systém | Zvaliduje vyplněné údaje U Confirm Password kontroluje, že je shodné s Password)  <br>Zobrazí chybovou hlášku: Passwords do not match.  <br>Neodešle dotaz, neuloží údaje a neodešle email s vyplněnými údaji. |
+| 3e3 | Systém | Zvaliduje vyplněné údaje U Confirm Password kontroluje, že je shodné s Password  <br>Zobrazí chybovou hlášku: Passwords do not match.  <br>Neodešle dotaz, neuloží údaje a neodešle email s vyplněnými údaji. |
