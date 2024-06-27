@@ -26,11 +26,14 @@ Rozsah tohoto dokumentu je v pouze v rámci projektu vývoje webové aplikace Cz
 [Seznam obrazovek](https://github.com/lukas-vit/czechuni/wiki/Seznam-obrazovek)
 
 ## Typy uživatelů
-Neregistrovaný uživatel - Může si prohlížet stránky CzechUni v omezeném rozsahu, může se registrovat
-Registrovaný uživatel - Může si prohlížet stránky CzechUni v plném rozsahu, může si spravovat profil, může vyplnit kontaktní formulář, může se přihlásit na studijní program
-Správce vysoké školy - Může spravovat profil své vysoké školy a spravovat její studijní programy, Může si prohlížet stránky CzechUni v plném rozsahu, může si spravovat profil
-Správce studijních programů - Může spravovat profily vysokých škol a spravovat jejich studijní programy, může si prohlížet stránky CzechUni v plném rozsahu, může si spravovat profil
-Správce studijních programů - Může spravovat profily vysokých škol a spravovat jejich studijní programy, může si prohlížet stránky CzechUni v plném rozsahu, může si spravovat profil, může spravovat číselníky, uživatele a zakládat nové profily vysokých škol
+
+| Typ uživatele | Základní oprávnění |
+| --- | --- |
+| Neregistrovaný uživatel | Může si prohlížet stránky CzechUni v omezeném rozsahu, může se registrovat, může vyplnit kontaktní formulář |
+| Registrovaný uživatel | Může si prohlížet stránky CzechUni v plném rozsahu, může si spravovat profil, může vyplnit kontaktní formulář, může se přihlásit na studijní program |
+| Správce vysoké školy | Může spravovat profil své vysoké školy a spravovat její studijní programy, Může si prohlížet stránky CzechUni v plném rozsahu, může si spravovat profil |
+| Správce studijních programů | Může spravovat profily vysokých škol a spravovat jejich studijní programy, může si prohlížet stránky CzechUni v plném rozsahu, může si spravovat profil |
+| Administrátor | Může spravovat profily vysokých škol a spravovat jejich studijní programy, může si prohlížet stránky CzechUni v plném rozsahu, může si spravovat profil, může spravovat číselníky, uživatele a zakládat nové profily vysokých škol |
 
 
 ## Globální Use Case
