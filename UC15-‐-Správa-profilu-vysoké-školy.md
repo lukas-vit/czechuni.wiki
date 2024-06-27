@@ -78,7 +78,6 @@ Upravený profil vysoké školy.
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 5e1 | Administrátor | Vyplní všechna pole validními údaji a zadá chybný formát odkazu na web vysoké školy a stiskne tlačítko “SAVE”. |
-| --- | --- | --- |
 | 5e2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Zobrazí chybovou hlášku: The website field must be a valid URL.<br><br>Zůstane na obrazovce “Administration – About University” a neprovede žádné změny. |
 
 **Alternativní scénář AS6 – Neuložení provedených změn**
