@@ -8,7 +8,7 @@ UC6
 
 **Identifikace obrazovek, které se vztahují k případu užití**
 
-Profile, Profile - Account Information, Profile – Password Update, Profile – Your Applications, Application Information – Previous Studies, Application Information – Adresses, Application Information – Personal Information, Find my Education, Profile - Settings
+Profile, Profile - Account Information, Profile – Password Update, Profile – Your Applications, Application Information – Previous Studies, Application Information – Adresses, Application Information – Personal Information, Find your Education
 
 **Cíl případu užití**
 
