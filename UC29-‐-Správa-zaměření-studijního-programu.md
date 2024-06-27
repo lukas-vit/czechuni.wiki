@@ -9,6 +9,7 @@ UC29
 **Identifikace obrazovek, které se vztahují k případu užití**
 
 Administration, Administration – Fields of Study, Administration – Field of Study Information
+
 **Cíl případu užití**
 
 Umožnit administrátorovi přidávat, ubírat a spravovat zaměření programů, do kterých spadají jednotlivé studijní programy.
