@@ -35,10 +35,8 @@ Rozsah tohoto dokumentu je v pouze v rámci projektu vývoje webové aplikace Cz
 | Správce studijních programů | Může spravovat profily vysokých škol a spravovat jejich studijní programy, může si prohlížet stránky CzechUni v plném rozsahu, může si spravovat profil |
 | Administrátor | Může spravovat profily vysokých škol a spravovat jejich studijní programy, může si prohlížet stránky CzechUni v plném rozsahu, může si spravovat profil, může spravovat číselníky, uživatele a zakládat nové profily vysokých škol |
 
-
 ## Globální Use Case
-![General_Use_case-Stránka-1 drawio](https://github.com/lukas-vit/czechuni/assets/126244526/0242db92-609d-4ab9-ad6f-2d25bd45b097)
-
+![General_Use_case-Stránka-1 drawio (1)](https://github.com/lukas-vit/czechuni/assets/126244526/ea63b72f-558d-4a98-98c1-266ac4b94336)
 
 # Seznam případů užití
 
@@ -74,3 +72,4 @@ Rozsah tohoto dokumentu je v pouze v rámci projektu vývoje webové aplikace Cz
 | UC28 | [Správa povinných příloh](https://github.com/lukas-vit/czechuni/wiki/UC28-%E2%80%90-Spr%C3%A1va-povinn%C3%BDch-p%C5%99%C3%ADloh) |
 | UC29 | [Správa zaměření studijního programu](https://github.com/lukas-vit/czechuni/wiki/UC29-%E2%80%90-Spr%C3%A1va-zam%C4%9B%C5%99en%C3%AD-studijn%C3%ADho-programu) |
 | UC30 | [Odstranění uživatelského profilu](https://github.com/lukas-vit/czechuni/wiki/UC30-%E2%80%90-Odstran%C4%9Bn%C3%AD-u%C5%BEivatelsk%C3%A9ho-profilu) |
+| UC31 | [Smazání uživatelského profilu registrovaným uživatelem](https://github.com/lukas-vit/czechuni/wiki/UC31-%E2%80%90-Smaz%C3%A1n%C3%AD-u%C5%BEivatelsk%C3%A9ho-profilu-registrovan%C3%BDm-u%C5%BEivatelem)
