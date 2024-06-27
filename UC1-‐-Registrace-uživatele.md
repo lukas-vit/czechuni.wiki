@@ -59,7 +59,7 @@ Uživatel je zaregistrovaný a je informován o úspěšné registraci a násled
 | 3b2 | Systém | Přesune uživatele na obrazovku Privacy policy |
 | 3b3 | Aktér | Může si přečíst Privacy policy<br><br>Klikne tlačítko “REGISTER”. |
 | 3b4 | Systém | Přesune uživatele zpět na stránku “Registration”. |
-| 3   | Aktér | Pokračuje krokem 4 v Základním scénáři. |
+| 3   | Aktér | Pokračuje krokem 3 v Základním scénáři. |
 
 **Alternativní scénář AS3 – Zobrazení Přihlášení – Neregistrovaný uživatel**
 
@@ -99,14 +99,14 @@ Uživatel je zaregistrovaný a je informován o úspěšné registraci a násled
 | 3g1 | Aktér | Vyplní správně všechny registrační údaje až na email. Do pole email vyplní email, který je již obsazený. |
 | 3g2 | Systém | Zvalliduje vyplněné údaje.  <br>Zobrazí chybovou hlášku: The email has already been taken.  <br>Neregistruje uživatele a neuloží údaje do databáze. |
 
-**Alternativní scénář AS7 – Chybný formát emailu**
+**Alternativní scénář AS8 – Chybný formát emailu**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 3h1 | Aktér | Vyplní správně všechny registřační údaje až na email. Do pole email vyplní nevalidní formát. |
 | 3h2 | Systém | Zvaliduje vyplněné údaje (U emailu kontoluje fomát : {alespoň jeden znak}@{alespoň jeden znak}.{alespoň jeden znak})  <br>Zobrazí chybovou hlášku: Email is invalid.  <br>Neregistruje uživatele a neuloží údaje do databáze. |
 
-**Alternativní scénář AS7 – Neshodné potvrzení hesla**
+**Alternativní scénář AS9 – Neshodné potvrzení hesla**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
