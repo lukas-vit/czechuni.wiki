@@ -39,7 +39,7 @@ Upravený uživatelský profil.
 | 5   | Aktér | Upraví potřebné údaje a stiskne tlačítko “SAVE”. |
 | 6   | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Uloží upravený profil.<br><br>Zobrazí obrazovku “Administration – Clients”.  <br>Zobrazí hlášku o úspěšném provedení operace: Client updated successfully |
 
-**Alternativní scénář AS1– Nevyplnění všech údajů**
+**Alternativní scénář AS1 – Nevyplnění všech údajů**
 
 <table><tbody><tr><th><p>Krok</p></th><th><p>Role</p></th><th><p>Akce</p></th></tr><tr><td><p>5a1</p></td><td><p>Aktér</p></td><td><p>Nevyplní všechny údaje a stiskne tlačítko “SAVE”.</p></td></tr><tr><td><p>5a2</p></td><td><p>Systém</p></td><td><p>Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.</p><p>Zobrazí chybovou hlášku:</p><ul><li>Není-li vyplněno pole First Name zobrazí: The first name field is required.</li><li>Není-li vyplněno pole Last Name zobrazí: The last name field is required.</li><li>Není-li vyplněno pole Gender zobrazí: The gender field is required.</li><li>Není-li vyplněno pole Phone zobrazí: The phone field is required.</li><li>Není-li vyplněné pole Birth Date zobrazí: The birth date field must be a valid date.</li><li>Není-li vyplněné pole Birth Place zobrazí: The birth place field must be a string.</li><li>Není-li vyplněné pole Email zobrazí: The email field is required.</li></ul><p>Neprovede žádné změny a zůstane na obrazovce “Administration – Client Information”.</p><p>U ostatních polí se vrátí zpátky hodnota, kterou aktér při úpravě odstranil.</p></td></tr></tbody></table>
 
