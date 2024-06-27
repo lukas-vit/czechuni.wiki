@@ -25,6 +25,14 @@ Rozsah tohoto dokumentu je v pouze v rámci projektu vývoje webové aplikace Cz
 [Zadání projektu](https://github.com/lukas-vit/czechuni/wiki/CzechUni-Zad%C3%A1n%C3%AD)
 [Seznam obrazovek](https://github.com/lukas-vit/czechuni/wiki/Seznam-obrazovek)
 
+## Typy uživatelů
+Neregistrovaný uživatel - Může si prohlížet stránky CzechUni v omezeném rozsahu, může se registrovat
+Registrovaný uživatel - Může si prohlížet stránky CzechUni v plném rozsahu, může si spravovat profil, může vyplnit kontaktní formulář, může se přihlásit na studijní program
+Správce vysoké školy - Může spravovat profil své vysoké školy a spravovat její studijní programy, Může si prohlížet stránky CzechUni v plném rozsahu, může si spravovat profil
+Správce studijních programů - Může spravovat profily vysokých škol a spravovat jejich studijní programy, může si prohlížet stránky CzechUni v plném rozsahu, může si spravovat profil
+Správce studijních programů - Může spravovat profily vysokých škol a spravovat jejich studijní programy, může si prohlížet stránky CzechUni v plném rozsahu, může si spravovat profil, může spravovat číselníky, uživatele a zakládat nové profily vysokých škol
+
+
 ## Globální Use Case
 ![General_Use_case-Stránka-1 drawio](https://github.com/lukas-vit/czechuni/assets/126244526/0242db92-609d-4ab9-ad6f-2d25bd45b097)
 
