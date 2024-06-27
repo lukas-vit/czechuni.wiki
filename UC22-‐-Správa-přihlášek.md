@@ -81,7 +81,7 @@ Upravená přihláška uživatele.
 
 | Krok | Role | Akce |
 | --- | --- | --- |
-| 5d1, 7b1, 9b1, 11b1, 13b1, 15b1 | Aktér | Klikne na jakékoliv jiné tlačítko, které se netýká správy přihlášek. |
+| 5b1, 7b1, 9b1, 11b1, 13b1, 15b1 | Aktér | Klikne na jakékoliv jiné tlačítko, které se netýká správy přihlášek. |
 | Xb2 | Systém | Neuloží žádné úpravy provedené uživatelem. Zobrazí příslušnou obrazovku podle stisknutého tlačítka. |
 
 **Alternativní scénář AS1 - 3 - Neodstranění přihlášky**
@@ -98,9 +98,9 @@ Upravená přihláška uživatele.
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 3d1, 5d1, 7d1, 9d1, 11d1, 13d1 | Aktér | Klikne na tlačítko “CANCEL”. |
-| 3a2 | Systém | Zobrazí modální okno s potvrzením o odstranění.<br><br>Nadpis - Delete application form<br><br>Text – Are you sure you want to cancel the application?<br><br>Možnosti – Close window, Delete application form, X |
-| 3a3 | Aktér | Klikne na tlačítko “Delete”. |
-| 3a4 | Systém | Odstraní rozpracovanou přihlášu. Zobrazí obrazovku “Administration – Applications”<br><br>Zobrazí hlášku o úspěšném provedení operace: Application cancelled successfully. |
+| 3d2 | Systém | Zobrazí modální okno s potvrzením o odstranění.<br><br>Nadpis - Delete application form<br><br>Text – Are you sure you want to cancel the application?<br><br>Možnosti – Close window, Delete application form, X |
+| 3d3 | Aktér | Klikne na tlačítko “Delete”. |
+| 3d4 | Systém | Odstraní rozpracovanou přihlášu. Zobrazí obrazovku “Administration – Applications”<br><br>Zobrazí hlášku o úspěšném provedení operace: Application cancelled successfully. |
 
 **Alternativní scénář AS1 - 5 - Neodstranění rozpracované přihlášky ve formuláři**
 
