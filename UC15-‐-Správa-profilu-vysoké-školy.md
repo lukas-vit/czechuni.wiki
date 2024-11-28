@@ -12,7 +12,7 @@ Administration, Administration – Universities, Administration – About Univer
 
 **Cíl případu užití**
 
-Umožnit administrátorovi přidávat, ubírat a spravovat přílohy, které jsou povinné pro zájemce o studium při vyplňování přihlášky.
+Umožnit administrátorovi, správci studijních programů nebo správci univerzity spravovat profil vysoké školy a upravovat o ní údaje.  
 
 **Primární aktér(ři)**
 
