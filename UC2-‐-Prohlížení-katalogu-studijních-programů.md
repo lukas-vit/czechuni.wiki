@@ -40,7 +40,7 @@ Uživatel má zobrazený katalog studijních programů.
 
 | Krok | Role | Akce |
 | --- | --- | --- |
-| 1a1 | Aktér | Nachází se na jiné obrazovce, než je "Programme catalogue”. |
+| 1a1 | Aktér | Nachází se na jiné obrazovce, než je "Programmes”. |
 | 1a2 | Aktér | Klikne položku na “Programmes” v menu v horní liště . |
 | 2   | Systém | Pokračuje krokem 2 v Základním scénáři. |
 
