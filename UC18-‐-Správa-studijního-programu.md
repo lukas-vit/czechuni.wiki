@@ -75,7 +75,7 @@ Upravený studijní program.
 | 5e1 | Aktér | Při úpravě atributů zadá v poli Programme Length chybný formát. Stiskne tlačítko “SAVE”. |
 | 5e2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.  <br>Zobrazí chybovou hlášku:  <br>Zadal-li příliš dlouhé číslo zobrazí: The length field must not be greater than 100.<br><br>Zadal-li chybný formát zobrazí: The length field must be a number.<br><br>Neprovede žádné změny a zůstane na obrazovce “Administration – Programme Information”.  <br>U délky studia kontroluje to, že pole nesmí být prázdné a může obsahovat pouze čísla menší než 100 a pro desetinnou čárku je použita tečka. |
 
-**Alternativní scénář AS6 – Chybný formát délky programu**
+**Alternativní scénář AS6 – Chybný formát ceny**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
