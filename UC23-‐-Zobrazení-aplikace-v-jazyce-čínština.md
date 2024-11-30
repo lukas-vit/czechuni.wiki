@@ -28,7 +28,7 @@ Aktér se nachází na libovolné obrazovce.
 
 Vybrané texty aplikace jsou zobrazené v čínštině.
 
-**Základní scénář – Přidání nové služby**
+**Základní scénář**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
