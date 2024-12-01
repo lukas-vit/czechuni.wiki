@@ -74,7 +74,7 @@ Zobrazený uživatelský profil přihlášeného registrovaného uživatele a ul
 | --- | --- | --- |
 | 1   | Aktér | Klikne na ikonu profilu v horní liště obrazovky a klikne na tlačítko “Profile”. |
 | 2   | Systém | Zobrazí obrazovku “Profile - Account Information”. |
-| 3   | Aktér | Klikne na záložku “Password” |
+| 3   | Aktér | Klikne na záložku “Password”. |
 | 4   | Systém | Zobrazí obrazovku “Profile – Password Update”, kde jsou zobrazené pole k vyplnění.  <br><br/>Zobrazená pole:  <br>Current password, New Password, Confirm Password |
 | 5   | Aktér | Vyplní pole Current password současným heslem a poté si zvolí nové heslo (heslo musí mít alespoň 8 znaků, malé veké znaky a speciální znaky a číslici), které vyplní do polí New password a Confirm password.<br><br>Klikne na tlačítko “SAVE”. |
 | 6   | Systém | Změní údaje a uloží je do databáze. Zobrazí informativní hlášku o uloženi (Saved.) Stále zobrazuje obrazovku “Password”. |
