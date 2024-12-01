@@ -90,7 +90,7 @@ Stav přihlášky je dokončená a odeslána, registrovanému uživateli systém
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 3d1, 9d1, 12d1, 15d1, 16d1, 17d1, 20d1, 23d1 | Aktér | V každém (vyjma první kroku) uživatelském kroku hlavního scénáře může kliknout na tlačítko “BACK”, kterým se vrátí na předchozí obrazovku. |
-| Xd2 | Systém | Nevaliduje vyplněné údaje z obrazovky, ze které se registrovaný uživatel vrátil na předchozí ani vyplněné údaje neuloží a zobrazí registrovanému uživateli předchozí obrazovku UC7. |
+| Xd2 | Systém | Nevaliduje vyplněné údaje z obrazovky, ze které se registrovaný uživatel vrátil na předchozí, ani vyplněné údaje neuloží a zobrazí registrovanému uživateli předchozí obrazovku UC7. |
 
 **Alternativní scénář AS5 – Nezaškrtnutí check-box GDPR**
 
