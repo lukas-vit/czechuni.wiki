@@ -35,19 +35,19 @@ Založený a upravený profil správce vysoké školy nebo správce studijních 
 | 1   | Aktér | Klikne na tlačítko "Clients” v levém menu. |
 | 2   | Systém | Zobrazí obrazovku “Administration – Clients”, kde je seznam všech uživatelů typu “registrovaný uživatel”. |
 | 3   | Aktér | Klikne na tlačítko “EDIT” u profilu, který chce změni na administrátorský. |
-| 4   | Systém | Zobrazí obrazovku “Administration – Client Information”, kde jsou předvyplněná polá (podle toho, co vše uživatel vyplnil).  <br><br/>Zobrazí záložky: Personal Information, Previous Study, Questions, Applications. Zobrazí uživateli záložku Personal Information. |
+| 4   | Systém | Zobrazí obrazovku “Administration – Client Information”, kde jsou předvyplněná pole (podle toho, co vše uživatel vyplnil).  <br><br/>Zobrazí záložky: Personal Information, Previous Study, Questions, Applications. Zobrazí uživateli záložku Personal Information. |
 | 5   | Aktér | Upraví hodnotu v poli Role Id podle potřeby.  <br><br/>Přehled kódů:<br><br>1 - registrovaný uživatel<br><br>2 - administrátor<br><br>3 - správce vysoké školy<br><br>4 - správce studijních programů |
-| 6   | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Uloží změny a změní roli upravovaného uživatele.  <br>Zobrazí obrazovku “University Administrators”  <br>Zobrazí hlášku o úspěšném provedení operace: Client updated successfully |
+| 6   | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Uloží změny a změní roli upravovaného uživatele.  <br>Zobrazí obrazovku “Administration – Users”.  <br>Zobrazí hlášku o úspěšném provedení operace: Client updated successfully |
 
 **Základní scénář 2 - Správa profilu správce**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
-| 1   | Aktér | Klikne na tlačítko "Users” v levém menu |
+| 1   | Aktér | Klikne na tlačítko "Users” v levém menu. |
 | 2   | Systém | Zobrazí obrazovku “Administration – Users”, kde je seznam všech uživatelů typu “správce vysoké školy”, “administrátor” a “správce studijních programů”. |
 | 3   | Aktér | Klikne na tlačítko “EDIT” u profilu, který chce upravit. |
 | 4   | Systém | Zobrazí obrazovku “Administration – User Information”, kde jsou povinná pole k vyplnění.  <br><br/>Povinné atributy k vyplnění:  <br>Last Neme, First Name, Email, Phone, Role,<br><br>Nepovinné atributy:<br><br>University |
-| 5   | Aktér | Upraví potřebné údaje a stiskne tlačítko “SAVE”. |
+| 5   | Aktér | Upraví potřebné údaje správnými hodnotami a stiskne tlačítko “SAVE”. |
 | 6   | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Uloží upravený profil. Zobrazí obrazovku “Administration – Users”  <br>Zobrazí hlášku o úspěšném provedení operce: User updated successfully |
 
 **Alternativní scénář AS2-1 – Nevyplnění všech údajů**
@@ -61,7 +61,7 @@ Založený a upravený profil správce vysoké školy nebo správce studijních 
 | 5b1 | Aktér | Klikne na jakékoliv tlačítko kromě “SAVE”. |
 | 5b2 | Systém | Zobrazí modální okno s potvrzením o opuštění úpravy profilu.  <br>Zobrazí:  <br>Nadpis - Leave editing?<br><br>Text - Are you sure you want to leave this page? All your progress will be lost!<br><br>Tlačítka - CLOSE WINDOW, LEAVE PAGE, X |
 | 5b3 | Aktér | Stiskne tlačítko “LEAVE PAGE”. |
-| 5b4 | Systém | Neuloží provedené změny a zobrazí stránku “Administration – Users”. |
+| 5b4 | Systém | Neuloží provedené změny a zobrazí stránku podle zvoleného tlačítka. |
 
 **Alternativní scénář AS2-3 – Částečné opuštění správy profilu**
 
