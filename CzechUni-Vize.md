@@ -14,7 +14,7 @@ Rozsah tohoto souboru je pouze v rámci tohoto projektu.
 
 ## Definice a zkratky
 
-CzechUni je webový aplikace pro zahraniční studenty, kteří chtějí studovat v České republice vysokoškolské studijní programy v cizích jazycích.
+CzechUni je webová aplikace pro zahraniční studenty, kteří chtějí studovat v České republice vysokoškolské studijní programy v cizích jazycích.
 
 ## Odkazy
 
