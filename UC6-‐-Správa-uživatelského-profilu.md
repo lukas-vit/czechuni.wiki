@@ -22,7 +22,7 @@ Registrovaný uživatel, Správce vysoké školy, Správce studijních programů
 
 **Vstupní podmínky**
 
-Uživatel je přihlášen, nachází se na obrazovce Find my education.
+Uživatel je přihlášen, nachází se na obrazovce "Find my education".
 
 **Výstupní podmínky**
 
