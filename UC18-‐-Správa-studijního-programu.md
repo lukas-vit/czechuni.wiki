@@ -87,4 +87,4 @@ Upravený studijní program.
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 5g1 | Aktér | Při úpravě atributů zadá v poli Short Description příliš mnoho znaků. |
-| 5g2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.  <br>Zobrazí chybovou hlášku:  <br>Neprovede žádné změny a zůstane na obrazovce “Administration – Programme Information”.  <br>U krátkého popisu studijního programu kontroluje, že počet znaků není větší než 255. |
+| 5g2 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.  <br>Zobrazí chybovou hlášku: The Short Description field must not exceed 255 characters. <br>Neprovede žádné změny a zůstane na obrazovce “Administration – Programme Information”.  <br>U krátkého popisu studijního programu kontroluje, že počet znaků není větší než 255. |
