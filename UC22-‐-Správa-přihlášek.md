@@ -32,20 +32,20 @@ Upravená přihláška uživatele.
 
 | Krok | Role | Akce |
 | --- | --- | --- |
-| 1   | Aktér | Klikne na tlačítko "Applications” v postraní liště. |
+| 1   | Aktér | Klikne na tlačítko "Applications” v postranní liště. |
 | 2   | Systém | Zobrazí obrazovku “Administration – Applications”, na které se zobrazí seznam všech rozpracovaných a dokončených přihlášek. |
 | 3   | Aktér | Klikne na tlačítko “EDIT” u přihlášky, kterou chce upravit.  <br>(může upravovat rozdělané i dokončené přihlášky.) |
-| 4   | Systém | Zobrazí obrazovku “Administration – Application – Person Information”.<br><br>Na této obrazovce je editovat osobní údaje uživatele, který přihlášku založil.  <br>Atributy k editaci:  <br>First Name, Last Name, Gender, Nationality, Birth Date, Birth Place, Email, Phone, Passport Number, Highest Education Level |
-| 5   | Aktér | Edituje potřebné údaje Personal Information a klikne na tlačítko “CONTINUE” |
-| 6   | Systém | Validuje vyplnění polí a formát. Zobrazí obrazovku “Administration – Application – Adresses a z přihlášky uživatele dotáhne údaje o adrese trvalého pobytu (“Permanent address)  <br>Je-li vyplněná i Kontaktní adresa zobrazí i tu. |
-| 7   | Aktér | Edituje potřebné údaje údaje a klikne na tlačítko “CONTINUE”. |
+| 4   | Systém | Zobrazí obrazovku “Administration – Application – Person Information”.<br><br>Na této obrazovce lze editovat osobní údaje uživatele, který přihlášku založil.  <br>Atributy k editaci:  <br>First Name, Last Name, Gender, Nationality, Birth Date, Birth Place, Email, Phone, Passport Number, Highest Education Level |
+| 5   | Aktér | Edituje potřebné údaje Personal Information, zadává validní hodnoty a klikne na tlačítko “CONTINUE”. |
+| 6   | Systém | Validuje vyplnění polí a formát. Zobrazí obrazovku “Administration – Application – Adresses a z přihlášky uživatele dotáhne údaje o adrese trvalého pobytu (“Permanent address")  <br>Je-li vyplněná i Kontaktní adresa zobrazí i tu. |
+| 7   | Aktér | Edituje potřebné údaje údaje, zadává validní hodnoty a klikne na tlačítko “CONTINUE”. |
 | 8   | Systém | Validuje vyplnění polí a formát. Zobrazí obrazovku “Administration – Application – Previous Study” a z přihlášky uživatele dotáhne vyplněné údaje o předchozím vzdělání. |
-| 9   | Aktér | Edituje potřebné údaje údaje a klikne na tlačítko “CONTINUE”. |
+| 9   | Aktér | Edituje potřebné údaje údaje, zadává validní hodnoty a klikne na tlačítko “CONTINUE”. |
 | 10  | Systém | Validuje vyplnění polí a formát. Zobrazí obrazovku “Administration – Application – Services”, kde jsou zaškrtnuté check-boxy podle vyplnění uživatele z přihlášky. |
 | 11  | Aktér | Edituje zvolené checkboxy. Klikne na tlačítko “CONTINUE” |
 | 12  | Systém | Zobrazí obrazovku “Administration – Application – Attachments”, kde se zobrazí nahrané přílohy od uživatele, pokud nějaké nahrál. |
 | 13  | Aktér | Nahraje nebo maže přílohy k přihlášce. Klikne na tlačítko “SUBMIT”. |
-| 14  | Systém | Validuje nahraní příloh a jejich formát.<br><br>Uloží přihlášku ke studijnímu programu. Zobrazí obrazovku “Administration – Applications”.<br><br>Zobrazí informativní hlášku o úspěšném provedewní operace: Application was send successfully |
+| 14  | Systém | Validuje nahraní příloh a jejich formát.<br><br>Uloží přihlášku ke studijnímu programu. Zobrazí obrazovku “Administration – Applications”.<br><br>Zobrazí informativní hlášku o úspěšném provedení operace: Application was send successfully |
 
 **Základní scénář 2 - úprava dokončené přihlášky**
 
@@ -57,16 +57,16 @@ Upravená přihláška uživatele.
 | 4   | Systém | Zobrazí obrazovku “Administration – Application - Application Info”. Kde může aktér změnit studijní program. |
 | 5   | Aktér | Edituje potřebné údaje a klikne na “Person Information” v horní liště. |
 | 6   | Systém | Zobrazí obrazovku “Administration – Application – Person Information”.<br><br>Na této obrazovce lze editovat osobní údaje uživatele, který přihlášku založil.  <br>Atributy k editaci:  <br>First Name, Last Name, Gender, Nationality, Birth Date, Birth Place, Email, Phone, Passport Number, Highest Education Level |
-| 7   | Aktér | Edituje potřebné údaje Person information a klikne na “Address” v horní liště. |
+| 7   | Aktér | Edituje potřebné údaje Person information, zadává validní údaje a klikne na “Address” v horní liště. |
 | 8   | Systém | Zobrazí obrazovku “Administration – Application – Adresses a z přihlášky uživatele dotáhne údaje o adrese trvalého pobytu (“Permanent address)  <br>Je-li vyplněná i Kontaktní adresa zobrazí i tu. |
-| 9   | Aktér | Edituje potřebné údaje údaje a klikne na “Previous Study” v horní liště. |
+| 9   | Aktér | Edituje potřebné údaje údaje, zadává validní údaje a klikne na “Previous Study” v horní liště. |
 | 10  | Systém | Zobrazí obrazovku “Administration – Application – Previous Study” a z přihlášky uživatele dotáhne vyplněné údaje o předchozím vzdělání. |
-| 11  | Aktér | Edituje potřebné údaje údaje a klikne na “Services” v horní liště. |
+| 11  | Aktér | Edituje potřebné údaje údaje, zadává validní údaje a klikne na “Services” v horní liště. |
 | 12  | Systém | Zobrazí obrazovku “Administration – Application – Services”, kde jsou zaškrtnuté check-boxy podle vyplnění uživatele z přihlášky. |
 | 13  | Aktér | Edituje zvolené checkboxy. Klikne na “Attachments” v horní liště |
 | 14  | Systém | Zobrazí obrazovku “Administration – Application – Attachments”, kde se zobrazí nahrané přílohy od uživatele. |
 | 15  | Aktér | Nahraje nebo maže přílohy k přihlášce. Klikne na tlačítko “SAVE”. |
-| 16  | Systém | Validuje vyplnění polí, formát, nahraní příloh a jejich formát.<br><br>Uloží upravenou dokončenou přihlášku ke studijnímu programu. Zobrazí obrazovku “Administration – Application - Application Info”.<br><br>Zobrazí informativní hlášku o úspěšném provedewní operace: Application updated successfully. |
+| 16  | Systém | Validuje vyplnění polí, formát, nahrání příloh a jejich formát.<br><br>Uloží upravenou dokončenou přihlášku ke studijnímu programu. Zobrazí obrazovku “Administration – Application - Application Info”.<br><br>Zobrazí informativní hlášku o úspěšném provedení operace: Application updated successfully. |
 
 **Alternativní scénář AS1 - 1 - Odstranění přihlášky**
 
@@ -97,19 +97,19 @@ Upravená přihláška uživatele.
 
 | Krok | Role | Akce |
 | --- | --- | --- |
-| 3d1, 5d1, 7d1, 9d1, 11d1, 13d1 | Aktér | Klikne na tlačítko “CANCEL”. |
-| 3d2 | Systém | Zobrazí modální okno s potvrzením o odstranění.<br><br>Nadpis - Delete application form<br><br>Text – Are you sure you want to cancel the application?<br><br>Možnosti – Close window, Delete application form, X |
-| 3d3 | Aktér | Klikne na tlačítko “Delete”. |
-| 3d4 | Systém | Odstraní rozpracovanou přihlášu. Zobrazí obrazovku “Administration – Applications”<br><br>Zobrazí hlášku o úspěšném provedení operace: Application cancelled successfully. |
+| 5d1, 7d1, 9d1, 11d1, 13d1 | Aktér | Klikne na tlačítko “CANCEL”. |
+| Xd2 | Systém | Zobrazí modální okno s potvrzením o odstranění.<br><br>Nadpis - Delete application form<br><br>Text – Are you sure you want to cancel the application?<br><br>Možnosti – Close window, Delete application form, X |
+| Xd3 | Aktér | Klikne na tlačítko “Delete”. |
+| Xd4 | Systém | Odstraní rozpracovanou přihlášu. Zobrazí obrazovku “Administration – Applications”<br><br>Zobrazí hlášku o úspěšném provedení operace: Application cancelled successfully. |
 
 **Alternativní scénář AS1 - 5 - Neodstranění rozpracované přihlášky ve formuláři**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 3e1, 5e1, 7e1, 9e1, 11e1, 13e1 | Aktér | Klikne na tlačítko “CANCEL”. |
-| 3e2 | Systém | Zobrazí modální okno s potvrzením o odstranění.<br><br>Nadpis - Delete application form<br><br>Text – Are you sure you want to cancel the application?<br><br>Možnosti – Close window, Delete application form, X |
-| 3e3 | Aktér | Klikne na tlačítko “Close window” nebo “X”. |
-| 3e4 | Systém | Neprovede žádnou změnu a zůstane na stejné obrazovkce. |
+| Xe2 | Systém | Zobrazí modální okno s potvrzením o odstranění.<br><br>Nadpis - Delete application form<br><br>Text – Are you sure you want to cancel the application?<br><br>Možnosti – Close window, Delete application form, X |
+| Xe3 | Aktér | Klikne na tlačítko “Close window” nebo “X”. |
+| Xe4 | Systém | Neprovede žádnou změnu a zůstane na stejné obrazovkce. |
 
 **Alternativní scénář AS1 – 6 - Nevyplnění povinných polí u Person Information u rozpracované přihlášky**
 
