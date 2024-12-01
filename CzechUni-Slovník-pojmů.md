@@ -46,7 +46,6 @@ Rozsah dokumentu je pouze v rámci tohoto projektu
 | **Degree Type** | Typ programu | Typ programu určuje, o jaký program se jedná, jestli o bakalářský (Bc), magisterský (Mgr, Ing, MUDr, MMDr…) nebo doktorský (Ph.D).<br><br>**Synonyma:** Typ studia, program type |
 | **Duration** | Délka studia | Jedná se o atribut studijního programu, který udává délku studia v letech.<br><br>**Synonyma:** |
 | **Extended Program Information** | Rozšířené informace o programu | Detailní dodatečné informace o programu, které může vidět pouze registrovaný a přihlášený uživatel.<br><br>**Synonyma:** Podrobný popis programu, detailní informace o programu |
-| **Field of Study** | Obor studia | Jedná se o obor, který chce zájemce studovat.<br><br>**Synonyma:** Obor |
 | **Field of Study** | Zaměření studijního programu | Kategorie, do které spadá studijní program. Například: Medicine & Health, Economy and Finance.<br><br>**Synonyma:** Study category |
 | **Form of Study** | Forma studia | Jedná se o to, jakou formou je program studován. Jestli je studován prezenčně, kombinovaně nebo dálkově.<br><br>**Synonyma:** Druh studia |
 | **General Program Attributes** | Obecně platné atributy studijního programu | Atributy, které má každý program a které patří pod skupinu Primary Program Attributes.  <br>Název studijního programu, vysoká škola, typ programu, forma studia, zaměření, délka studia v letech, jazyk studia, popis programu, studované předměty, požadavky pro přijetí, požadované přílohy.<br><br>**Synonyma:** |
