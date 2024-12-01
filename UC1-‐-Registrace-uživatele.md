@@ -78,14 +78,14 @@ Uživatel je zaregistrovaný a je informován o úspěšné registraci a násled
 | 3d1 | Aktér | Nevyplní některý z povinných údajů a klikne na tlačítko “Register”. |
 | 3d2 | Systém | Zvaliduje vyplněné údaje.  <br>Pro pole která nejsou vyplněná zobrazí pod daným polem následující chybové hlášky:  <br>\- Pro pole First Name: First Name is required.<br><br>\- Pro pole Last Name: Last Name is required.<br><br>\- Pro pole Email: Email is required.<br><br>\- Pro pole Phone: Phone number is invalid.<br><br>\- Pro pole Highest Education Level: Highest Education Level is required.  <br>\- Pro pole Nationality: Nationality is required.  <br>\- Pro pole Password: Password must contain at least 8 characters, including one uppercase letter, one lowercase letter, and one number.<br><br>Neregistruje uživatele a neuloží nic do databáze. |
 
-**Alternativná scénář AS5 - Chybný formát telefonu**
+**Alternativní scénář AS5 - Chybný formát telefonu**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 3e1 | Aktér | Vyplní chybný formát telefonního čísla. |
 | 3e2 | Systém | Zvaliduje vyplněné údaje (U telefonu kontruloje že jsou zadané pouze čísla, že pole není prázdné a že řetězec čísel má alespoň 9 čísel).  <br>Zobrazí chybovou hlášku: Phone number is invalid.  <br>Neregistruje uživatele a neuloží údaje do databáze. |
 
-**Alternativná scénář AS6 - Chybný formát hesla**
+**Alternativní scénář AS6 - Chybný formát hesla**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
