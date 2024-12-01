@@ -22,7 +22,7 @@ Registrovaný uživatel
 
 **Vstupní podmínky**
 
-Uživatel se nachází na obrazovce “Programmes”.
+Uživatel se nachází na obrazovce “Programme”.
 
 **Výstupní podmínky**
 
