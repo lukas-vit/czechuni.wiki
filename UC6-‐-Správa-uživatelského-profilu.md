@@ -52,8 +52,8 @@ Zobrazený uživatelský profil přihlášeného registrovaného uživatele a ul
 
 | Krok | Role | Akce |
 | --- | --- | --- |
-| 2c1 | Aktér | Edituje pole Phone a zadá nevalidní formát telefonníáho čísla. |
-| 2c2 | Systém | Validuje vyplnění polí. (U telefonu kontruloje že jsou zadané pouze čísla, že pole není prázdné a že řetězec čísel má alespoň 9 čísel, může obsaovat předčíslí).  <br>Zobrazí chybovou hlášku: Phone number is invalid.<br><br>Neuloží provedené změny, zůstane na obrazovce “Profile - Account Information”. |
+| 3c1 | Aktér | Edituje pole Phone a zadá nevalidní formát telefonníáho čísla. |
+| 3c2 | Systém | Validuje vyplnění polí. (U telefonu kontruloje že jsou zadané pouze čísla, že pole není prázdné a že řetězec čísel má alespoň 9 čísel, může obsaovat předčíslí).  <br>Zobrazí chybovou hlášku: Phone number is invalid.<br><br>Neuloží provedené změny, zůstane na obrazovce “Profile - Account Information”. |
 
 **Základní scénář 2 - Správa přihlášek - zobrazení dokončených přihlášek - Registrovaný uživatel**
 
