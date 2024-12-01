@@ -51,7 +51,7 @@ Stav přihlášky je dokončená a odeslána, registrovanému uživateli systém
 | 17  | Systém | Validuje vyplnění povinných polí a formátu, uloží rozpracovanou přihlášku ke studijnímu programu do Applications v uživatelském profilu, uloží zadaná data do databáze a do uživatelského profilu, stav přihlášky: rozpracovaná. |
 | 18  | Systém | Zobrazí obrazovku “Application Form – Attachments”, na obrazovce jsou označeny přílohy, které byly jako povinné určeny v rámci správy studijního programu. |
 | 19  | Aktér | Nahraje přílohy k přihlášce a klikne na tlačítko “CONTINUE”. |
-| 20  | Systém | Validuje nahrání příloh, formát příloh akceptované v aplikaci a jejich velikost, uloží rozpracovanou přihlášku ke studijnímu programu do Applications v uživatelském profilu s, uloží zadána data do databáze a do uživatelského profilu, stav přihlášky: rozpracovaná. <br><br>&nbsp; |
+| 20  | Systém | Validuje nahrání příloh, formát příloh akceptované v aplikaci a jejich velikost, uloží rozpracovanou přihlášku ke studijnímu programu do Applications v uživatelském profilu s, uloží zadaná data do databáze a do uživatelského profilu, stav přihlášky: rozpracovaná. <br><br>&nbsp; |
 | 21  | Systém | Zpracuje data o celé přihlášce zobrazí obrazovku “Application Form - Summary” – informace o programu a vyplněné přihlášce. |
 | 22  | Aktér | Klikne na tlačítko “SUBMIT”. |
 | 23  | Systém | Zobrazí stránku: You have successfully submitted your application!. |
