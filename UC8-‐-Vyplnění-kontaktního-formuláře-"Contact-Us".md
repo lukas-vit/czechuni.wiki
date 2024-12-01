@@ -26,7 +26,7 @@ Aktér se nachází na obrazovce “Find your Education“ a klikne na tlačíko
 
 **Výstupní podmínky**
 
-Po vyplnění kontaktního formuláře a jeho uzavření přes tlačítko “Send” aplikací zasílán na e-mailovou adresu [info@czecheducation.com](mailto:info@czecheducation.com) e-mail s vyplněnými poli kontaktního formuláře.
+Po vyplnění kontaktního formuláře a jeho uzavření přes tlačítko “Send” je aplikací zasílán na e-mailovou adresu [info@czecheducation.com](mailto:info@czecheducation.com) s vyplněnými poli kontaktního formuláře.
 
 **Základní scénář 1 - vyplnění formuláře Contact us - Přihlášený uživatel**
 
