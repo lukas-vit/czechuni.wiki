@@ -56,7 +56,7 @@ Rozsah dokumentu je pouze v rámci tohoto projektu
 | **Price** | Cena programu | Jedná se o atribut ze skupiny Specific Program Attributes, který značí cenu daného programu.<br><br>**Synonyma:** Formulář |
 | **Primary Programme Attributes** | Základní atributy programu | Základní informace o studijním programu, které se zobrazí po kliknutí na studijní program v katalogu programů. Obsahují Obecně platné atributy programu a Specifické atributy programu.<br><br>**Synonyma:** Základní popis programu, základní informace o programu |
 | **Programme Administrator** | Správce studijních programů | Typ uživatele, který má možnost spravovat, upravovat, přidávat a mazat studijní programy. Dále může přidávat a spravovat profily vysokých škol.<br><br>**Synonyma:** Administrátor studijních programů |
-| **Programme Description** | Popis studijního programu | Jedná se o atribut studijního programu, který udává obecný popis programu. daného<br><br>**Synonyma:** |
+| **Programme Description** | Popis studijního programu | Jedná se o atribut studijního programu, který udává obecný popis programu. <br><br>**Synonyma:** |
 | **Programme Title** | Název studijního programu | Atribut, který značí název, kterým jsou jednotlivé programy pojmenovány.<br><br>**Synonyma:** |
 | **Programme** | Vysokoškolský program | Program vysoké školy, který je v daném roce otevřen a na který se mohou zájemci přihlašovat.<br><br>**Synonyma:** Program, studijní program |
 | **Register** | Číselník | Soubor obsahující kódy a význam kódů, který v aplikaci slouží pro potřeby překladu země původu, jazyku studia, typu programu, druhu studia a nejvyššího dosaženého vzdělání.<br><br>**Synonyma:** |
