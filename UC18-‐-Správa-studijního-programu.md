@@ -55,7 +55,7 @@ Upravený studijní program.
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 5c1 | Aktér | Stiskne tlačítko “CANCEL”. |
-| 5c2 | Systém | Zobrazí modální okno s potvrzením o opuštění zakladání studijního programu.  <br>Zobrazí:  <br>Nadpis - Cancel creating programme<br><br>Text - Are you sure you want to cancel creating programme? All your progress will be lost!<br><br>Tlačítka - CLOSE WINDOW, CONFIRL CANCEL, X |
+| 5c2 | Systém | Zobrazí modální okno s potvrzením o opuštění úpravy studijního programu.  <br>Zobrazí:  <br>Nadpis - Cancel editing programme<br><br>Text - Are you sure you want to cancel editing programme? All your progress will be lost!<br><br>Tlačítka - CLOSE WINDOW, CONFIRL CANCEL, X |
 | 5c3 | Aktér | Stiskne tlačítko “CONFIRM CANCEL”. |
 | 5c4 | Systém | Neuloží provedené změny a zobrazí stránku “Administration – Study Programmes”. |
 
@@ -64,7 +64,7 @@ Upravený studijní program.
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 5d1 | Aktér | Stiskne tlačítko “CANCEL”. |
-| 5d2 | Systém | Zobrazí modální okno s potvrzením o opuštění zakladání studijního programu.  <br>Zobrazí:  <br>Nadpis - Cancel creating programme<br><br>Text - Are you sure you want to cancel creating programme? All your progress will be lost!<br><br>Tlačítka - CLOSE WINDOW, CONFIRL CANCEL, X |
+| 5d2 | Systém | Zobrazí modální okno s potvrzením o opuštění úprav studijního programu.  <br>Zobrazí:  <br>Nadpis - Cancel editing programme<br><br>Text - Are you sure you want to cancel editing programme? All your progress will be lost!<br><br>Tlačítka - CLOSE WINDOW, CONFIRL CANCEL, X |
 | 5d3 | Aktér | Stiskne tlačítko “CLOSE WINDOW” nebo “X” . |
 | 5d4 | Systém | Neprovede žádné změny a zůstane na obrazovce “Administration – Programme Information”. |
 
