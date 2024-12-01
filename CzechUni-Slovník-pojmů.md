@@ -29,7 +29,7 @@ Rozsah dokumentu je pouze v rámci tohoto projektu
 | **26.10.** | 5   | Přidání a aktualizace pojmů | Š. Sajner, L. Vít |
 | **2.11.** | 6   | Přidání a aktualizace pojmů | Š. Sajner |
 | **26.11.** | 7   | Aktualizace slovníku na základě komunikace se zadavatelem | Š. Sajner |
-| **10.5.11.** | 8   | Aktualizace slovníku| Š. Sajner |
+| **10.5.** | 8   | Aktualizace slovníku| Š. Sajner |
 
 | **Pojem** |     | **Definice** |
 | --- | --- | --- |
