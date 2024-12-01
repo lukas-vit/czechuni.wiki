@@ -129,7 +129,7 @@ Zobrazený uživatelský profil přihlášeného registrovaného uživatele a ul
 
 **Alternativní scénář AS4-8 - Nevyplnění polí u Application information – Addresses - Registrovaný uživatel**
 
-<table><tbody><tr><th><p>Kroky</p></th><th><p>Role</p></th><th><p>Akce</p></th></tr><tr><td><p>11h1</p></td><td><p>Aktér</p></td><td><p>Odstraní v sekci Permanent Address něterá z polí Street, City nebo ZIP Code nebo odstraní v sekci Contact Address něterá z polí Street, City neboZIP Code.</p></td></tr><tr><td><p>11h2</p></td><td><p>Systém</p></td><td><p>Po odstranění informací z polí zobrazí chybovou hlášku:</p><ul><li>Pro Street: Street is required.</li><li>Pro City: City is required.</li><li>Pro ZIP Code: Zip is required and must be valid.</li></ul><p>Formulář nejde bez nevyplněných polí uložit.</p></td></tr></tbody></table>
+<table><tbody><tr><th><p>Kroky</p></th><th><p>Role</p></th><th><p>Akce</p></th></tr><tr><td><p>11h1</p></td><td><p>Aktér</p></td><td><p>Odstraní v sekci Permanent Address něterá z polí Street, City nebo ZIP Code nebo odstraní v sekci Contact Address něterá z polí Street, City nebo ZIP Code.</p></td></tr><tr><td><p>11h2</p></td><td><p>Systém</p></td><td><p>Po odstranění informací z polí zobrazí chybovou hlášku:</p><ul><li>Pro Street: Street is required.</li><li>Pro City: City is required.</li><li>Pro ZIP Code: Zip is required and must be valid.</li></ul><p>Formulář nejde bez nevyplněných polí uložit.</p></td></tr></tbody></table>
 
 **Alternativní scénář AS4-9 - Nevyplnění polí u Application information – Previous Study - Registrovaný uživatel**
 
