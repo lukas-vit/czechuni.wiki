@@ -36,7 +36,7 @@ Upravený profil vysoké školy.
 | 2 | Systém | Zobrazí obrazovku “Administration – Universities”, kde je seznam vysokých škol. |
 | 3 | Aktér | Klikne na tlačítko “EDIT” u vysoké školu, jejíž profil chce upravit. |
 | 4 | Systém | Zobrazí stránku “Administration – About University”, kde jsou v první záložce všechny atributy vysoké školy, které může uživatel upravit a v druhé záložce jsou přiřazené studijní programy.  <br><br/>Atributy Povinné:<br><br>About University, University Name, University Type, University Email, University Phone, University Website, University City, University Street and Number, University Zip Code,  <br>Atributy nepovinné:  <br>University Location Map, Number of University Programmes, Number of Students each Year, Date of University Foundation, Facebook link, Instagram link, X (Twitter) link, Youtube link, LinkedIn link, Header Image, Logo image. |
-| 5 | Aktér | Upraví potřebné atributy a stiskne tlačítko “SAVE”. |
+| 5 | Aktér | Upraví potřebné atributy, vyplní validní údaje a stiskne tlačítko “SAVE”. |
 | 6 | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Uloží a upraví profil vysoké školy.  <br>Zobrazí obrazovku “Administration – Universities”<br><br>Zobrazí informační hlášku o úspěšném provedení operace: University updated successfully.  |
 
 **Základní scénář - Správce vysoké školy**
@@ -45,7 +45,7 @@ Upravený profil vysoké školy.
 | --- | --- | --- |
 | 1   | Aktér | Klikne na tlačítko “University Profile” v levém menu. |
 | 2   | Systém | Zobrazí stránku “Administration – About University”, kde jsou v první záložce všechny atributy vysoké školy, které může uživatel upravit.  <br><br/>Atributy Povinné:<br><br>About University, University Name, University Type, University Email, University Phone, University Website, University City, University Street and Number, University Zip Code,  <br>Atributy nepovinné:  <br>University Location Map, Number of University Programmes, Number of Students each Year, Date of University Foundation, Facebook link, Instagram link, X (Twitter) link, Youtube link, LinkedIn link, Header Image, Logo image Instagram link, X (Twitter) link, Youtube link, LinkedIn link, Logo image. |
-| 3   | Aktér | Upraví potřebné atributy a stiskne tlačítko “SAVE”. |
+| 3   | Aktér | Upraví potřebné atributy, vyplní validní údaje a stiskne tlačítko “SAVE”. |
 | 4   | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Uloží a upraví profil vysoké školy.  <br>Zobrazí obrazovku “Administration – Universities”<br><br>Zobrazí informační hlášku o úspěšném provedení operace: University updated successfully. |
 
 **Alternativní scénář AS1 – Zobrazení náhledu před uložením**
@@ -85,8 +85,8 @@ Upravený profil vysoké školy.
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 5f1 | Aktér | Stiskne tlačítko “CANCEL”. |
-| 5f2 | Systém | Zobrazí modální okno s potvrzením o opuštění zakladání školy.  <br>Zobrazí:  <br>Nadpis - Cancel editing university profile.<br><br>Text - Are you sure you want to cancel editing university profile? All your progress will be lost!<br><br>Tlačítka - CLOSE WINDOW, CONFIRL CANCEL, X |
-| 5f3 | Aktér | Stiskne tlačítko “CONFIRM CANCEL” |
+| 5f2 | Systém | Zobrazí modální okno s potvrzením o opuštění úprav školy.  <br>Zobrazí:  <br>Nadpis - Cancel editing university profile.<br><br>Text - Are you sure you want to cancel editing university profile? All your progress will be lost!<br><br>Tlačítka - CLOSE WINDOW, CONFIRL CANCEL, X |
+| 5f3 | Aktér | Stiskne tlačítko “CONFIRM CANCEL”. |
 | 5f4 | Systém | Neuloží provedené změny a zobrazí stránku “Administration – Universities”. |
 
 **Alternativní scénář AS7 – Částečné opuštění úpravy profilu vysoké školy**
@@ -94,6 +94,6 @@ Upravený profil vysoké školy.
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 5g1 | Aktér | Stiskne tlačítko “CANCEL”. |
-| 5g2 | Systém | Zobrazí modální okno s potvrzením o opuštění zakladání školy.  <br>Zobrazí:  <br>Nadpis - Cancel editing university profile.<br><br>Text - Are you sure you want to cancel editing university profile? All your progress will be lost!<br><br>Tlačítka - CLOSE WINDOW, CONFIRL CANCEL, X |
-| 5g3 | Aktér | Stiskne tlačítko “CLOSE WINDOW” nebo “X” |
+| 5g2 | Systém | Zobrazí modální okno s potvrzením o opuštění úprav školy.  <br>Zobrazí:  <br>Nadpis - Cancel editing university profile.<br><br>Text - Are you sure you want to cancel editing university profile? All your progress will be lost!<br><br>Tlačítka - CLOSE WINDOW, CONFIRL CANCEL, X |
+| 5g3 | Aktér | Stiskne tlačítko “CLOSE WINDOW” nebo “X”. |
 | 5g4 | Systém | Neprovede žádné změny a zůstane na obrazovce “Administration – About University”. |
