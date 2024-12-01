@@ -37,14 +37,14 @@ Upravený studijní program.
 | 3   | Aktér | Klikne na tlačítko “EDIT” u studijního programu, který chce upravit. |
 | 4   | Systém | Zobrazí obrazovku “Administration – Programme Information”, kde jsou všechny atributy studijního programu, které se musí nastavit.<br><br>Povinné tributy:  <br>Programme name, Programme Length, Application Deadline, Start Date, End Date, Price, Location, Specialization, Form of Study, University, Degree type, Languages, Required Attachments, Short Description, Long Description, Subjects, Requirements<br><br>Nepovinné atributy:<br><br>Header Image, Logo Image |
 | 5   | Aktér | Vyplní správně potřebné atributy a stiskne tlačítko “Save”. |
-| 6   | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Uloží a založí profil vysoké školy.  <br>Zobrazí obrazovku “Administration – Study Programmes” |
+| 6   | Systém | Ověří, že jsou povinné atributy vyplněné a že je v polích správný formát.<br><br>Uloží upravený studijní program.  <br>Zobrazí obrazovku “Administration – Study Programmes” |
 
 **Alternativní scénář AS1 – Zobrazení náhledu před uložením**
 
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 5a1 | Aktér | Vyplní potřebné atributy a stiskne tlačítko “Preview”. |
-| 5a2 | Systém | Zobrazí v novém okně náhled toho, jak bude vypadat stránka “Programme” pro studijní program. |
+| 5a2 | Systém | Zobrazí v novém okně náhled toho, jak bude vypadat stránka “Programme” pro daný studijní program. |
 
 **Alternativní scénář AS2 – Nevyplnění povinných údajů**
 
