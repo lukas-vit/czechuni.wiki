@@ -91,8 +91,8 @@ Zobrazený uživatelský profil přihlášeného registrovaného uživatele a ul
 | Kroky | Role | Akce |
 | --- | --- | --- |
 | 4e1 | Aktér | Vyplní pole Current password současným heslem a poté si zvolí nové heslo (heslo musí mít alespoň 8 znaků, malé veké znaky a speciální znaky a číslici), které vyplní do pole New Password. |
-| 4e2 | Aktér | Zadá do pole Confirm Password jiný řetězec než , který zadal do pole New Password. |
-| 4e3 | Systém | Ihned zvaliduje pole Confirm Password a zobrazí chybovou hlášku: Passwords do not match.<br><br>Neuloží provedené změny, zůstane na obrazovce “Profile – Password Update” |
+| 4e2 | Aktér | Zadá do pole Confirm Password jiný řetězec než, který zadal do pole New Password. |
+| 4e3 | Systém | Ihned zvaliduje pole Confirm Password a zobrazí chybovou hlášku: Passwords do not match.<br><br>Neuloží provedené změny, zůstane na obrazovce “Profile – Password Update”. |
 
 **Alternativní scénář AS3-6 - Chybně zadané původní heslo**
 
