@@ -34,15 +34,15 @@ Stav přihlášky je dokončená a odeslána, registrovanému uživateli systém
 | --- | --- | --- |
 | 1   | Aktér | Klikne na tlačítko “APPLY” v základních údajích o studijním programu. |
 | 2   | Systém | Založí novou přihlášku ke studijnímu programu, zobrazí obrazovku “Aplication Form – Personal Information”, připojí do názvu této obrazovky název studijního programu a dotáhne údaje o registrovaném uživateli:  <br><br>Předvyplněná pole:   <br>First Name, Last Name, Gender, Nationality, Birth Date, Birth Place, Email, Phone, Passport Number, Highest Education Level |
-| 3   | Aktér | Edituje potřebné údaje validními údaji, klikne na check-box ”I agree to the Terms and Conditions and Privacy policy.” a klikne na tlačítko “CONTINUE”. |
+| 3   | Aktér | Edituje potřebné údaje, zadává validní hodnoty, klikne na check-box ”I agree to the Terms and Conditions and Privacy policy.” a klikne na tlačítko “CONTINUE”. |
 | 4   | Systém | Validuje vyplnění povinných polí a formátu, uloží rozpracovanou přihlášku ke studijnímu programu do Applications v uživatelském profilu, uloží zadaná data do databáze a do uživatelského profilu, stav přihlášky: rozpracovaná. |
 | 5   | Systém | Zobrazí obrazovku “Application Form - Addresses” a z uživatelského profilu registrovaného uživatele dotáhne údaje o adrese trvalého pobytu (“Permanent Address”)  <br><br>Z uživatelského profilu registrovaného uživatele dotáhne údaje o Kontaktní adrese, má-li ji registrovaný uživatel vyplněnou. Pokud ji nemá vyplněnou, vyplní se do Sekce Contact Address stejné hodnoty jako u entity Permanent Address. (Sekce Contact Address je skryté) <br><br>&nbsp;<br><br>Pole k editaci: Street, City, ZIP Code, Country |
 | 6   | Aktér | Klikne na check-box “The contact address is different from the permanent address”. |
 | 7   | Systém | Zobrazí sekci Contact Address. <br><br>&nbsp; |
-| 8   | Aktér | Edituje potřebné údaje validními údaji a klikne na tlačítko “CONTINUE”. |
+| 8   | Aktér | Edituje potřebné údaje, zadává validní hodnoty a klikne na tlačítko “CONTINUE”. |
 | 9   | Systém | Validuje vyplnění povinných polí a formátu, uloží rozpracovanou přihlášku ke studijnímu programu do Applications v uživatelském profilu, uloží zadaná data do databáze a do uživatelského profilu, stav přihlášky: rozpracovaná. |
 | 10  | Systém | Zobrazí obrazovku “Application Form – Previous Study” a z uživatelského profilu registrovaného uživatele dotáhne údaje o předešlém studiu.  Podle vyplnění údaje “Highest Education Level” na obrazovce “Application Form – Personal Information” se doplní a dále nabídne k editaci buď údaje v sekci University nebo v sekci Secondary education. <br><br>Atributy k editaci pro Previous Study: University: University Name, University Country, Start Date, End Date, Field of Study, Study Branch <br><br>Atributy k editaci pro Previous Study: High School: School Name, School Country, End Date |
-| 11  | Aktér | Edituje potřebné údaje a klikne na tlačítko “CONTINUE”. |
+| 11  | Aktér | Edituje potřebné údaje, zadává validní hodnoty a klikne na tlačítko “CONTINUE”. |
 | 12  | Systém | Validuje vyplnění povinných polí a formátu, uloží rozpracovanou přihlášku ke studijnímu programu do Applications v uživatelském profilu, uloží zadaná data do databáze a do uživatelského profilu, stav přihlášky: rozpracovaná. |
 | 13  | Systém | Zobrazí obrazovku “Application Form - Services”. |
 | 14  | Aktér | Může zaškrtnout žádné, jedno nebo více check-boxů s “Additional services”. |
