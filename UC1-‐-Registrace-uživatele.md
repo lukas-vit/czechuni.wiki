@@ -90,7 +90,7 @@ Uživatel je zaregistrovaný a je informován o úspěšné registraci a násled
 | Krok | Role | Akce |
 | --- | --- | --- |
 | 3f1 | Aktér | Vyplní chybý formát hesla. |
-| 3f2 | Systém | Zvaliduje vyplněné údaje (U hesla kontroluje, aby mělo alespoň 8 znaků, obsahovalo alespoň jedno velké písmeno, jedno malé písmeno a alespoŇ jedno číslo).  <br>Zobrazí chybovou hlášku: Password must contain at least 8 characters, including one uppercase letter, one lowercase letter, and one number. |
+| 3f2 | Systém | Zvaliduje vyplněné údaje (U hesla kontroluje, aby mělo alespoň 8 znaků, obsahovalo alespoň jedno velké písmeno, jedno malé písmeno a alespoň jedno číslo).  <br>Zobrazí chybovou hlášku: Password must contain at least 8 characters, including one uppercase letter, one lowercase letter, and one number. |
 
 **Alternativní scénář AS7 – Duplikace emailů**
 
