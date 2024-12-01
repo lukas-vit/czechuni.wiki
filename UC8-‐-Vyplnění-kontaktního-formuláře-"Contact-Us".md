@@ -68,9 +68,9 @@ Po vyplnění kontaktního formuláře a jeho uzavření přes tlačítko “Sen
 | 4   | Aktér | Nezaškrtne check-box “I want to register”. |
 | 5   | Aktér | Do pole “Question” napíše svůj dotaz. |
 | 6   | Aktér | Klikne na tlačítko “SEND”. |
-| AS2-5 | Systém | Zvaliduje vyplnění povinných polí. |
-| AS2-6 | Systém | Odešle na e-mailovou adresu [info@czecheducation.com](mailto:info@czecheducation.com) e-mail s vyplněnými poli kontaktního formuláře. |
-| AS2-7 | Systém | Zavře obrazovku “Contact us Form” a zobrazí obrazovku “Find your Education”. |
+| 7   | Systém | Zvaliduje vyplnění povinných polí. |
+| 8   | Systém | Odešle na e-mailovou adresu [info@czecheducation.com](mailto:info@czecheducation.com) e-mail s vyplněnými poli kontaktního formuláře. |
+| 9   | Systém | Zavře obrazovku “Contact us Form” a zobrazí obrazovku “Find your Education”. |
 
 **Alternativní scénář AS2-1 - Nevyplnění registračních údajů - Neregistrovaný uživatel**
 
