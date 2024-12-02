@@ -22,7 +22,7 @@ Registrovaný uživatel, Administrátor, Správce vysoké školy, Správce studi
 
 **Vstupní podmínky**
 
-Uživatel, který není přihlášený se nachází na webových stránkách CzechUni.
+Registrovaný uživatel, který není přihlášený se nachází na webových stránkách CzechUni.
 
 **Výstupní podmínky**
 
