@@ -4,7 +4,7 @@ Přihlášení do aplikace
 
 **Identifikace případu užití**
 
-UC4
+UC5
 
 **Identifikace obrazovek, které se vztahují k případu užití**
 
