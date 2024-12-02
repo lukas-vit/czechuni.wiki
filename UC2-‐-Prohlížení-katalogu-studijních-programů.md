@@ -48,7 +48,7 @@ Uživatel má zobrazený katalog studijních programů.
 
 | Krok | Role | Akce |
 | --- | --- | --- |
-| 2b1 | Aktér | Na obrazovce “Programmes”Vybere hodnotu/hodnoty z jednoho nebo více dropdown filtračních údajů<br><br>Údaje, podle kterých lze filtrovat: Field of Study, University, Degree Type, Programme Start, Location, Price, Study Branch, Form of Study |
+| 2b1 | Aktér | Na obrazovce “Programmes”Vybere hodnotu/hodnoty z jednoho nebo více dropdown filtračních údajů.<br><br>Údaje, podle kterých lze filtrovat: Field of Study, University, Degree Type, Programme Start, Location, Price, Study Branch, Form of Study |
 | 2b2 | Aktér | Stiskne tlačítko “SEARCH PROGRAMMES”. |
 | 2b3 | Systém | Zobrazí vyfiltrovaný katalog studijních programů. |
 | 3   | Aktér | Prohlíží si zobrazené aktivní studijní programy. |
